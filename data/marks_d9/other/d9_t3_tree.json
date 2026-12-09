@@ -1,0 +1,61 @@
+{
+  "image": "d9_t3_tree.jpg",
+  "camera_height_m": 8.5,
+  "camera_height_note": "Do cao camera do thuc te (ghi trong ground_truth_gps.height), dung lam H_fixed theo bai bao",
+  "landmarks": [
+    {
+      "id": "tree_A",
+      "description": "Mốc 0 (Cây to bên trái)",
+      "pixel": [
+        464.0,
+        2177.0
+      ],
+      "gps": [
+        21.004061,
+        105.844203,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_B",
+      "description": "Mốc 1 (Cây xa sát D3)",
+      "pixel": [
+        862.0,
+        2072.0
+      ],
+      "gps": [
+        21.004056,
+        105.844267,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_C",
+      "description": "Mốc 2 (Cây bên phải)",
+      "pixel": [
+        1161.0,
+        2000.0
+      ],
+      "gps": [
+        21.004055,
+        105.844313,
+        0.0
+      ]
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.003869,
+    "longitude": 105.844104,
+    "height": 8.5
+  },
+  "camera_focal_px": 1668.514,
+  "camera_focal_source": {
+    "method": "depth_pro_fov_head",
+    "image_size_wh": [
+      1443,
+      2560
+    ],
+    "horizontal_fov_deg": 46.7693,
+    "inference_s": 110.15
+  }
+}

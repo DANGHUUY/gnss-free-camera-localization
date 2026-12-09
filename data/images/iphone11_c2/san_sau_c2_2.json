@@ -1,0 +1,68 @@
+{
+  "image": "san_sau_c2_2.jpg",
+  "image_goc": "1796546824125_41451333364979879_7694037839147870194_019949edd09ad256b945dcf4355477e5.jpg",
+  "camera_height_m": 2.15,
+  "camera_height_note": "Người dùng ghi 'khoảng' 06/12/2026; chưa đo lại.",
+  "camera_focal_px": 1933.5,
+  "image_size_wh": [
+    2568,
+    1926
+  ],
+  "camera_focal_source": {
+    "method": "datasheet (UOC, chua hieu chuan)",
+    "device": "Apple iPhone 11 (camera chinh 26 mm)",
+    "focal_length_mm": 4.25,
+    "sensor_pixel_pitch_um": 1.4,
+    "formula": "4.25mm / 1.4um = 3035.7 px o 4032 px rong; anh nay 2568 px rong da thu nho (EXIF mat) nen x 2568/4032 = 1933.5 px"
+  },
+  "landmarks": [
+    {
+      "id": "tree_A",
+      "description": "trái nhất (sau thùng rác)",
+      "pixel": [
+        695.0,
+        1399.0
+      ],
+      "gps": [
+        21.00659,
+        105.842011,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_B",
+      "description": "thân nghiêng, giữa",
+      "pixel": [
+        1359.0,
+        1438.0
+      ],
+      "gps": [
+        21.006544,
+        105.842097,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_C",
+      "description": "phải nhất, sát tòa nhà trắng",
+      "pixel": [
+        1874.0,
+        1435.0
+      ],
+      "gps": [
+        21.006595,
+        105.842162,
+        0.0
+      ]
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.006365,
+    "longitude": 105.842015,
+    "height": 2.15,
+    "description": "Toa do camera nguoi dung nhap 06/12/2026."
+  },
+  "lich_su_sua": [
+    "06/12/2026: người dùng gửi 3 pixel 'từ trái qua phải' (695,1399), (1359,1438), (1874,1435); tôi gán A, B, C theo thứ tự đó (A trái nhất, khớp thứ tự hướng từ GPS)."
+  ]
+}

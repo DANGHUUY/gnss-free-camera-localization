@@ -1,0 +1,71 @@
+{
+  "image": "san_sau_c2_1.jpg",
+  "image_goc": "1796546824110_41451333364979879_7694037839147870194_087f5f1debf349e6ee31058a06b39851.jpg",
+  "camera_height_m": 2.15,
+  "camera_height_note": "Người dùng ghi 'khoảng' 06/12/2026; chưa đo lại.",
+  "camera_focal_px": 1933.5,
+  "image_size_wh": [
+    2568,
+    1926
+  ],
+  "camera_focal_source": {
+    "method": "datasheet (UOC, chua hieu chuan)",
+    "device": "Apple iPhone 11 (camera chinh 26 mm)",
+    "focal_length_mm": 4.25,
+    "sensor_pixel_pitch_um": 1.4,
+    "formula": "4.25mm / 1.4um = 3035.7 px o 4032 px rong; anh nay 2568 px rong da thu nho (EXIF mat) nen x 2568/4032 = 1933.5 px"
+  },
+  "landmarks": [
+    {
+      "id": "tree_A",
+      "description": "trái nhất (sau thùng rác)",
+      "pixel": [
+        736.0,
+        943.0
+      ],
+      "gps": [
+        21.00659,
+        105.842011,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_B",
+      "description": "thân nghiêng, giữa",
+      "pixel": [
+        1408.0,
+        994.0
+      ],
+      "gps": [
+        21.006544,
+        105.842097,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_C",
+      "description": "phải nhất, sát tòa nhà trắng",
+      "pixel": [
+        1888.0,
+        988.0
+      ],
+      "gps": [
+        21.006595,
+        105.842162,
+        0.0
+      ]
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.006356,
+    "longitude": 105.84209,
+    "height": 2.15,
+    "description": "Toa do camera DE XUAT boi Hydrogent (P3P: giu GPS 3 cay, dich camera cho khop goc nhin). CHUA kiem chung doc lap (tep Hydrogent ghi 'da kiem chung anh ve tinh', khong co bang chung kem theo). So goc cua nguoi dung: 21.006365, 105.842015."
+  },
+  "lich_su_sua": [
+    "06/12/2026 lần 1: A (736, 943), B (404, 986), C (1888, 988). Vẽ chấm: A trên thùng rác, B trên nền sân trống.",
+    "06/12/2026 lần 2: người dùng gửi 'giữ A B : A 1408, 994px'. Tôi hiểu là B = (1408, 994) (thân nghiêng), A giữ (736, 943), vì khớp hướng từ GPS (lệch hướng máy 6 độ, so 52 độ nếu đổi A) và khớp thứ tự trái-phải của ảnh 2. Người dùng xác nhận 'Đúng, B' (06/12/2026).",
+    "06/12/2026: tao ban _fix; ground_truth_gps lay tu tep san_sau_*_fixed.json cua Hydrogent (chua kiem chung doc lap). Tep goc khong doi."
+  ],
+  "ghi_chu_fix": "Ban thu. Chi khac san_sau_c2_1.json o ground_truth_gps. Vi tri camera suy tu chinh GPS 3 cay nen sai so tinh voi ban nay se nho gia tao; khong dung de danh gia phuong phap."
+}

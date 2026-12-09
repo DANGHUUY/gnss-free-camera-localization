@@ -1,0 +1,70 @@
+{
+  "image": "bia_da_hust_2.jpg",
+  "image_goc": "1796546824215_41451333364979879_7694037839147870194_b38b13f463ab821dba540741f8d0a79c.jpg",
+  "camera_height_m": 2.15,
+  "camera_height_note": "Người dùng ghi 2.15 m (06/12/2026), cùng giá trị với ảnh bia_da_hust_1; chưa đo lại.",
+  "camera_focal_px": 1933.5,
+  "image_size_wh": [
+    2568,
+    1926
+  ],
+  "camera_focal_source": {
+    "method": "datasheet (UOC, chua hieu chuan)",
+    "device": "Apple iPhone 11 (camera chinh 26 mm)",
+    "focal_length_mm": 4.25,
+    "sensor_pixel_pitch_um": 1.4,
+    "formula": "4.25mm / 1.4um = 3035.7 px o 4032 px rong; anh nay 2568 px rong da thu nho (EXIF mat) nen x 2568/4032 = 1933.5 px"
+  },
+  "landmarks": [
+    {
+      "id": "tree_A",
+      "description": "trái nhất",
+      "pixel": [
+        453.0,
+        1153.0
+      ],
+      "gps": [
+        21.005984,
+        105.843381,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_B",
+      "description": "giữa",
+      "pixel": [
+        865.0,
+        1247.0
+      ],
+      "gps": [
+        21.005963,
+        105.843229,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_C",
+      "description": "phải nhất",
+      "pixel": [
+        1900.0,
+        1214.0
+      ],
+      "gps": [
+        21.005883,
+        105.84323,
+        0.0
+      ]
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.005986,
+    "longitude": 105.843103,
+    "height": 2.15,
+    "description": "Toa do camera DE XUAT boi Hydrogent cho bia_da_hust_1 (cung cho dung nay), dung lai cho anh 2. CHUA kiem chung doc lap; so goc cua nguoi dung o bia_da_hust_2.json: 21.006089, 105.843042."
+  },
+  "lich_su_sua": [
+    "06/12/2026: người dùng gửi pixel (453,1153), 'A' (865,1247), (1900,1214).",
+    "06/12/2026: tao ban _fix theo yeu cau nguoi dung; ground_truth_gps dung lai de xuat cua Hydrogent cho bia_da_hust_1 (cung cho dung, chua kiem chung doc lap). Tep goc khong doi."
+  ],
+  "ghi_chu_fix": "Ban thu. Chi khac bia_da_hust_2.json o ground_truth_gps. Vi tri camera suy tu chinh GPS 3 cay nen sai so tinh voi ban nay se nho gia tao; khong dung de danh gia phuong phap."
+}

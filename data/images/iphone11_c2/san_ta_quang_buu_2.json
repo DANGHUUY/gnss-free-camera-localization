@@ -1,0 +1,68 @@
+{
+  "image": "san_ta_quang_buu_2.jpg",
+  "image_goc": "1796547509408_41451333364979879_7694037839147870194_e8ddf7aee53191e02749d5fc5cd774ff.jpg",
+  "camera_height_m": 2.15,
+  "camera_height_note": "Như san_ta_quang_buu_1 (2.15 m, 06/12/2026); chưa đo lại.",
+  "camera_focal_px": 1933.5,
+  "image_size_wh": [
+    2568,
+    1926
+  ],
+  "camera_focal_source": {
+    "method": "datasheet (UOC, chua hieu chuan)",
+    "device": "Apple iPhone 11 (camera chinh 26 mm)",
+    "focal_length_mm": 4.25,
+    "sensor_pixel_pitch_um": 1.4,
+    "formula": "4.25mm / 1.4um = 3035.7 px o 4032 px rong; anh nay 2568 px rong da thu nho (EXIF mat) nen x 2568/4032 = 1933.5 px"
+  },
+  "landmarks": [
+    {
+      "id": "tree_1",
+      "description": "trái nhất",
+      "pixel": [
+        702.0,
+        1083.0
+      ],
+      "gps": [
+        21.004847,
+        105.844004,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_2",
+      "description": "giữa",
+      "pixel": [
+        1450.0,
+        1185.0
+      ],
+      "gps": [
+        21.004874,
+        105.843849,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_3",
+      "description": "phải nhất",
+      "pixel": [
+        1869.0,
+        1153.0
+      ],
+      "gps": [
+        21.004695,
+        105.843805,
+        0.0
+      ]
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.004991,
+    "longitude": 105.843704,
+    "height": 2.15,
+    "description": "Toa do camera nguoi dung nhap 06/12/2026."
+  },
+  "lich_su_sua": [
+    "06/12/2026: người dùng gửi pixel (702,1083), (1450,1185), (1869,1153), không ghi thứ tự; tôi gán cây 1, 2, 3 theo thứ tự trái-phải."
+  ]
+}

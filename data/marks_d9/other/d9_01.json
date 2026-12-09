@@ -1,0 +1,113 @@
+{
+  "image": "d9_01.jpg",
+  "marked_image": "d9_01_marked.jpg",
+  "camera_height_m": 14.95,
+  "camera_height_options": {
+    "recommended_H_m": 10.45,
+    "nominal_floor3_H_m": 8.5,
+    "stair_delta_m": 1.95,
+    "note": "Do cao tham chieu Tang 3 la 8.5m. Ghi chu thuc te chup tu chieu nghi / cau thang voi 13 bac moi bac 15cm (+1.95m), tong H = 10.45m. Ca hai phuong an deu duoc luu de thu nghiem toi uu.",
+    "nominal_floor4_H_m": 13.0,
+    "stair_half_m": 1.95,
+    "total_H_m": 14.95,
+    "user_note": "Vi tri tang 4 (13m) cong nua bac thang tu 3 len 4 (13 bac x 15cm = 1.95m) => H = 14.95m",
+    "nominal_H_m": 14.95,
+    "user_definition": "Chot thuc te Tang 4 voi H = 14.95m"
+  },
+  "camera_focal_px": 761.905,
+  "camera_specs": {
+    "device": "Apple iPhone 14",
+    "camera_module": "Main camera 26mm f/1.5",
+    "sensor_pixel_pitch_um": 1.9,
+    "focal_length_mm": 5.7,
+    "native_resolution": [
+      3024,
+      4032
+    ],
+    "native_focal_px": 3000.0,
+    "current_resolution": [
+      768,
+      1024
+    ],
+    "scale_factor_x": 0.25396825396825395,
+    "scale_factor_y": 0.25396825396825395,
+    "current_focal_px": 761.905
+  },
+  "landmarks": [
+    {
+      "id": "tree_1",
+      "description": "Cay 1 (ven san C7 - ngoai cung ben trai)",
+      "pixel": [
+        150.0,
+        915.0
+      ],
+      "pixel_native_3024x4032": [
+        590.6,
+        3602.8
+      ],
+      "gps": [
+        21.004057,
+        105.844126,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_2",
+      "description": "Cay 2 (ven san C7 - thu hai tu trai sang)",
+      "pixel": [
+        513.0,
+        816.0
+      ],
+      "pixel_native_3024x4032": [
+        2020.0,
+        3213.0
+      ],
+      "gps": [
+        21.004062,
+        105.844197,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_3",
+      "description": "Cay 3 (ven san C7 - thu ba tu trai sang)",
+      "pixel": [
+        612.0,
+        777.0
+      ],
+      "pixel_native_3024x4032": [
+        2409.8,
+        3059.4
+      ],
+      "gps": [
+        21.004057,
+        105.844261,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_4",
+      "description": "Cay 4 (ven san C7 - ngoai cung ben phai, sat duong doc C7)",
+      "pixel": [
+        732.0,
+        747.0
+      ],
+      "pixel_native_3024x4032": [
+        2882.3,
+        2941.3
+      ],
+      "gps": [
+        21.004054,
+        105.844308,
+        0.0
+      ],
+      "occlusion_note": "Goc cay bi che phu boi tan cay tien canh; toa do duoc xac dinh chuan xac dua tren truc than cay (x=732) va duong giong chan bon cay dong phang."
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.003869,
+    "longitude": 105.844104,
+    "height": 14.95,
+    "description": "Toa D9 tham chieu (Tang 4 thuc te H = 14.95m)"
+  }
+}
