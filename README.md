@@ -27,6 +27,7 @@ Pixel các mốc ở vị trí D6 và D9 nằm trong `data/`; nội dung và lư
 
 | Đường dẫn | Nội dung |
 |---|---|
+| `bai_bao/` | Bản thảo bài báo (Word) và bảng đối chiếu số liệu trong bài với nơi chứa trong kho |
 | `app/` | `google_colab_v3.py`: Depth Pro với các tùy chọn rút gọn và bộ giải W1 hai giai đoạn (mã "V7 Pro", xem `docs/W1_PATCH.md`); `main_v3.py`: chương trình chạy dòng lệnh |
 | `third_party/ml-depth-pro/` | Mã nguồn Depth Pro (bản gốc, kèm giấy phép) |
 | `checkpoint/` | Đặt `depth_pro.pt` vào đây (không kèm theo, khoảng 1,8 GB), xem `checkpoint/README.md` |
