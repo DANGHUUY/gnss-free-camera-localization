@@ -1,0 +1,49 @@
+{
+ "image": "../images/IMG_3924.HEIC",
+ "camera_height_m": 14.87,
+ "camera_focal_px": 3000.0,
+ "landmarks": [
+  {
+   "id": "tree_1",
+   "pixel": [
+    568.0,
+    3268.0
+   ],
+   "gps": [
+    21.004066,
+    105.844125,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_2",
+   "pixel": [
+    1476.0,
+    3080.0
+   ],
+   "gps": [
+    21.0040595,
+    105.844204,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_4",
+   "pixel": [
+    2568.0,
+    2860.0
+   ],
+   "gps": [
+    21.004055,
+    105.844313,
+    0.0
+   ]
+  }
+ ],
+ "ground_truth_gps": {
+  "latitude": 21.003869,
+  "longitude": 105.844104,
+  "height": 14.87,
+  "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 14.87 m."
+ }
+}

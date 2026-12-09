@@ -1,0 +1,49 @@
+{
+ "image": "../images/IMG20261021165232.jpg",
+ "camera_height_m": 14.87,
+ "camera_focal_px": 6215.0,
+ "landmarks": [
+  {
+   "id": "tree_3",
+   "pixel": [
+    2740.0,
+    4196.0
+   ],
+   "gps": [
+    21.00409520688581,
+    105.8430891237966,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_4",
+   "pixel": [
+    4215.0,
+    3998.0
+   ],
+   "gps": [
+    21.0042786,
+    105.8430952,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_5",
+   "pixel": [
+    5495.0,
+    3950.0
+   ],
+   "gps": [
+    21.00441884712776,
+    105.84315752011592,
+    0.0
+   ]
+  }
+ ],
+ "ground_truth_gps": {
+  "latitude": 21.003884646696555,
+  "longitude": 105.84375400309402,
+  "height": 12.92,
+  "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+ }
+}

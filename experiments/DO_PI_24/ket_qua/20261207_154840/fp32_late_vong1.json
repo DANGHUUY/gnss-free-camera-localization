@@ -1,0 +1,4828 @@
+{
+ "variant": "fp32_late",
+ "vong": 1,
+ "torch": "2.8.0+cpu",
+ "threads": 4,
+ "backend": "qnnpack",
+ "truoc_nap": {
+  "temp_c": 52.35,
+  "freq_mhz": 2400.0,
+  "throttled": "0x0"
+ },
+ "rows": [
+  {
+   "key": "IMG20261021165213",
+   "wall_s": 7.124963436999678,
+   "inflight_s": 7.105153746000724,
+   "geometry_s": 0.007722429000750708,
+   "z": [
+    6.686886310577393,
+    7.7333245277404785,
+    8.0532865524292
+   ],
+   "peak_rss_mib": 2941.953125,
+   "may": {
+    "temp_c": 62.25,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     65.73484205866201,
+     -25.303642653756427,
+     14.87
+    ],
+    "camera_gps_wgs84": [
+     21.003866662983352,
+     105.84372138433646,
+     14.870389060117304
+    ],
+    "height_fixed_m": 14.87,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 6215.0,
+    "scale_s_effective": 10.313815359752091,
+    "scale_s02_initial": 10.475437813810617,
+    "triangle_sin_conditioning": 0.35620401799392026,
+    "cos_alpha_02": 0.9080714510844473,
+    "alpha_02_deg": 24.759813809920754,
+    "L02_m": 36.53128108884221,
+    "pairwise_angles_deg": {
+     "0_1": 13.342717926681464,
+     "0_2": 24.759813809920754,
+     "1_2": 11.445070844204189
+    },
+    "pairwise_distances_m": {
+     "0_1": 20.314575309025688,
+     "0_2": 36.53128108884221,
+     "1_2": 16.825335681795746
+    },
+    "range_rmse_m": 0.491790574624551,
+    "wnls_solver": {
+     "starts": 12,
+     "iterations": 6,
+     "max_iterations": 50,
+     "objective": 0.3194767365123404,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": null,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": false,
+     "prior_compensation_gate": 0.5467932598945343,
+     "sigma_dp_eff": 4.438785646515354,
+     "estimated_pitch_deg": 1.5430057699600146,
+     "estimated_roll_deg": 0.4192053908528562,
+     "chi2_chord": 0.08927203838650166,
+     "chi2_geom": 0.04599673467404938,
+     "crlb_xy_m": 28.733811745985427,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_3",
+      "tree_4",
+      "tree_5"
+     ],
+     "pairwise_index_order": [
+      "tree_3",
+      "tree_4",
+      "tree_5"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_3",
+      "tree_4",
+      "tree_5"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "high_crlb_xy_m"
+     ],
+     "horizontal_fov_deg": 66.77381357305046
+    },
+    "geometry_solver_sec": 0.007722429000750708,
+    "horizontal_error_m": 3.9326013957698156,
+    "vertical_error_m": 1.950417267941848,
+    "error_3d_m": 4.3897017275774495,
+    "evaluation_max_true_landmark_range_3d_m": 86.66561284615514,
+    "active_max_true_landmark_range_3d_m": 86.66561284615514,
+    "horizontal_error_percent_of_max_true_range": 4.537672170796035,
+    "error_3d_percent_of_max_true_range": 5.065102043840443,
+    "pass_5_percent_3d": false,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.003884646696555,
+     "longitude": 105.84375400309402,
+     "height": 12.92,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+    },
+    "inflight_drone_latency_sec": 7.105153746000724,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_3",
+      "pixel_uv": [
+       2388.0,
+       4276.0
+      ],
+      "gps": [
+       21.00409520688581,
+       105.8430891237966,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 6.686886310577393,
+      "range_raw_m": 7.054759485750794,
+      "range_scaled_m": 71.76823742584368,
+      "ground_range_m": 70.21084676324783,
+      "wnls_weight": 1.0895906794252592,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_4",
+      "pixel_uv": [
+       3888.0,
+       4060.0
+      ],
+      "gps": [
+       21.0042786,
+       105.8430952,
+       0.0
+      ],
+      "enu_m": [
+       0.6317272995707974,
+       20.304750444267842,
+       -3.252719534221923e-05
+      ],
+      "depth_z_m": 7.7333245277404785,
+      "range_raw_m": 7.834707385680833,
+      "range_scaled_m": 81.53946384849266,
+      "ground_range_m": 80.17210423420227,
+      "wnls_weight": 1.0336694045395112,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_5",
+      "pixel_uv": [
+       5152.0,
+       4000.0
+      ],
+      "gps": [
+       21.00441884712776,
+       105.84315752011592,
+       0.0
+      ],
+      "enu_m": [
+       7.110983443529573,
+       35.832504970303006,
+       -0.00010516398772944509
+      ],
+      "depth_z_m": 8.0532865524292,
+      "range_raw_m": 8.256740732475782,
+      "range_scaled_m": 85.54771442886374,
+      "ground_range_m": 84.24542371199973,
+      "wnls_weight": 0.8767399160352296,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 7.124858899999708,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:49:14.617945+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG20261021165213.json",
+     "image_path": "/home/pi/DO_PI_24/images/IMG20261021165213.jpg",
+     "image_size_wh": [
+      8192,
+      6144
+     ],
+     "height_m": 14.87,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       576,
+       768
+      ],
+      "landmark_depths_m": [
+       6.686886310577393,
+       7.7333245277404785,
+       8.0532865524292
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        576,
+        768
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.2288459450001028,
+       "inference": 6.8685685569998896,
+       "sampling": 1.6814999980852008e-05,
+       "depth_total": 7.097431316999973
+      }
+     },
+     "image_sha256": "5329d72a8e85c581c7d276f67eddb8b12809b549af6a66dfbb389b51c69e7783",
+     "config_sha256": "a221f35420be531c8d8d843d2f4af32c5f94827437a2a767193a5245bc5b1f09",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.0014246490000004997,
+      "geometry_solver": 0.007722429000750708,
+      "total_before_report_write": 7.124858899999708
+     },
+     "peak_process_rss_mib": 2941.953125,
+     "process_memory": {
+      "peak_rss_mib": 2941.953125,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 6.320664610601856
+  },
+  {
+   "key": "IMG20261021165232",
+   "wall_s": 7.093773321999834,
+   "inflight_s": 7.075233315000332,
+   "geometry_s": 0.007661632000235841,
+   "z": [
+    8.093426704406738,
+    9.3524751663208,
+    9.62584114074707
+   ],
+   "peak_rss_mib": 2941.953125,
+   "may": {
+    "temp_c": 64.45,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     65.54020947627288,
+     -25.38777920648816,
+     14.87
+    ],
+    "camera_gps_wgs84": [
+     21.00386590306818,
+     105.8437195122895,
+     14.870387393981218
+    ],
+    "height_fixed_m": 14.87,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 6215.0,
+    "scale_s_effective": 8.569978076372989,
+    "scale_s02_initial": 8.635069096302898,
+    "triangle_sin_conditioning": 0.35620401799392026,
+    "cos_alpha_02": 0.9079256995201046,
+    "alpha_02_deg": 24.779745750820442,
+    "L02_m": 36.53128108884221,
+    "pairwise_angles_deg": {
+     "0_1": 13.319745941365113,
+     "0_2": 24.779745750820442,
+     "1_2": 11.48820751784069
+    },
+    "pairwise_distances_m": {
+     "0_1": 20.314575309025688,
+     "0_2": 36.53128108884221,
+     "1_2": 16.825335681795746
+    },
+    "range_rmse_m": 0.5458284045337274,
+    "wnls_solver": {
+     "starts": 12,
+     "iterations": 9,
+     "max_iterations": 50,
+     "objective": 0.3739122646244153,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": null,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": false,
+     "prior_compensation_gate": 0.5483784567092408,
+     "sigma_dp_eff": 4.413399369545749,
+     "estimated_pitch_deg": 2.0917234314602253,
+     "estimated_roll_deg": 0.3916571031325689,
+     "chi2_chord": 0.10506828508369685,
+     "chi2_geom": 0.05377797958469954,
+     "crlb_xy_m": 28.956910395869176,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_3",
+      "tree_4",
+      "tree_5"
+     ],
+     "pairwise_index_order": [
+      "tree_3",
+      "tree_4",
+      "tree_5"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_3",
+      "tree_4",
+      "tree_5"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "high_crlb_xy_m"
+     ],
+     "horizontal_fov_deg": 66.77381357305046
+    },
+    "geometry_solver_sec": 0.007661632000235841,
+    "horizontal_error_m": 4.143123690717051,
+    "vertical_error_m": 1.950417267941848,
+    "error_3d_m": 4.579257738505949,
+    "evaluation_max_true_landmark_range_3d_m": 86.66561284615514,
+    "active_max_true_landmark_range_3d_m": 86.66561284615514,
+    "horizontal_error_percent_of_max_true_range": 4.780585464816058,
+    "error_3d_percent_of_max_true_range": 5.283823177521215,
+    "pass_5_percent_3d": false,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.003884646696555,
+     "longitude": 105.84375400309402,
+     "height": 12.92,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+    },
+    "inflight_drone_latency_sec": 7.075233315000332,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_3",
+      "pixel_uv": [
+       2740.0,
+       4196.0
+      ],
+      "gps": [
+       21.00409520688581,
+       105.8430891237966,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 8.093426704406738,
+      "range_raw_m": 8.41214681283492,
+      "range_scaled_m": 71.57403327138685,
+      "ground_range_m": 70.01232276345067,
+      "wnls_weight": 1.1569985623876857,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_4",
+      "pixel_uv": [
+       4215.0,
+       3998.0
+      ],
+      "gps": [
+       21.0042786,
+       105.8430952,
+       0.0
+      ],
+      "enu_m": [
+       0.6317272995707974,
+       20.304750444267842,
+       -3.252719534221923e-05
+      ],
+      "depth_z_m": 9.3524751663208,
+      "range_raw_m": 9.457410167231496,
+      "range_scaled_m": 81.52448345956064,
+      "ground_range_m": 80.15686830202593,
+      "wnls_weight": 1.0235141484425037,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_5",
+      "pixel_uv": [
+       5495.0,
+       3950.0
+      ],
+      "gps": [
+       21.00441884712776,
+       105.84315752011592,
+       0.0
+      ],
+      "enu_m": [
+       7.110983443529573,
+       35.832504970303006,
+       -0.00010516398772944509
+      ],
+      "depth_z_m": 9.62584114074707,
+      "range_raw_m": 9.959968079684401,
+      "range_scaled_m": 85.46996771936776,
+      "ground_range_m": 84.1664740520934,
+      "wnls_weight": 0.8194872891698107,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 7.093694211000184,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:49:21.746035+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG20261021165232.json",
+     "image_path": "/home/pi/DO_PI_24/images/IMG20261021165232.jpg",
+     "image_size_wh": [
+      8192,
+      6144
+     ],
+     "height_m": 14.87,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       576,
+       768
+      ],
+      "landmark_depths_m": [
+       8.093426704406738,
+       9.3524751663208,
+       9.62584114074707
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        576,
+        768
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.22583604000010382,
+       "inference": 6.84171960599997,
+       "sampling": 1.603700002306141e-05,
+       "depth_total": 7.0675716830000965
+      }
+     },
+     "image_sha256": "b4d9bf81d8c419c7086cafd604aa4f0b5ec92baead322699707d9b29503541dc",
+     "config_sha256": "0229231deb7267d6c72fc79c7eeae937b53fb8b00e6fa454eb2909cfd0980bdc",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.0011914079996131477,
+      "geometry_solver": 0.007661632000235841,
+      "total_before_report_write": 7.093694211000184
+     },
+     "peak_process_rss_mib": 2941.953125,
+     "process_memory": {
+      "peak_rss_mib": 2941.953125,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 6.874796656370916
+  },
+  {
+   "key": "IMG20261023121059",
+   "wall_s": 6.96410263100006,
+   "inflight_s": 6.954396552999242,
+   "geometry_s": 0.02154015599990089,
+   "z": [
+    2.899728298187256,
+    3.7984836101531982,
+    4.169886589050293
+   ],
+   "peak_rss_mib": 2941.953125,
+   "may": {
+    "temp_c": 63.9,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     31.08656217559259,
+     -63.106849203190144,
+     12.92
+    ],
+    "camera_gps_wgs84": [
+     21.00384401794188,
+     105.84373100139727,
+     12.920389619655907
+    ],
+    "height_fixed_m": 12.92,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 3107.5,
+    "scale_s_effective": 1.8868424987239933,
+    "scale_s02_initial": 18.329157715576713,
+    "triangle_sin_conditioning": 0.81262040976577,
+    "cos_alpha_02": 0.9191388861635532,
+    "alpha_02_deg": 23.199484124418746,
+    "L02_m": 32.51605636282701,
+    "pairwise_angles_deg": {
+     "0_1": 10.02659984560438,
+     "0_2": 23.199484124418746,
+     "1_2": 13.41506874561215
+    },
+    "pairwise_distances_m": {
+     "0_1": 20.069005635395925,
+     "0_2": 32.51605636282701,
+     "1_2": 16.43445737436165
+    },
+    "range_rmse_m": 56.48299934875757,
+    "wnls_solver": {
+     "starts": 7,
+     "iterations": 27,
+     "max_iterations": 50,
+     "objective": 41.24698792510203,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": 44.403513003202015,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": true,
+     "prior_compensation_gate": 0.9944666748233145,
+     "sigma_dp_eff": 46.255064303767504,
+     "estimated_pitch_deg": 8.586780191732188,
+     "estimated_roll_deg": 19.75730411838545,
+     "chi2_chord": 5.9404222161616715,
+     "chi2_geom": 3.4747036214015683,
+     "crlb_xy_m": 10.351278064385376,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_1",
+      "tree_2",
+      "tree_3"
+     ],
+     "pairwise_index_order": [
+      "tree_1",
+      "tree_2",
+      "tree_3"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_1",
+      "tree_2",
+      "tree_3"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "camera_height_not_below_slant_range",
+      "high_crlb_xy_m",
+      "high_chi2_chord",
+      "high_chi2_geom"
+     ],
+     "horizontal_fov_deg": 66.77381357305046
+    },
+    "geometry_solver_sec": 0.02154015599990089,
+    "horizontal_error_m": 86.77272618440716,
+    "vertical_error_m": 0.00019360581429417323,
+    "error_3d_m": 86.77272618462314,
+    "evaluation_max_true_landmark_range_3d_m": 72.94764487533942,
+    "active_max_true_landmark_range_3d_m": 72.94764487533942,
+    "horizontal_error_percent_of_max_true_range": 118.9520598405795,
+    "error_3d_percent_of_max_true_range": 118.95205984087555,
+    "pass_5_percent_3d": false,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.00422222222222,
+     "longitude": 105.843,
+     "height": 12.92,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+    },
+    "inflight_drone_latency_sec": 6.954396552999242,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_1",
+      "pixel_uv": [
+       818.0,
+       2173.0
+      ],
+      "gps": [
+       21.004414,
+       105.843432,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 2.899728298187256,
+      "range_raw_m": 3.174759964750465,
+      "range_scaled_m": 0.5,
+      "ground_range_m": 0.1,
+      "wnls_weight": 1.2847328295542724,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_2",
+      "pixel_uv": [
+       1391.0,
+       1964.0
+      ],
+      "gps": [
+       21.004382,
+       105.843622,
+       0.0
+      ],
+      "enu_m": [
+       19.753799609485394,
+       -3.542934967064969,
+       -3.156589086009793e-05
+      ],
+      "depth_z_m": 3.7984836101531982,
+      "range_raw_m": 3.9175424706140385,
+      "range_scaled_m": 3.9664368093139983,
+      "ground_range_m": 0.1,
+      "wnls_weight": 1.7151641969403348,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_3",
+      "pixel_uv": [
+       2133.0,
+       1914.0
+      ],
+      "gps": [
+       21.004248,
+       105.84369,
+       0.0
+      ],
+      "enu_m": [
+       26.82360446732819,
+       -18.379014248973867,
+       -8.300412792258526e-05
+      ],
+      "depth_z_m": 4.169886589050293,
+      "range_raw_m": 4.202171582792983,
+      "range_scaled_m": 18.870080109305484,
+      "ground_range_m": 13.753231565637627,
+      "wnls_weight": 0.00010297350539249609,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 6.964019519999965,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:49:28.843484+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG20261023121059.json",
+     "image_path": "/home/pi/DO_PI_24/images/d6 (9).jpg",
+     "image_size_wh": [
+      4096,
+      3072
+     ],
+     "height_m": 12.92,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       576,
+       768
+      ],
+      "landmark_depths_m": [
+       2.899728298187256,
+       3.7984836101531982,
+       4.169886589050293
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        576,
+        768
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.09702762699998857,
+       "inference": 6.835813826000049,
+       "sampling": 1.4943999303795863e-05,
+       "depth_total": 6.932856396999341
+      }
+     },
+     "image_sha256": "07912b74b19b717b71b37e2aa14978286d43303b0ed6b947701e093c1bc48724",
+     "config_sha256": "b20876195b67abe02f5c61c71151b5aa99d6ba85aaffce10f1e4edba847f3832",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.0013276669997139834,
+      "geometry_solver": 0.02154015599990089,
+      "total_before_report_write": 6.964019519999965
+     },
+     "peak_process_rss_mib": 2941.953125,
+     "process_memory": {
+      "peak_rss_mib": 2941.953125,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 7.738371715612243
+  },
+  {
+   "key": "IMG20261023121101",
+   "wall_s": 7.166952892000154,
+   "inflight_s": 7.157567129999734,
+   "geometry_s": 0.007615059000272595,
+   "z": [
+    7.9728498458862305,
+    9.103471755981445,
+    8.818617820739746
+   ],
+   "peak_rss_mib": 2941.953125,
+   "may": {
+    "temp_c": 66.1,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     -68.12902391746569,
+     1.02829573093102,
+     12.92
+    ],
+    "camera_gps_wgs84": [
+     21.004257286317582,
+     105.84303470948201,
+     12.920363790355623
+    ],
+    "height_fixed_m": 12.92,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 3107.5,
+    "scale_s_effective": 8.398691084072025,
+    "scale_s02_initial": 8.46163770313866,
+    "triangle_sin_conditioning": 0.5899614498119753,
+    "cos_alpha_02": 0.6957864514828661,
+    "alpha_02_deg": 45.91007959823843,
+    "L02_m": 60.949016478074554,
+    "pairwise_angles_deg": {
+     "0_1": 34.93563250431694,
+     "0_2": 45.91007959823843,
+     "1_2": 11.035269929641142
+    },
+    "pairwise_distances_m": {
+     "0_1": 45.78332495870084,
+     "0_2": 60.949016478074554,
+     "1_2": 17.67028189120278
+    },
+    "range_rmse_m": 3.0379913090095942,
+    "wnls_solver": {
+     "starts": 12,
+     "iterations": 9,
+     "max_iterations": 50,
+     "objective": 2.971566129691572,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": null,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": false,
+     "prior_compensation_gate": 0.7751267893556562,
+     "sigma_dp_eff": 7.267097117200979,
+     "estimated_pitch_deg": 2.2530672929666395,
+     "estimated_roll_deg": -2.61548359414171,
+     "chi2_chord": 0.6985738765597344,
+     "chi2_geom": 0.3536452836059378,
+     "crlb_xy_m": 25.329086771027775,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_3",
+      "tree_5",
+      "tree_6"
+     ],
+     "pairwise_index_order": [
+      "tree_3",
+      "tree_5",
+      "tree_6"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_3",
+      "tree_5",
+      "tree_6"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "high_crlb_xy_m"
+     ],
+     "horizontal_fov_deg": 66.77381357305046
+    },
+    "geometry_solver_sec": 0.007615059000272595,
+    "horizontal_error_m": 5.30037274748832,
+    "vertical_error_m": 0.0004038998218867107,
+    "error_3d_m": 5.3003727628773385,
+    "evaluation_max_true_landmark_range_3d_m": 82.63359567032697,
+    "active_max_true_landmark_range_3d_m": 82.63359567032697,
+    "horizontal_error_percent_of_max_true_range": 6.414307285664491,
+    "error_3d_percent_of_max_true_range": 6.41430730428769,
+    "pass_5_percent_3d": false,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.00422222222222,
+     "longitude": 105.843,
+     "height": 12.92,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+    },
+    "inflight_drone_latency_sec": 7.157567129999734,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_3",
+      "pixel_uv": [
+       582.0,
+       1991.0
+      ],
+      "gps": [
+       21.004248,
+       105.84369,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 7.9728498458862305,
+      "range_raw_m": 8.892491049308179,
+      "range_scaled_m": 72.18406554952075,
+      "ground_range_m": 71.01839845601637,
+      "wnls_weight": 0.9539502150398633,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_5",
+      "pixel_uv": [
+       2595.0,
+       1940.0
+      ],
+      "gps": [
+       21.003835,
+       105.843668,
+       0.0
+      ],
+      "enu_m": [
+       -2.2872903950255297,
+       -45.7261538607341,
+       -0.0001652114731297766
+      ],
+      "depth_z_m": 9.103471755981445,
+      "range_raw_m": 9.318892618749086,
+      "range_scaled_m": 77.55068857332726,
+      "ground_range_m": 76.46684660102986,
+      "wnls_weight": 1.2395892030681577,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_6",
+      "pixel_uv": [
+       3247.0,
+       2000.0
+      ],
+      "gps": [
+       21.003711,
+       105.843561,
+       0.0
+      ],
+      "enu_m": [
+       -13.41185021518022,
+       -59.45506608662119,
+       -0.0002927137757973154
+      ],
+      "depth_z_m": 8.818617820739746,
+      "range_raw_m": 9.543555186149218,
+      "range_scaled_m": 83.57078728617331,
+      "ground_range_m": 82.56598890476138,
+      "wnls_weight": 0.8064605818919789,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 7.166877466000187,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:49:35.811683+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG20261023121101.json",
+     "image_path": "/home/pi/DO_PI_24/images/d6 (8).jpg",
+     "image_size_wh": [
+      4096,
+      3072
+     ],
+     "height_m": 12.92,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       576,
+       768
+      ],
+      "landmark_depths_m": [
+       7.9728498458862305,
+       9.103471755981445,
+       8.818617820739746
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        576,
+        768
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.09534834899932321,
+       "inference": 7.054587796000305,
+       "sampling": 1.592599983268883e-05,
+       "depth_total": 7.149952070999461
+      }
+     },
+     "image_sha256": "91b771b0a59764eec098cb8a0b7fb31f05e86df0c399d0f5d9e37c1cf83a99ab",
+     "config_sha256": "003b30f2f7aad6f0b8aeebbf411b96a0c1ed87fe0c4ab98880236ff1f0f65dee",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.001185501000691147,
+      "geometry_solver": 0.007615059000272595,
+      "total_before_report_write": 7.166877466000187
+     },
+     "peak_process_rss_mib": 2941.953125,
+     "process_memory": {
+      "peak_rss_mib": 2941.953125,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 7.300251109231184
+  },
+  {
+   "key": "IMG20261023121107",
+   "wall_s": 6.901858199999879,
+   "inflight_s": 6.892324233000181,
+   "geometry_s": 0.005974927999886859,
+   "z": [
+    6.924459457397461,
+    7.622026443481445,
+    8.181567192077637
+   ],
+   "peak_rss_mib": 2941.953125,
+   "may": {
+    "temp_c": 65.0,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     -63.923039444144926,
+     -26.13345064730095,
+     12.92
+    ],
+    "camera_gps_wgs84": [
+     21.004145961263372,
+     105.84300716467502,
+     12.920374017208815
+    ],
+    "height_fixed_m": 12.92,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 3107.5,
+    "scale_s_effective": 8.76912549680241,
+    "scale_s02_initial": 8.744988782658416,
+    "triangle_sin_conditioning": 0.4777106331574107,
+    "cos_alpha_02": 0.8529441776650113,
+    "alpha_02_deg": 31.466646878971257,
+    "L02_m": 38.63856400427919,
+    "pairwise_angles_deg": {
+     "0_1": 12.707320598633448,
+     "0_2": 31.466646878971257,
+     "1_2": 18.77051893135516
+    },
+    "pairwise_distances_m": {
+     "0_1": 16.43445737436165,
+     "0_2": 38.63856400427919,
+     "1_2": 23.394594740682702
+    },
+    "range_rmse_m": 0.21522366192421463,
+    "wnls_solver": {
+     "starts": 12,
+     "iterations": 8,
+     "max_iterations": 50,
+     "objective": 0.23345553185939943,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": null,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": false,
+     "prior_compensation_gate": 0.6877544433265422,
+     "sigma_dp_eff": 5.303196366549119,
+     "estimated_pitch_deg": 2.7745422242094024,
+     "estimated_roll_deg": -0.13722095614654414,
+     "chi2_chord": 0.02948626118966638,
+     "chi2_geom": 0.03794524777387969,
+     "crlb_xy_m": 35.582215710964505,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_2",
+      "tree_3",
+      "tree_4"
+     ],
+     "pairwise_index_order": [
+      "tree_2",
+      "tree_3",
+      "tree_4"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_2",
+      "tree_3",
+      "tree_4"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "high_crlb_xy_m"
+     ],
+     "horizontal_fov_deg": 66.77381357305046
+    },
+    "geometry_solver_sec": 0.005974927999886859,
+    "horizontal_error_m": 8.476202411219758,
+    "vertical_error_m": 0.00035235733612992703,
+    "error_3d_m": 8.476202418543538,
+    "evaluation_max_true_landmark_range_3d_m": 74.54075588578193,
+    "active_max_true_landmark_range_3d_m": 74.54075588578193,
+    "horizontal_error_percent_of_max_true_range": 11.371232167551076,
+    "error_3d_percent_of_max_true_range": 11.37123217737628,
+    "pass_5_percent_3d": false,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.00422222222222,
+     "longitude": 105.843,
+     "height": 12.92,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+    },
+    "inflight_drone_latency_sec": 6.892324233000181,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_2",
+      "pixel_uv": [
+       175.0,
+       2048.0
+      ],
+      "gps": [
+       21.004382,
+       105.843622,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 6.924459457397461,
+      "range_raw_m": 8.16509933237034,
+      "range_scaled_m": 70.13565725171135,
+      "ground_range_m": 68.93536115905631,
+      "wnls_weight": 0.6854418799346502,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_3",
+      "pixel_uv": [
+       1023.0,
+       1978.0
+      ],
+      "gps": [
+       21.004248,
+       105.84369,
+       0.0
+      ],
+      "enu_m": [
+       7.06978722333018,
+       -14.836087685306227,
+       -2.1265680893103636e-05
+      ],
+      "depth_z_m": 7.622026443481445,
+      "range_raw_m": 8.098848272437511,
+      "range_scaled_m": 72.72952252448404,
+      "ground_range_m": 71.57273571084023,
+      "wnls_weight": 0.990745148965024,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_4",
+      "pixel_uv": [
+       2085.0,
+       1945.0
+      ],
+      "gps": [
+       21.004037,
+       105.843678,
+       0.0
+      ],
+      "enu_m": [
+       5.822185897800436,
+       -38.19739231505719,
+       -0.00011765612043893801
+      ],
+      "depth_z_m": 8.181567192077637,
+      "range_raw_m": 8.252702736213362,
+      "range_scaled_m": 72.10764373098363,
+      "ground_range_m": 70.94069949039456,
+      "wnls_weight": 1.3238129711003261,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 6.901782883999658,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:49:42.983196+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG20261023121107.json",
+     "image_path": "/home/pi/DO_PI_24/images/d6 (7).jpg",
+     "image_size_wh": [
+      4096,
+      3072
+     ],
+     "height_m": 12.92,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       576,
+       768
+      ],
+      "landmark_depths_m": [
+       6.924459457397461,
+       7.622026443481445,
+       8.181567192077637
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        576,
+        768
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.10035620500002551,
+       "inference": 6.785976081000626,
+       "sampling": 1.7018999642459676e-05,
+       "depth_total": 6.886349305000294
+      }
+     },
+     "image_sha256": "a8d64df3d0bb68c49918be1776db2cbeffcfd193241cc2132f117e1901e68324",
+     "config_sha256": "c6a885ed7f84a9906f05c3f1291bdc1ddfe29ad7c46d117a6b81de48961a34a8",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.0011916109997400781,
+      "geometry_solver": 0.005974927999886859,
+      "total_before_report_write": 6.901782883999658
+     },
+     "peak_process_rss_mib": 2941.953125,
+     "process_memory": {
+      "peak_rss_mib": 2941.953125,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 7.423931407161366
+  },
+  {
+   "key": "IMG20261023121109",
+   "wall_s": 6.818688310000653,
+   "inflight_s": 6.809455565999997,
+   "geometry_s": 0.020953711999936786,
+   "z": [
+    2.9149556159973145,
+    3.895601987838745,
+    4.357100963592529
+   ],
+   "peak_rss_mib": 2941.953125,
+   "may": {
+    "temp_c": 66.1,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     33.17491416650687,
+     -60.77020551572174,
+     12.92
+    ],
+    "camera_gps_wgs84": [
+     21.003865122499043,
+     105.84375108793995,
+     12.920377320609987
+    ],
+    "height_fixed_m": 12.92,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 3107.5,
+    "scale_s_effective": 1.2516157044665324,
+    "scale_s02_initial": 17.57176437016864,
+    "triangle_sin_conditioning": 0.81262040976577,
+    "cos_alpha_02": 0.9191690686245387,
+    "alpha_02_deg": 23.1950938360952,
+    "L02_m": 32.51605636282701,
+    "pairwise_angles_deg": {
+     "0_1": 9.874970489138306,
+     "0_2": 23.1950938360952,
+     "1_2": 13.540649324467172
+    },
+    "pairwise_distances_m": {
+     "0_1": 20.069005635395925,
+     "0_2": 32.51605636282701,
+     "1_2": 16.43445737436165
+    },
+    "range_rmse_m": 56.002338529518724,
+    "wnls_solver": {
+     "starts": 2,
+     "iterations": 50,
+     "max_iterations": 50,
+     "objective": 40.24124733829599,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": 42.12736886610048,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": true,
+     "prior_compensation_gate": 0.995465805837575,
+     "sigma_dp_eff": 52.12293878040403,
+     "estimated_pitch_deg": 10.9147973107427,
+     "estimated_roll_deg": 20.05352282957881,
+     "chi2_chord": 5.725965604412888,
+     "chi2_geom": 3.402124208192694,
+     "crlb_xy_m": 9.922325321066646,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_1",
+      "tree_2",
+      "tree_3"
+     ],
+     "pairwise_index_order": [
+      "tree_1",
+      "tree_2",
+      "tree_3"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_1",
+      "tree_2",
+      "tree_3"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "solver_hit_max_iterations",
+      "camera_height_not_below_slant_range",
+      "high_crlb_xy_m",
+      "high_chi2_chord",
+      "high_chi2_geom"
+     ],
+     "horizontal_fov_deg": 66.77381357305046
+    },
+    "geometry_solver_sec": 0.020953711999936786,
+    "horizontal_error_m": 87.52754362595445,
+    "vertical_error_m": 0.00019360581429417323,
+    "error_3d_m": 87.52754362616857,
+    "evaluation_max_true_landmark_range_3d_m": 72.94764487533942,
+    "active_max_true_landmark_range_3d_m": 72.94764487533942,
+    "horizontal_error_percent_of_max_true_range": 119.98679844363816,
+    "error_3d_percent_of_max_true_range": 119.98679844393169,
+    "pass_5_percent_3d": false,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.00422222222222,
+     "longitude": 105.843,
+     "height": 12.92,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+    },
+    "inflight_drone_latency_sec": 6.809455565999997,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_1",
+      "pixel_uv": [
+       326.0,
+       2292.0
+      ],
+      "gps": [
+       21.004414,
+       105.843432,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 2.9149556159973145,
+      "range_raw_m": 3.4072090692535655,
+      "range_scaled_m": 0.5,
+      "ground_range_m": 0.1,
+      "wnls_weight": 1.232111345562984,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_2",
+      "pixel_uv": [
+       951.0,
+       2055.0
+      ],
+      "gps": [
+       21.004382,
+       105.843622,
+       0.0
+      ],
+      "enu_m": [
+       19.753799609485394,
+       -3.542934967064969,
+       -3.156589086009793e-05
+      ],
+      "depth_z_m": 3.895601987838745,
+      "range_raw_m": 4.18213336780249,
+      "range_scaled_m": 0.5,
+      "ground_range_m": 0.1,
+      "wnls_weight": 1.7675575907618712,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_3",
+      "pixel_uv": [
+       1733.0,
+       1974.0
+      ],
+      "gps": [
+       21.004248,
+       105.84369,
+       0.0
+      ],
+      "enu_m": [
+       26.82360446732819,
+       -18.379014248973867,
+       -8.300412792258526e-05
+      ],
+      "depth_z_m": 4.357100963592529,
+      "range_raw_m": 4.42227956737695,
+      "range_scaled_m": 15.427313466781182,
+      "ground_range_m": 8.430507456183928,
+      "wnls_weight": 0.00033106367514480794,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 6.818582124000386,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:49:49.908533+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG20261023121109.json",
+     "image_path": "/home/pi/DO_PI_24/images/d6 (6).jpg",
+     "image_size_wh": [
+      4096,
+      3072
+     ],
+     "height_m": 12.92,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       576,
+       768
+      ],
+      "landmark_depths_m": [
+       2.9149556159973145,
+       3.895601987838745,
+       4.357100963592529
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        576,
+        768
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.09460514800048259,
+       "inference": 6.693880427999829,
+       "sampling": 1.6277999748126604e-05,
+       "depth_total": 6.78850185400006
+      }
+     },
+     "image_sha256": "b7e787c646e35719f265c9757195869dba0f79514c0414a63cda79d562494de9",
+     "config_sha256": "96798fa97ede1aa4854dc8426b2a355100035bf453e3ba4cb386ec0f715d0fd8",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.001197630000206118,
+      "geometry_solver": 0.020953711999936786,
+      "total_before_report_write": 6.818582124000386
+     },
+     "peak_process_rss_mib": 2941.953125,
+     "process_memory": {
+      "peak_rss_mib": 2941.953125,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 7.395917223869238
+  },
+  {
+   "key": "IMG20261023121116",
+   "wall_s": 7.134749433999787,
+   "inflight_s": 7.116774555999655,
+   "geometry_s": 0.021103712999320123,
+   "z": [
+    2.3692567348480225,
+    3.1083505153656006,
+    3.39782452583313
+   ],
+   "peak_rss_mib": 2941.953125,
+   "may": {
+    "temp_c": 67.75,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     -43.811276803334266,
+     -22.346989504892452,
+     12.92
+    ],
+    "camera_gps_wgs84": [
+     21.004212161213825,
+     105.84301060682587,
+     12.920189766213298
+    ],
+    "height_fixed_m": 12.92,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 6215.0,
+    "scale_s_effective": 3.2989899045815485,
+    "scale_s02_initial": 22.215948418033417,
+    "triangle_sin_conditioning": 0.81262040976577,
+    "cos_alpha_02": 0.9175261551830771,
+    "alpha_02_deg": 23.43293913150551,
+    "L02_m": 32.51605636282701,
+    "pairwise_angles_deg": {
+     "0_1": 10.125896168185418,
+     "0_2": 23.43293913150551,
+     "1_2": 13.546662657174828
+    },
+    "pairwise_distances_m": {
+     "0_1": 20.069005635395925,
+     "0_2": 32.51605636282701,
+     "1_2": 16.43445737436165
+    },
+    "range_rmse_m": 55.93913013279581,
+    "wnls_solver": {
+     "starts": 9,
+     "iterations": 12,
+     "max_iterations": 50,
+     "objective": 5.889910363688409,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": 45.250436705861304,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": true,
+     "prior_compensation_gate": 0.9930973267809352,
+     "sigma_dp_eff": 40.87658055209383,
+     "estimated_pitch_deg": 2.9744114223452103,
+     "estimated_roll_deg": -0.8868989934728264,
+     "chi2_chord": 0.08593359059740968,
+     "chi2_geom": 0.13732263076799286,
+     "crlb_xy_m": 9.187094332846579,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_1",
+      "tree_2",
+      "tree_3"
+     ],
+     "pairwise_index_order": [
+      "tree_1",
+      "tree_2",
+      "tree_3"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_1",
+      "tree_2",
+      "tree_3"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "camera_height_not_below_slant_range",
+      "high_crlb_xy_m"
+     ],
+     "horizontal_fov_deg": 66.77381357305046
+    },
+    "geometry_solver_sec": 0.021103712999320123,
+    "horizontal_error_m": 1.5674599020364148,
+    "vertical_error_m": 0.00019360581429417323,
+    "error_3d_m": 1.5674599139930878,
+    "evaluation_max_true_landmark_range_3d_m": 72.94764487533942,
+    "active_max_true_landmark_range_3d_m": 72.94764487533942,
+    "horizontal_error_percent_of_max_true_range": 2.148746412190626,
+    "error_3d_percent_of_max_true_range": 2.1487464285813855,
+    "pass_5_percent_3d": true,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.00422222222222,
+     "longitude": 105.843,
+     "height": 12.92,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+    },
+    "inflight_drone_latency_sec": 7.116774555999655,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_1",
+      "pixel_uv": [
+       1785.0,
+       4402.0
+      ],
+      "gps": [
+       21.004414,
+       105.843432,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 2.3692567348480225,
+      "range_raw_m": 2.578097568562917,
+      "range_scaled_m": 0.5,
+      "ground_range_m": 0.1,
+      "wnls_weight": 1.292101997969679,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_2",
+      "pixel_uv": [
+       2929.0,
+       3981.0
+      ],
+      "gps": [
+       21.004382,
+       105.843622,
+       0.0
+      ],
+      "enu_m": [
+       19.753799609485394,
+       -3.542934967064969,
+       -3.156589086009793e-05
+      ],
+      "depth_z_m": 3.1083505153656006,
+      "range_raw_m": 3.19518151531605,
+      "range_scaled_m": 8.999948272079747,
+      "ground_range_m": 0.1,
+      "wnls_weight": 1.7078498138126348,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_3",
+      "pixel_uv": [
+       4423.0,
+       3874.0
+      ],
+      "gps": [
+       21.004248,
+       105.84369,
+       0.0
+      ],
+      "enu_m": [
+       26.82360446732819,
+       -18.379014248973867,
+       -8.300412792258526e-05
+      ],
+      "depth_z_m": 3.39782452583313,
+      "range_raw_m": 3.4306592684297765,
+      "range_scaled_m": 23.624559427363927,
+      "ground_range_m": 19.778555642500656,
+      "wnls_weight": 4.8188217686175794e-05,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 7.134671157000412,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:49:56.732842+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG20261023121116.json",
+     "image_path": "/home/pi/DO_PI_24/images/d6 (5).jpg",
+     "image_size_wh": [
+      8192,
+      6144
+     ],
+     "height_m": 12.92,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       576,
+       768
+      ],
+      "landmark_depths_m": [
+       2.3692567348480225,
+       3.1083505153656006,
+       3.39782452583313
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        576,
+        768
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.1993090250007299,
+       "inference": 6.896347410999624,
+       "sampling": 1.440699998056516e-05,
+       "depth_total": 7.095670843000335
+      }
+     },
+     "image_sha256": "db37cd67703e5694baa31db8996ef5d6fb596201a293d7d76f23b5e66bd60527",
+     "config_sha256": "402189efb64fed17689b85e14023d8fa9d8aedc5fee3b9533e61dccbe6a1a1d4",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.0011201860006622155,
+      "geometry_solver": 0.021103712999320123,
+      "total_before_report_write": 7.134671157000412
+     },
+     "peak_process_rss_mib": 2941.953125,
+     "process_memory": {
+      "peak_rss_mib": 2941.953125,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 6.922670769390321
+  },
+  {
+   "key": "IMG20261023121119",
+   "wall_s": 6.974256346000402,
+   "inflight_s": 6.956635487000312,
+   "geometry_s": 0.02133362099993974,
+   "z": [
+    3.9654245376586914,
+    5.232916831970215,
+    5.842240810394287
+   ],
+   "peak_rss_mib": 2941.953125,
+   "may": {
+    "temp_c": 67.2,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     -44.4658431243058,
+     -23.71357856234135,
+     12.92
+    ],
+    "camera_gps_wgs84": [
+     21.004199818149978,
+     105.84300431099842,
+     12.920199253596365
+    ],
+    "height_fixed_m": 12.92,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 6215.0,
+    "scale_s_effective": 1.5640624292322307,
+    "scale_s02_initial": 13.1829184834339,
+    "triangle_sin_conditioning": 0.81262040976577,
+    "cos_alpha_02": 0.9181100947298853,
+    "alpha_02_deg": 23.348663996776907,
+    "L02_m": 32.51605636282701,
+    "pairwise_angles_deg": {
+     "0_1": 9.890780365224778,
+     "0_2": 23.348663996776907,
+     "1_2": 13.679276551226293
+    },
+    "pairwise_distances_m": {
+     "0_1": 20.069005635395925,
+     "0_2": 32.51605636282701,
+     "1_2": 16.43445737436165
+    },
+    "range_rmse_m": 57.96929137533953,
+    "wnls_solver": {
+     "starts": 8,
+     "iterations": 15,
+     "max_iterations": 50,
+     "objective": 5.648464253219407,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": 28.8827506583043,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": true,
+     "prior_compensation_gate": 0.9939797795731811,
+     "sigma_dp_eff": 45.60103493431378,
+     "estimated_pitch_deg": 2.62196542087857,
+     "estimated_roll_deg": -1.4415874730919707,
+     "chi2_chord": 0.18085871275081597,
+     "chi2_geom": 0.19830691174814472,
+     "crlb_xy_m": 9.30860323561527,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_1",
+      "tree_2",
+      "tree_3"
+     ],
+     "pairwise_index_order": [
+      "tree_1",
+      "tree_2",
+      "tree_3"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_1",
+      "tree_2",
+      "tree_3"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "camera_height_not_below_slant_range",
+      "high_crlb_xy_m"
+     ],
+     "horizontal_fov_deg": 66.77381357305046
+    },
+    "geometry_solver_sec": 0.02133362099993974,
+    "horizontal_error_m": 2.520686346734809,
+    "vertical_error_m": 0.00019360581429417323,
+    "error_3d_m": 2.520686354169929,
+    "evaluation_max_true_landmark_range_3d_m": 72.94764487533942,
+    "active_max_true_landmark_range_3d_m": 72.94764487533942,
+    "horizontal_error_percent_of_max_true_range": 3.4554732384334295,
+    "error_3d_percent_of_max_true_range": 3.4554732486258355,
+    "pass_5_percent_3d": true,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.00422222222222,
+     "longitude": 105.843,
+     "height": 12.92,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+    },
+    "inflight_drone_latency_sec": 6.956635487000312,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_1",
+      "pixel_uv": [
+       640.0,
+       4465.0
+      ],
+      "gps": [
+       21.004414,
+       105.843432,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 3.9654245376586914,
+      "range_raw_m": 4.623513056106926,
+      "range_scaled_m": 0.5,
+      "ground_range_m": 0.1,
+      "wnls_weight": 1.2331834281231866,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_2",
+      "pixel_uv": [
+       1896.0,
+       4017.0
+      ],
+      "gps": [
+       21.004382,
+       105.843622,
+       0.0
+      ],
+      "enu_m": [
+       19.753799609485394,
+       -3.542934967064969,
+       -3.156589086009793e-05
+      ],
+      "depth_z_m": 5.232916831970215,
+      "range_raw_m": 5.607829447522264,
+      "range_scaled_m": 5.929047943094163,
+      "ground_range_m": 0.1,
+      "wnls_weight": 1.7667291829465086,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_3",
+      "pixel_uv": [
+       3475.0,
+       3885.0
+      ],
+      "gps": [
+       21.004248,
+       105.84369,
+       0.0
+      ],
+      "enu_m": [
+       26.82360446732819,
+       -18.379014248973867,
+       -8.300412792258526e-05
+      ],
+      "depth_z_m": 5.842240810394287,
+      "range_raw_m": 5.920862003356307,
+      "range_scaled_m": 20.881483261021266,
+      "ground_range_m": 16.404505428288783,
+      "wnls_weight": 8.73889303051616e-05,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 6.974182068000118,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:50:03.874943+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG20261023121119.json",
+     "image_path": "/home/pi/DO_PI_24/images/d6 (4).jpg",
+     "image_size_wh": [
+      8192,
+      6144
+     ],
+     "height_m": 12.92,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       576,
+       768
+      ],
+      "landmark_depths_m": [
+       3.9654245376586914,
+       5.232916831970215,
+       5.842240810394287
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        576,
+        768
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.19760476800001925,
+       "inference": 6.737682635000056,
+       "sampling": 1.4463000297837425e-05,
+       "depth_total": 6.935301866000373
+      }
+     },
+     "image_sha256": "657e5a4e996437f0aba8b08ea1f6dadea797a5250b25e2f8876b69d34f76416f",
+     "config_sha256": "8da9c201c256acb309426db0ebdb8b28719b836a6c221a7f9af31f496c2c4962",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.001173223000478174,
+      "geometry_solver": 0.02133362099993974,
+      "total_before_report_write": 6.974182068000118
+     },
+     "peak_process_rss_mib": 2941.953125,
+     "process_memory": {
+      "peak_rss_mib": 2941.953125,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 7.681455856631186
+  },
+  {
+   "key": "IMG20261023121124",
+   "wall_s": 7.144717526000022,
+   "inflight_s": 7.127534722999371,
+   "geometry_s": 0.0054500209998877835,
+   "z": [
+    6.219522953033447,
+    7.183781623840332,
+    7.29232120513916
+   ],
+   "peak_rss_mib": 2941.953125,
+   "may": {
+    "temp_c": 68.3,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     -63.513588321681965,
+     -17.06248504430029,
+     12.92
+    ],
+    "camera_gps_wgs84": [
+     21.004227890343753,
+     105.8430111025932,
+     12.920339045114815
+    ],
+    "height_fixed_m": 12.92,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 6215.0,
+    "scale_s_effective": 9.666610589009625,
+    "scale_s02_initial": 9.59724605623563,
+    "triangle_sin_conditioning": 0.4585135678784823,
+    "cos_alpha_02": 0.514813838490628,
+    "alpha_02_deg": 59.01498749543142,
+    "L02_m": 74.56136948009016,
+    "pairwise_angles_deg": {
+     "0_1": 31.52607786894383,
+     "0_2": 59.01498749543142,
+     "1_2": 27.532775387220426
+    },
+    "pairwise_distances_m": {
+     "0_1": 38.63856400427919,
+     "0_2": 74.56136948009016,
+     "1_2": 38.08842821309228
+    },
+    "range_rmse_m": 1.555181575084382,
+    "wnls_solver": {
+     "starts": 12,
+     "iterations": 6,
+     "max_iterations": 50,
+     "objective": 0.25594456663476695,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": null,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": false,
+     "prior_compensation_gate": 0.8590489167790515,
+     "sigma_dp_eff": 9.06333168171963,
+     "estimated_pitch_deg": 3.261717701163599,
+     "estimated_roll_deg": -0.7878756992108912,
+     "chi2_chord": 0.007116586015774119,
+     "chi2_geom": 0.019645468260187014,
+     "crlb_xy_m": 8.195193111811806,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_2",
+      "tree_4",
+      "tree_6"
+     ],
+     "pairwise_index_order": [
+      "tree_2",
+      "tree_4",
+      "tree_6"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_2",
+      "tree_4",
+      "tree_6"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "high_crlb_xy_m"
+     ],
+     "horizontal_fov_deg": 66.77381357305046
+    },
+    "geometry_solver_sec": 0.0054500209998877835,
+    "horizontal_error_m": 1.3138737311423658,
+    "vertical_error_m": 0.00035235733612992703,
+    "error_3d_m": 1.3138737783903194,
+    "evaluation_max_true_landmark_range_3d_m": 82.29533266281739,
+    "active_max_true_landmark_range_3d_m": 82.29533266281739,
+    "horizontal_error_percent_of_max_true_range": 1.596534929296178,
+    "error_3d_percent_of_max_true_range": 1.5965349867088547,
+    "pass_5_percent_3d": true,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.00422222222222,
+     "longitude": 105.843,
+     "height": 12.92,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+    },
+    "inflight_drone_latency_sec": 7.127534722999371,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_2",
+      "pixel_uv": [
+       685.0,
+       4040.0
+      ],
+      "gps": [
+       21.004382,
+       105.843622,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 6.219522953033447,
+      "range_raw_m": 7.160496898547115,
+      "range_scaled_m": 68.59209715252132,
+      "ground_range_m": 67.36430354261019,
+      "wnls_weight": 0.8931984420577922,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_4",
+      "pixel_uv": [
+       4425.0,
+       3840.0
+      ],
+      "gps": [
+       21.004037,
+       105.843678,
+       0.0
+      ],
+      "enu_m": [
+       5.822185897800436,
+       -38.19739231505719,
+       -0.00011765612043893801
+      ],
+      "depth_z_m": 7.183781623840332,
+      "range_raw_m": 7.248404712921236,
+      "range_scaled_m": 71.51527642501264,
+      "ground_range_m": 70.33850525777451,
+      "wnls_weight": 1.5239023791243136,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_6",
+      "pixel_uv": [
+       7795.0,
+       3910.0
+      ],
+      "gps": [
+       21.003711,
+       105.843561,
+       0.0
+      ],
+      "enu_m": [
+       -6.34203769987327,
+       -74.29115947653472,
+       -0.0004381696490631835
+      ],
+      "depth_z_m": 7.29232120513916,
+      "range_raw_m": 8.542951523092231,
+      "range_scaled_m": 81.62147473730141,
+      "ground_range_m": 80.59235333327975,
+      "wnls_weight": 0.5828991788178939,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 7.144645397000204,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:50:10.856457+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG20261023121124.json",
+     "image_path": "/home/pi/DO_PI_24/images/d6 (3).jpg",
+     "image_size_wh": [
+      8192,
+      6144
+     ],
+     "height_m": 12.92,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       576,
+       768
+      ],
+      "landmark_depths_m": [
+       6.219522953033447,
+       7.183781623840332,
+       7.29232120513916
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        576,
+        768
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.19872401199972956,
+       "inference": 6.923346540999773,
+       "sampling": 1.4148999980534427e-05,
+       "depth_total": 7.1220847019994835
+      }
+     },
+     "image_sha256": "c7c847152096686b73d9d26320e3adc0eab5cdddcff00c182d5be6b591017f70",
+     "config_sha256": "1524c1dbc4e1a94714589cc073a28624eb861fc97589efc471ad7e581e440ec4",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.0011450199999671895,
+      "geometry_solver": 0.0054500209998877835,
+      "total_before_report_write": 7.144645397000204
+     },
+     "peak_process_rss_mib": 2941.953125,
+     "process_memory": {
+      "peak_rss_mib": 2941.953125,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 7.515917313885635
+  },
+  {
+   "key": "IMG20261023121127",
+   "wall_s": 7.115522991000034,
+   "inflight_s": 7.097976557999573,
+   "geometry_s": 0.018867860999307595,
+   "z": [
+    8.307053565979004,
+    9.609044075012207,
+    7.523893356323242
+   ],
+   "peak_rss_mib": 2941.953125,
+   "may": {
+    "temp_c": 67.75,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     -77.52298198260257,
+     -19.482526989092687,
+     12.92
+    ],
+    "camera_gps_wgs84": [
+     21.004072031957346,
+     105.84294435578846,
+     12.920500840060413
+    ],
+    "height_fixed_m": 12.92,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 6215.0,
+    "scale_s_effective": 7.622929738412654,
+    "scale_s02_initial": 7.979343743674083,
+    "triangle_sin_conditioning": 0.9544847453099147,
+    "cos_alpha_02": 0.5255950332258552,
+    "alpha_02_deg": 58.29169076047512,
+    "L02_m": 71.42528808642207,
+    "pairwise_angles_deg": {
+     "0_1": 46.17239251118137,
+     "0_2": 58.29169076047512,
+     "1_2": 12.518658826683797
+    },
+    "pairwise_distances_m": {
+     "0_1": 60.949016478074554,
+     "0_2": 71.42528808642207,
+     "1_2": 23.26110215723019
+    },
+    "range_rmse_m": 0.9420361597948819,
+    "wnls_solver": {
+     "starts": 11,
+     "iterations": 7,
+     "max_iterations": 50,
+     "objective": 0.8708694143666211,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": 40.85020405505867,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": false,
+     "prior_compensation_gate": 0.8754753769749308,
+     "sigma_dp_eff": 10.08795075197856,
+     "estimated_pitch_deg": 2.4084702212376805,
+     "estimated_roll_deg": 0.8119129164931825,
+     "chi2_chord": 0.24263391355367495,
+     "chi2_geom": 0.1363717784541486,
+     "crlb_xy_m": 13.256698194046264,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_3",
+      "tree_6",
+      "tree_7"
+     ],
+     "pairwise_index_order": [
+      "tree_3",
+      "tree_6",
+      "tree_7"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_3",
+      "tree_6",
+      "tree_7"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "high_crlb_xy_m"
+     ],
+     "horizontal_fov_deg": 66.77381357305046
+    },
+    "geometry_solver_sec": 0.018867860999307595,
+    "horizontal_error_m": 17.60627616745419,
+    "vertical_error_m": 0.0004038998218867107,
+    "error_3d_m": 17.606276172087057,
+    "evaluation_max_true_landmark_range_3d_m": 82.2953326628174,
+    "active_max_true_landmark_range_3d_m": 82.2953326628174,
+    "horizontal_error_percent_of_max_true_range": 21.394015429272386,
+    "error_3d_percent_of_max_true_range": 21.394015434901945,
+    "pass_5_percent_3d": false,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.00422222222222,
+     "longitude": 105.843,
+     "height": 12.92,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+    },
+    "inflight_drone_latency_sec": 7.097976557999573,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_3",
+      "pixel_uv": [
+       780.0,
+       3990.0
+      ],
+      "gps": [
+       21.004248,
+       105.84369,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 8.307053565979004,
+      "range_raw_m": 9.49511387623924,
+      "range_scaled_m": 80.11570195159153,
+      "ground_range_m": 79.06705571346544,
+      "wnls_weight": 0.7462813989027944,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_6",
+      "pixel_uv": [
+       6175.0,
+       3910.0
+      ],
+      "gps": [
+       21.003711,
+       105.843561,
+       0.0
+      ],
+      "enu_m": [
+       -13.41185021518022,
+       -59.45506608662119,
+       -0.0002927137757973154
+      ],
+      "depth_z_m": 9.609044075012207,
+      "range_raw_m": 10.21491385574715,
+      "range_scaled_m": 77.83660593260097,
+      "ground_range_m": 76.7567798914035,
+      "wnls_weight": 1.0894797925219866,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_7",
+      "pixel_uv": [
+       7815.0,
+       4325.0
+      ],
+      "gps": [
+       21.003694,
+       105.843338,
+       0.0
+      ],
+      "enu_m": [
+       -36.59668069987071,
+       -61.33722148760006,
+       -0.0004014866761244331
+      ],
+      "depth_z_m": 7.523893356323242,
+      "range_raw_m": 8.89831362126723,
+      "range_scaled_m": 60.60925554086825,
+      "ground_range_m": 59.21608803898959,
+      "wnls_weight": 1.1642388085752189,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 7.115445010000258,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:50:18.008727+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG20261023121127.json",
+     "image_path": "/home/pi/DO_PI_24/images/d6 (2).jpg",
+     "image_size_wh": [
+      8192,
+      6144
+     ],
+     "height_m": 12.92,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       576,
+       768
+      ],
+      "landmark_depths_m": [
+       8.307053565979004,
+       9.609044075012207,
+       7.523893356323242
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        576,
+        768
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.19678995800040866,
+       "inference": 6.882304238999495,
+       "sampling": 1.4500000361294951e-05,
+       "depth_total": 7.079108697000265
+      }
+     },
+     "image_sha256": "88d27232c869d2e0cd5c56c19275f7020996be86379239dcc7d2f3e36e5ca6cb",
+     "config_sha256": "0d271012627773e95ce792995a821354bb1f0eb768506bdca362f603b5bd745e",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.001129463000324904,
+      "geometry_solver": 0.018867860999307595,
+      "total_before_report_write": 7.115445010000258
+     },
+     "peak_process_rss_mib": 2941.953125,
+     "process_memory": {
+      "peak_rss_mib": 2941.953125,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 7.252550487581321
+  },
+  {
+   "key": "IMG20261023121201",
+   "wall_s": 7.1930717639997965,
+   "inflight_s": 7.174907532999896,
+   "geometry_s": 0.005783798999800638,
+   "z": [
+    3.619319438934326,
+    5.392752170562744,
+    5.493139266967773
+   ],
+   "peak_rss_mib": 2941.953125,
+   "may": {
+    "temp_c": 67.75,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     -46.08475332005308,
+     -32.590666748435055,
+     12.92
+    ],
+    "camera_gps_wgs84": [
+     21.004119640146758,
+     105.84298873995539,
+     12.92025013640523
+    ],
+    "height_fixed_m": 12.92,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 6215.0,
+    "scale_s_effective": 13.016762970453797,
+    "scale_s02_initial": 12.650251460758692,
+    "triangle_sin_conditioning": 0.5614920542011214,
+    "cos_alpha_02": 0.5271545017136788,
+    "alpha_02_deg": 58.18660318753302,
+    "L02_m": 68.64042090256949,
+    "pairwise_angles_deg": {
+     "0_1": 41.44779992645461,
+     "0_2": 58.18660318753302,
+     "1_2": 16.863289701725556
+    },
+    "pairwise_distances_m": {
+     "0_1": 48.95291310029368,
+     "0_2": 68.64042090256949,
+     "1_2": 22.389002603254625
+    },
+    "range_rmse_m": 0.525618080782047,
+    "wnls_solver": {
+     "starts": 12,
+     "iterations": 7,
+     "max_iterations": 50,
+     "objective": 0.21007084885972832,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": null,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": false,
+     "prior_compensation_gate": 0.8740506646647338,
+     "sigma_dp_eff": 8.98285130117799,
+     "estimated_pitch_deg": 2.678418794479131,
+     "estimated_roll_deg": 1.1824744884505518,
+     "chi2_chord": 0.03546053595329873,
+     "chi2_geom": 0.023654143081583246,
+     "crlb_xy_m": 11.616307017057544,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_1",
+      "tree_4",
+      "tree_5"
+     ],
+     "pairwise_index_order": [
+      "tree_1",
+      "tree_4",
+      "tree_5"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_1",
+      "tree_4",
+      "tree_5"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "high_crlb_xy_m"
+     ],
+     "horizontal_fov_deg": 66.77381357305046
+    },
+    "geometry_solver_sec": 0.005783798999800638,
+    "horizontal_error_m": 11.417785496409966,
+    "vertical_error_m": 0.00019360581429417323,
+    "error_3d_m": 11.417785498051405,
+    "evaluation_max_true_landmark_range_3d_m": 82.63359567032697,
+    "active_max_true_landmark_range_3d_m": 82.63359567032697,
+    "horizontal_error_percent_of_max_true_range": 13.817364963715352,
+    "error_3d_percent_of_max_true_range": 13.81736496570176,
+    "pass_5_percent_3d": false,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.00422222222222,
+     "longitude": 105.843,
+     "height": 12.92,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+    },
+    "inflight_drone_latency_sec": 7.174907532999896,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_1",
+      "pixel_uv": [
+       675.0,
+       4475.0
+      ],
+      "gps": [
+       21.004414,
+       105.843432,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 3.619319438934326,
+      "range_raw_m": 4.21141271237937,
+      "range_scaled_m": 57.06637554359444,
+      "ground_range_m": 55.5845735585203,
+      "wnls_weight": 1.1937370065440112,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_4",
+      "pixel_uv": [
+       5530.0,
+       3875.0
+      ],
+      "gps": [
+       21.004037,
+       105.843678,
+       0.0
+      ],
+      "enu_m": [
+       25.576030909451944,
+       -41.74032036158924,
+       -0.0001885797271186249
+      ],
+      "depth_z_m": 5.392752170562744,
+      "range_raw_m": 5.578125982554354,
+      "range_scaled_m": 73.67765891117848,
+      "ground_range_m": 72.53596452585604,
+      "wnls_weight": 1.1874501887025855,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_5",
+      "pixel_uv": [
+       7680.0,
+       3905.0
+      ],
+      "gps": [
+       21.003835,
+       105.843668,
+       0.0
+      ],
+      "enu_m": [
+       24.536387874761463,
+       -64.10517180074831,
+       -0.00037108052130663873
+      ],
+      "depth_z_m": 5.493139266967773,
+      "range_raw_m": 6.383660621959255,
+      "range_scaled_m": 78.46514668110296,
+      "ground_range_m": 77.39407764699205,
+      "wnls_weight": 0.6188128047534036,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 7.192996041000697,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:50:25.133390+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG20261023121201.json",
+     "image_path": "/home/pi/DO_PI_24/images/d6 (1).jpg",
+     "image_size_wh": [
+      8192,
+      6144
+     ],
+     "height_m": 12.92,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       576,
+       768
+      ],
+      "landmark_depths_m": [
+       3.619319438934326,
+       5.392752170562744,
+       5.493139266967773
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        576,
+        768
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.20003733199973794,
+       "inference": 6.969071790999806,
+       "sampling": 1.461100055166753e-05,
+       "depth_total": 7.169123734000095
+      }
+     },
+     "image_sha256": "1d44acf77a92cf182488709aa6d262d1e4a40f560177ffdb81ddbf4a677b464a",
+     "config_sha256": "39ea39191fa6ca1d6bbe7fa7feb0d9f7962d6b5b4b018712fb8295b9b4beb810",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.0011394260000088252,
+      "geometry_solver": 0.005783798999800638,
+      "total_before_report_write": 7.192996041000697
+     },
+     "peak_process_rss_mib": 2941.953125,
+     "process_memory": {
+      "peak_rss_mib": 2941.953125,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 6.97588259158053
+  },
+  {
+   "key": "IMG_3645",
+   "wall_s": 7.596564138999383,
+   "inflight_s": 7.589439506000417,
+   "geometry_s": 0.018503361000512086,
+   "z": [
+    6.831051349639893,
+    8.436566352844238,
+    6.624683380126953
+   ],
+   "peak_rss_mib": 2953.46875,
+   "may": {
+    "temp_c": 69.4,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     67.00030191144154,
+     -24.27791191984976,
+     14.87
+    ],
+    "camera_gps_wgs84": [
+     21.00387592734705,
+     105.84373355600857,
+     14.870398213155568
+    ],
+    "height_fixed_m": 14.87,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 3000.0,
+    "scale_s_effective": 9.572993569962794,
+    "scale_s02_initial": 9.776086689818946,
+    "triangle_sin_conditioning": 0.9860599815290535,
+    "cos_alpha_02": 0.7474675377481359,
+    "alpha_02_deg": 41.62851818560914,
+    "L02_m": 50.240935846504314,
+    "pairwise_angles_deg": {
+     "0_1": 24.86492654209347,
+     "0_2": 41.62851818560914,
+     "1_2": 17.098875029724642
+    },
+    "pairwise_distances_m": {
+     "0_1": 36.53128108884221,
+     "0_2": 50.240935846504314,
+     "1_2": 28.943896653141962
+    },
+    "range_rmse_m": 0.39801442562500594,
+    "wnls_solver": {
+     "starts": 11,
+     "iterations": 11,
+     "max_iterations": 50,
+     "objective": 0.4103609203574147,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": 60.88276331525784,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": false,
+     "prior_compensation_gate": 0.8517438793664287,
+     "sigma_dp_eff": 9.222586875375779,
+     "estimated_pitch_deg": -2.720937291778995,
+     "estimated_roll_deg": 0.27320231234038655,
+     "chi2_chord": 0.003919732312993377,
+     "chi2_geom": 0.0669157515036971,
+     "crlb_xy_m": 9.732871710891922,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_1",
+      "tree_3",
+      "tree_5"
+     ],
+     "pairwise_index_order": [
+      "tree_1",
+      "tree_3",
+      "tree_5"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_1",
+      "tree_3",
+      "tree_5"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "high_crlb_xy_m"
+     ],
+     "horizontal_fov_deg": 67.80220150071533
+    },
+    "geometry_solver_sec": 0.018503361000512086,
+    "horizontal_error_m": 2.3347572711413096,
+    "vertical_error_m": 1.950417267941848,
+    "error_3d_m": 3.0422391481001223,
+    "evaluation_max_true_landmark_range_3d_m": 86.66561284615514,
+    "active_max_true_landmark_range_3d_m": 86.66561284615514,
+    "horizontal_error_percent_of_max_true_range": 2.693983454874847,
+    "error_3d_percent_of_max_true_range": 3.5103186237205373,
+    "pass_5_percent_3d": true,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.003884646696555,
+     "longitude": 105.84375400309402,
+     "height": 12.92,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+    },
+    "inflight_drone_latency_sec": 7.589439506000417,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_1",
+      "pixel_uv": [
+       786.0,
+       2337.0
+      ],
+      "gps": [
+       21.00409520688581,
+       105.8430891237966,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 6.831051349639893,
+      "range_raw_m": 7.618153726745336,
+      "range_scaled_m": 72.77857331593803,
+      "ground_range_m": 71.24327220098307,
+      "wnls_weight": 0.9278639152261439,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_3",
+      "pixel_uv": [
+       2187.0,
+       2201.0
+      ],
+      "gps": [
+       21.00441884712776,
+       105.84315752011592,
+       0.0
+      ],
+      "enu_m": [
+       7.110983443529573,
+       35.832504970303006,
+       -0.00010516398772944509
+      ],
+      "depth_z_m": 8.436566352844238,
+      "range_raw_m": 8.669555225545169,
+      "range_scaled_m": 85.72625314876144,
+      "ground_range_m": 84.42671645478981,
+      "wnls_weight": 0.9641274590235892,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_5",
+      "pixel_uv": [
+       3154.0,
+       2358.0
+      ],
+      "gps": [
+       21.00441133517663,
+       105.84343579927338,
+       0.0
+      ],
+      "enu_m": [
+       36.04292926190078,
+       35.00084120296016,
+       -0.00019835374501663968
+      ],
+      "depth_z_m": 6.624683380126953,
+      "range_raw_m": 7.327444201552713,
+      "range_scaled_m": 67.98019560870866,
+      "ground_range_m": 66.3338842215543,
+      "wnls_weight": 1.1080086257502673,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 7.59649045399965,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:50:32.452071+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG_3645.json",
+     "image_path": "/home/pi/DO_PI_24/images/IMG_3645.HEIC",
+     "image_size_wh": [
+      4032,
+      3024
+     ],
+     "height_m": 14.87,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       576,
+       768
+      ],
+      "landmark_depths_m": [
+       6.831051349639893,
+       8.436566352844238,
+       6.624683380126953
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        576,
+        768
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.3948151289996531,
+       "inference": 7.176105534999806,
+       "sampling": 1.548100044601597e-05,
+       "depth_total": 7.570936144999905
+      }
+     },
+     "image_sha256": "4c8834c24502332ab1b02c48156bb1ece4e4bc9a39e3979d5314f904427d2cd7",
+     "config_sha256": "f41706438aff50b44bb2c59128dd660f6e6b28df3dff3c9afeb5b772d263980b",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.0042855940000663395,
+      "geometry_solver": 0.018503361000512086,
+      "total_before_report_write": 7.59649045399965
+     },
+     "peak_process_rss_mib": 2953.46875,
+     "process_memory": {
+      "peak_rss_mib": 2953.46875,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 6.712531112655789
+  },
+  {
+   "key": "IMG_3646",
+   "wall_s": 7.646394112000053,
+   "inflight_s": 7.639228684000045,
+   "geometry_s": 0.01850363900030061,
+   "z": [
+    7.3756937980651855,
+    9.069281578063965,
+    7.17655611038208
+   ],
+   "peak_rss_mib": 2953.46875,
+   "may": {
+    "temp_c": 69.4,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     66.66866320259739,
+     -25.071250295202084,
+     14.87
+    ],
+    "camera_gps_wgs84": [
+     21.00386876191966,
+     105.8437303661615,
+     14.8703978266567
+    ],
+    "height_fixed_m": 14.87,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 3000.0,
+    "scale_s_effective": 8.884708643510509,
+    "scale_s02_initial": 9.082725457844974,
+    "triangle_sin_conditioning": 0.9860599815290535,
+    "cos_alpha_02": 0.7489226029039406,
+    "alpha_02_deg": 41.50286357385627,
+    "L02_m": 50.240935846504314,
+    "pairwise_angles_deg": {
+     "0_1": 24.714452262014472,
+     "0_2": 41.50286357385627,
+     "1_2": 17.12258928309455
+    },
+    "pairwise_distances_m": {
+     "0_1": 36.53128108884221,
+     "0_2": 50.240935846504314,
+     "1_2": 28.943896653141962
+    },
+    "range_rmse_m": 0.41826108511941096,
+    "wnls_solver": {
+     "starts": 11,
+     "iterations": 9,
+     "max_iterations": 50,
+     "objective": 0.38372229986669104,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": 60.14895620958082,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": false,
+     "prior_compensation_gate": 0.8541886577986169,
+     "sigma_dp_eff": 9.355918448020757,
+     "estimated_pitch_deg": -3.2704183487975813,
+     "estimated_roll_deg": 0.4656584576179153,
+     "chi2_chord": 0.003644556202739292,
+     "chi2_geom": 0.061463080972181124,
+     "crlb_xy_m": 9.744178336134846,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_1",
+      "tree_3",
+      "tree_5"
+     ],
+     "pairwise_index_order": [
+      "tree_1",
+      "tree_3",
+      "tree_5"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_1",
+      "tree_3",
+      "tree_5"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "high_crlb_xy_m"
+     ],
+     "horizontal_fov_deg": 67.80220150071533
+    },
+    "geometry_solver_sec": 0.01850363900030061,
+    "horizontal_error_m": 3.021960270250473,
+    "vertical_error_m": 1.950417267941848,
+    "error_3d_m": 3.596716751991746,
+    "evaluation_max_true_landmark_range_3d_m": 86.66561284615514,
+    "active_max_true_landmark_range_3d_m": 86.66561284615514,
+    "horizontal_error_percent_of_max_true_range": 3.48691963399015,
+    "error_3d_percent_of_max_true_range": 4.150108253865895,
+    "pass_5_percent_3d": true,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.003884646696555,
+     "longitude": 105.84375400309402,
+     "height": 12.92,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+    },
+    "inflight_drone_latency_sec": 7.639228684000045,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_1",
+      "pixel_uv": [
+       798.0,
+       2372.0
+      ],
+      "gps": [
+       21.00409520688581,
+       105.8430891237966,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 7.3756937980651855,
+      "range_raw_m": 8.236420381419306,
+      "range_scaled_m": 72.78685060288072,
+      "ground_range_m": 71.25172784351322,
+      "wnls_weight": 0.9389886369458315,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_3",
+      "pixel_uv": [
+       2192.0,
+       2228.0
+      ],
+      "gps": [
+       21.00441884712776,
+       105.84315752011592,
+       0.0
+      ],
+      "enu_m": [
+       7.110983443529573,
+       35.832504970303006,
+       -0.00010516398772944509
+      ],
+      "depth_z_m": 9.069281578063965,
+      "range_raw_m": 9.339174141280767,
+      "range_scaled_m": 86.0320797642642,
+      "ground_range_m": 84.73723338047249,
+      "wnls_weight": 0.9637290805632143,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_5",
+      "pixel_uv": [
+       3164.0,
+       2380.0
+      ],
+      "gps": [
+       21.00441133517663,
+       105.84343579927338,
+       0.0
+      ],
+      "enu_m": [
+       36.04292926190078,
+       35.00084120296016,
+       -0.00019835374501663968
+      ],
+      "depth_z_m": 7.17655611038208,
+      "range_raw_m": 7.959663146279555,
+      "range_scaled_m": 68.4926883919381,
+      "ground_range_m": 66.85899762990327,
+      "wnls_weight": 1.0972822824909545,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 7.646317667999938,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:50:40.057610+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG_3646.json",
+     "image_path": "/home/pi/DO_PI_24/images/IMG_3646.HEIC",
+     "image_size_wh": [
+      4032,
+      3024
+     ],
+     "height_m": 14.87,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       576,
+       768
+      ],
+      "landmark_depths_m": [
+       7.3756937980651855,
+       9.069281578063965,
+       7.17655611038208
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        576,
+        768
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.4169186270000864,
+       "inference": 7.203790603000016,
+       "sampling": 1.5814999642316252e-05,
+       "depth_total": 7.620725044999745
+      }
+     },
+     "image_sha256": "844b6bfb04fc2e117394aa4da8482db966f60589788315d4a2edf0fecdf2c73c",
+     "config_sha256": "1773bc5b69332c9886b574504a40c9b769ac0b8156345edefbb6a0fa257f60f5",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.004437335000147868,
+      "geometry_solver": 0.01850363900030061,
+      "total_before_report_write": 7.646317667999938
+     },
+     "peak_process_rss_mib": 2953.46875,
+     "process_memory": {
+      "peak_rss_mib": 2953.46875,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 7.7088830999288085
+  },
+  {
+   "key": "IMG_3924",
+   "wall_s": 7.691857713999525,
+   "inflight_s": 7.68283208000048,
+   "geometry_s": 0.009180134000416729,
+   "z": [
+    6.094402313232422,
+    6.743363857269287,
+    7.943295001983643
+   ],
+   "peak_rss_mib": 2953.46875,
+   "may": {
+    "temp_c": 69.95,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     -1.7497987126198702,
+     -22.25388828685418,
+     14.87
+    ],
+    "camera_gps_wgs84": [
+     21.00386500267942,
+     105.84410816982849,
+     14.87003927398473
+    ],
+    "height_fixed_m": 14.87,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 3000.0,
+    "scale_s_effective": 3.847491752071329,
+    "scale_s02_initial": 3.839385134575694,
+    "triangle_sin_conditioning": 0.04344738287518737,
+    "cos_alpha_02": 0.813372881680202,
+    "alpha_02_deg": 35.57320762340152,
+    "L02_m": 19.583812735048525,
+    "pairwise_angles_deg": {
+     "0_1": 15.847264388037486,
+     "0_2": 35.57320762340152,
+     "1_2": 19.7260604547455
+    },
+    "pairwise_distances_m": {
+     "0_1": 8.244907455695323,
+     "0_2": 19.583812735048525,
+     "1_2": 11.34341432553216
+    },
+    "range_rmse_m": 1.1585802411437167,
+    "wnls_solver": {
+     "starts": 12,
+     "iterations": 9,
+     "max_iterations": 50,
+     "objective": 0.5647336317419841,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": null,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": false,
+     "prior_compensation_gate": 0.8924413407782664,
+     "sigma_dp_eff": 4.19232049839136,
+     "estimated_pitch_deg": 12.48477450680096,
+     "estimated_roll_deg": -0.35187595956688383,
+     "chi2_chord": 0.09545190866889754,
+     "chi2_geom": 0.048359722362346654,
+     "crlb_xy_m": 5.076631631087207,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_1",
+      "tree_2",
+      "tree_4"
+     ],
+     "pairwise_index_order": [
+      "tree_1",
+      "tree_2",
+      "tree_4"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_1",
+      "tree_2",
+      "tree_4"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "weak_triangle_sin_below_0_15"
+     ],
+     "horizontal_fov_deg": 53.49620832584292
+    },
+    "geometry_solver_sec": 0.009180134000416729,
+    "horizontal_error_m": 0.6195301609119576,
+    "vertical_error_m": 3.787030205515407e-05,
+    "error_3d_m": 0.6195301620694151,
+    "evaluation_max_true_landmark_range_3d_m": 33.4270256601946,
+    "active_max_true_landmark_range_3d_m": 33.4270256601946,
+    "horizontal_error_percent_of_max_true_range": 1.853381055227128,
+    "error_3d_percent_of_max_true_range": 1.853381058689768,
+    "pass_5_percent_3d": true,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.003869,
+     "longitude": 105.844104,
+     "height": 14.87,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 14.87 m."
+    },
+    "inflight_drone_latency_sec": 7.68283208000048,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_1",
+      "pixel_uv": [
+       568.0,
+       3268.0
+      ],
+      "gps": [
+       21.004066,
+       105.844125,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 6.094402313232422,
+      "range_raw_m": 6.87664180429024,
+      "range_scaled_m": 25.382920631600086,
+      "ground_range_m": 20.57123622415798,
+      "wnls_weight": 1.2275604741531196,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_2",
+      "pixel_uv": [
+       1476.0,
+       3080.0
+      ],
+      "gps": [
+       21.0040595,
+       105.844204,
+       0.0
+      ],
+      "enu_m": [
+       8.213439589331891,
+       -0.7196589924037076,
+       -5.326153885554294e-06
+      ],
+      "depth_z_m": 6.743363857269287,
+      "range_raw_m": 7.155380956368787,
+      "range_scaled_m": 28.82862871595006,
+      "ground_range_m": 24.697626915196842,
+      "wnls_weight": 1.1135824180957399,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_4",
+      "pixel_uv": [
+       2568.0,
+       2860.0
+      ],
+      "gps": [
+       21.004055,
+       105.844313,
+       0.0
+      ],
+      "enu_m": [
+       19.545907457634705,
+       -1.2178763886888113,
+       -3.0052811099354046e-05
+      ],
+      "depth_z_m": 7.943295001983643,
+      "range_raw_m": 8.712503625479588,
+      "range_scaled_m": 33.3022523472337,
+      "ground_range_m": 29.79802372016183,
+      "wnls_weight": 0.6588571077511409,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 7.69178212099996,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:50:47.717298+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG_3924.json",
+     "image_path": "/home/pi/DO_PI_24/images/IMG_3924.HEIC",
+     "image_size_wh": [
+      3024,
+      4032
+     ],
+     "height_m": 14.87,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       768,
+       576
+      ],
+      "landmark_depths_m": [
+       6.094402313232422,
+       6.743363857269287,
+       7.943295001983643
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        768,
+        576
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.530864095000652,
+       "inference": 7.142771831999198,
+       "sampling": 1.601900021341862e-05,
+       "depth_total": 7.673651946000064
+      }
+     },
+     "image_sha256": "33f3e632859949e7207f44fbfe35653fa0e8d2df74508dd5eb30c0b9f581c3fa",
+     "config_sha256": "fba131e7168b5945c0f235a41633c38550ebd5d1061beeb64214783a5c74ce60",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.005328835999534931,
+      "geometry_solver": 0.009180134000416729,
+      "total_before_report_write": 7.69178212099996
+     },
+     "peak_process_rss_mib": 2953.46875,
+     "process_memory": {
+      "peak_rss_mib": 2953.46875,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 7.197673533359568
+  },
+  {
+   "key": "IMG_3925",
+   "wall_s": 7.729474847999882,
+   "inflight_s": 7.720181714000319,
+   "geometry_s": 0.009042227000463754,
+   "z": [
+    5.298628330230713,
+    5.965794563293457,
+    7.116980075836182
+   ],
+   "peak_rss_mib": 2953.46875,
+   "may": {
+    "temp_c": 70.5,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     -2.3533343250561414,
+     -21.39504583243857,
+     14.87
+    ],
+    "camera_gps_wgs84": [
+     21.003872759751626,
+     105.84410236481226,
+     14.870036513544619
+    ],
+    "height_fixed_m": 14.87,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 3000.0,
+    "scale_s_effective": 4.230247488689271,
+    "scale_s02_initial": 4.2521873708353315,
+    "triangle_sin_conditioning": 0.04344738287518737,
+    "cos_alpha_02": 0.8135304285321775,
+    "alpha_02_deg": 35.55768791060524,
+    "L02_m": 19.583812735048525,
+    "pairwise_angles_deg": {
+     "0_1": 15.837808617277682,
+     "0_2": 35.55768791060524,
+     "1_2": 19.719980609073062
+    },
+    "pairwise_distances_m": {
+     "0_1": 8.244907455695323,
+     "0_2": 19.583812735048525,
+     "1_2": 11.34341432553216
+    },
+    "range_rmse_m": 1.3782324778893291,
+    "wnls_solver": {
+     "starts": 12,
+     "iterations": 8,
+     "max_iterations": 50,
+     "objective": 0.7609753873782148,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": null,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": false,
+     "prior_compensation_gate": 0.9060016001692489,
+     "sigma_dp_eff": 4.460718765620235,
+     "estimated_pitch_deg": 11.77638432352087,
+     "estimated_roll_deg": -0.6218114623030732,
+     "chi2_chord": 0.1303607507729456,
+     "chi2_geom": 0.06592900991799563,
+     "crlb_xy_m": 4.915767430528456,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_1",
+      "tree_2",
+      "tree_4"
+     ],
+     "pairwise_index_order": [
+      "tree_1",
+      "tree_2",
+      "tree_4"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_1",
+      "tree_2",
+      "tree_4"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "weak_triangle_sin_below_0_15"
+     ],
+     "horizontal_fov_deg": 53.49620832584292
+    },
+    "geometry_solver_sec": 0.009042227000463754,
+    "horizontal_error_m": 0.4496475068786298,
+    "vertical_error_m": 3.787030205515407e-05,
+    "error_3d_m": 0.4496475084733899,
+    "evaluation_max_true_landmark_range_3d_m": 33.4270256601946,
+    "active_max_true_landmark_range_3d_m": 33.4270256601946,
+    "horizontal_error_percent_of_max_true_range": 1.345161581079817,
+    "error_3d_percent_of_max_true_range": 1.3451615858506873,
+    "pass_5_percent_3d": true,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.003869,
+     "longitude": 105.844104,
+     "height": 14.87,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 14.87 m."
+    },
+    "inflight_drone_latency_sec": 7.720181714000319,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_1",
+      "pixel_uv": [
+       571.0,
+       3364.0
+      ],
+      "gps": [
+       21.004066,
+       105.844125,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 5.298628330230713,
+      "range_raw_m": 6.042033162201146,
+      "range_scaled_m": 24.374913701883862,
+      "ground_range_m": 19.313713210418282,
+      "wnls_weight": 1.2866451916589585,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_2",
+      "pixel_uv": [
+       1485.0,
+       3157.0
+      ],
+      "gps": [
+       21.0040595,
+       105.844204,
+       0.0
+      ],
+      "enu_m": [
+       8.213439589331891,
+       -0.7196589924037076,
+       -5.326153885554294e-06
+      ],
+      "depth_z_m": 5.965794563293457,
+      "range_raw_m": 6.382938637798404,
+      "range_scaled_m": 28.32002036874898,
+      "ground_range_m": 24.102001893753812,
+      "wnls_weight": 1.0845065010902595,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_4",
+      "pixel_uv": [
+       2579.0,
+       2915.0
+      ],
+      "gps": [
+       21.004055,
+       105.844313,
+       0.0
+      ],
+      "enu_m": [
+       19.545907457634705,
+       -1.2178763886888113,
+       -3.0052811099354046e-05
+      ],
+      "depth_z_m": 7.116980075836182,
+      "range_raw_m": 7.849028481824819,
+      "range_scaled_m": 33.12044861126806,
+      "ground_range_m": 29.59470091824114,
+      "wnls_weight": 0.6288483072507818,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 7.729395588999978,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T08:50:55.419890+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG_3925.json",
+     "image_path": "/home/pi/DO_PI_24/images/IMG_3925.HEIC",
+     "image_size_wh": [
+      3024,
+      4032
+     ],
+     "height_m": 14.87,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "float32",
+      "quantization": {
+       "enabled": false,
+       "scope": "patch_encoder.blocks.*.mlp.fc1"
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 6.248498677000498,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": false,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       768,
+       576
+      ],
+      "landmark_depths_m": [
+       5.298628330230713,
+       5.965794563293457,
+       7.116980075836182
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        768,
+        576
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.5369424380005512,
+       "inference": 7.174180974999217,
+       "sampling": 1.6074000086518936e-05,
+       "depth_total": 7.711139486999855
+      }
+     },
+     "image_sha256": "d3eecee146383e9404e69304feafa82d0cc0eb3c0c2fd44caf313af6f35ed691",
+     "config_sha256": "095bec227684736156710170a52d26f59e4e29732ef950fa979cd13f36c0c86f",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.005509094999979425,
+      "geometry_solver": 0.009042227000463754,
+      "total_before_report_write": 7.729395588999978
+     },
+     "peak_process_rss_mib": 2953.46875,
+     "process_memory": {
+      "peak_rss_mib": 2953.46875,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   },
+   "cong_suat_w": 7.203043694986714
+  }
+ ],
+ "errors": [],
+ "cong_suat_nghi_w": 2.003657857521347,
+ "nap_s": 18.03202739400058,
+ "khoi_dong_s": 7.1749058890000015,
+ "peak_rss_mib": 2953.46875
+}

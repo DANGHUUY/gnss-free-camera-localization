@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Kiểm tra tọa độ bia_da_hust_1</name>
+    <Placemark>
+      <name>Camera (ground_truth_gps hiện tại)</name>
+      <description>21.006089, 105.843042 (h=2.15m)</description>
+      <Point><coordinates>105.843042,21.006089,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Camera (gợi ý khớp góc ảnh)</name>
+      <description>21.005986, 105.843103 (dịch Đông Nam 13.15m)</description>
+      <Point><coordinates>105.843103,21.005986,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>tree_A (trái nhất)</name>
+      <description>21.005984, 105.843381 | pixel (446, 1109)</description>
+      <Point><coordinates>105.843381,21.005984,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>tree_B (giữa)</name>
+      <description>21.005963, 105.843229 | pixel (840, 1205)</description>
+      <Point><coordinates>105.843229,21.005963,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>tree_C (phải nhất)</name>
+      <description>21.005883, 105.843230 | pixel (1878, 1174)</description>
+      <Point><coordinates>105.843230,21.005883,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>

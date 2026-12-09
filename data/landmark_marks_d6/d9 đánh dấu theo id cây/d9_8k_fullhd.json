@@ -1,0 +1,66 @@
+{
+  "image": "../../d9/d9_8k_fullhd.jpg",
+  "camera_height_m": 10.7,
+  "landmarks": [
+    {
+      "id": "tree_3",
+      "description": "Bồn 1 (Bán nguyệt góc trái Hồ Tiền)",
+      "pixel": [
+        3042.0,
+        3590.0
+      ],
+      "gps": [
+        21.004095,
+        105.843089,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_5",
+      "description": "Bồn 3 (Bán nguyệt thứ 3 ven hồ)",
+      "pixel": [
+        5795.0,
+        3525.0
+      ],
+      "gps": [
+        21.004419,
+        105.843158,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_7",
+      "description": "Bồn 5 (Bán nguyệt thứ 5 ven hồ)",
+      "pixel": [
+        8025.0,
+        3925.0
+      ],
+      "gps": [
+        21.004411,
+        105.843436,
+        0.0
+      ]
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.003883,
+    "longitude": 105.84375,
+    "height": 10.7
+  },
+  "camera_focal_px": 6769.583,
+  "camera_focal_source": {
+    "method": "depth_pro_fov_head",
+    "image_size_wh": [
+      8192,
+      6144
+    ],
+    "horizontal_fov_deg": 62.3529,
+    "inference_s": 135.94
+  },
+  "selected_triplet": [
+    "tree_3",
+    "tree_5",
+    "tree_7"
+  ],
+  "catalog_reference": "danh_muc_7_cay_d9.json"
+}

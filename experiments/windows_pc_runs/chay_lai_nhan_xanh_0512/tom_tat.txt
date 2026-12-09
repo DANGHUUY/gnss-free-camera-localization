@@ -1,0 +1,72 @@
+Doi chung IMG_3645 (A, khong doi diem): 210 gia thuyet; lech e_px max 2.20e-12; lech vi tri TV 4.55e-13 m, max 1.41e-06 m, so gia thuyet lech > 1 cm: 0
+  chon top1 giong nhau o moi cach cham: True
+
+== Ghep moc, bo A: dung/15 (hinh-hoc-dung -> sai) (sai -> dung); sai so vi tri TB / TV (m); tieu chi
+  G                  cu   7 (0) (0)  36.55 / 23.36       | xanh  8 (0) (0)  34.73 / 15.09    
+  day_du             cu  11 (0) (4)  11.76 /  6.23 DAT   | xanh 13 (0) (5)   7.92 /  4.86 DAT
+  p24_late           cu  13 (0) (6)   8.50 /  4.86 DAT   | xanh 13 (0) (5)   8.83 /  4.86 DAT
+  p6_early_de_xuat   cu   8 (5) (6)  18.42 / 10.37       | xanh  9 (4) (5)  15.95 /  6.26    
+  hang_so            cu   9 (5) (7)  16.16 /  6.26       | xanh 10 (4) (6)  13.69 /  6.23    
+  ly_tuong           cu  10 (0) (3)  13.71 /  6.26 DAT   | xanh 13 (0) (5)   7.92 /  4.86 DAT
+  anh doi ket qua (24 muon): []
+
+== Ghep moc, bo B: dung/15 (hinh-hoc-dung -> sai) (sai -> dung); sai so vi tri TB / TV (m); tieu chi
+  G                  cu  13 (0) (0)  16.20 /  5.45       | xanh 13 (0) (0)  15.93 /  5.45    
+  day_du             cu  15 (0) (2)   5.19 /  4.97       | xanh 15 (0) (2)   4.92 /  4.97    
+  p24_late           cu  15 (0) (2)   5.19 /  4.97       | xanh 15 (0) (2)   4.92 /  4.97    
+  p6_early_de_xuat   cu   4 (11) (2)  36.50 / 31.18       | xanh  5 (10) (2)  33.88 / 30.28    
+  hang_so            cu   5 (10) (2)  35.08 / 31.18       | xanh  6 (9) (2)  32.47 / 30.28    
+  ly_tuong           cu  15 (0) (2)   5.19 /  4.97       | xanh 15 (0) (2)   4.92 /  4.97    
+  anh doi ket qua (24 muon): []
+
+Kiem nghieng tai 0 do voi nhan_xanh (120 so): lech TV 1.13e-04, max 2.15e-03 m ('A', 'IMG20261023121127', 'PnP-H0')
+
+== Camera nghieng, bo A: sai so TB (TV) theo |delta|, m
+  |delta|             PnP-H0            PnP-Hr        W1 24 muon         W1 6 khoi           W1 hang
+      0        5.15 ( 4.67)     17.16 ( 6.55)      4.55 ( 2.66)      8.55 ( 3.13)      8.22 ( 3.10)
+    0.5        5.20 ( 3.64)     17.16 ( 6.55)      4.58 ( 2.54)      8.78 ( 3.39)      8.46 ( 3.26)
+      1        5.37 ( 3.43)     17.16 ( 6.55)      4.69 ( 2.47)      8.88 ( 3.69)      8.56 ( 3.66)
+    1.5        6.26 ( 3.81)     17.16 ( 6.55)      4.80 ( 2.31)      8.87 ( 4.07)      8.59 ( 4.03)
+      2        7.68 ( 6.10)     17.16 ( 6.55)      4.89 ( 2.39)      8.58 ( 4.26)      8.89 ( 4.37)
+      5       17.71 (17.39)     17.16 ( 6.55)      6.99 ( 4.39)     10.93 ( 6.55)     10.71 ( 6.26)
+     10       31.20 (32.29)     16.91 ( 6.55)     14.75 ( 8.27)     16.58 ( 9.86)     16.58 ( 9.81)
+
+== Camera nghieng, bo B: sai so TB (TV) theo |delta|, m
+  |delta|             PnP-H0            PnP-Hr        W1 24 muon         W1 6 khoi           W1 hang
+      0        4.86 ( 4.97)      3.30 ( 3.08)      2.42 ( 1.89)      2.54 ( 2.76)      2.53 ( 2.61)
+    0.5        4.93 ( 5.03)      3.30 ( 3.08)      2.43 ( 2.04)      2.57 ( 2.71)      2.58 ( 2.62)
+      1        5.24 ( 4.84)      3.30 ( 3.08)      2.46 ( 2.19)      2.69 ( 2.81)      2.69 ( 2.68)
+    1.5        5.97 ( 3.56)      3.30 ( 3.08)      2.50 ( 2.26)      2.88 ( 2.84)      2.86 ( 2.80)
+      2        7.19 ( 4.35)      3.30 ( 3.08)      2.55 ( 2.28)      3.14 ( 2.81)      3.08 ( 3.09)
+      5       16.96 (16.23)      3.30 ( 3.08)      3.66 ( 3.32)      6.30 ( 5.58)      6.11 ( 5.58)
+     10       31.89 (32.33)      3.30 ( 3.08)      8.44 ( 7.15)     12.38 ( 8.67)     13.02 ( 8.66)
+
+== Tieu chi tai 5 do (video: so cu, dau vao khong doi)
+  A: W1 24 6.99, PnP-H0 17.71, W1 hang 10.71 -> dat
+  B: W1 24 3.66, PnP-H0 16.96, W1 hang 6.11 -> dat
+  video: W1 24 2.94, PnP-H0 13.19, W1 hang 6.68 -> dat
+KET LUAN: DAT
+
+== Hieu theo anh (am = W1 24 muon tot hon), TB [KTC 95%], so anh thang/15
+  A 0 do, - PnP-H0  :  -0.60 [ -2.15;  +0.84] 10/15
+  A 0 do, - W1 hang :  -3.67 [ -6.83;  -1.10] 12/15
+  A 2 do, - PnP-H0  :  -2.79 [ -4.57;  -1.08] 13/15
+  A 2 do, - W1 hang :  -4.00 [ -7.39;  -1.26] 14/15
+  A 5 do, - PnP-H0  : -10.72 [-14.05;  -7.58] 15/15
+  A 5 do, - W1 hang :  -3.72 [ -8.34;  -0.11] 13/15
+  B 0 do, - PnP-H0  :  -2.44 [ -3.67;  -1.22] 13/15
+  B 0 do, - W1 hang :  -0.11 [ -0.87;  +0.75] 9/15
+  B 2 do, - PnP-H0  :  -4.64 [ -5.76;  -3.41] 15/15
+  B 2 do, - W1 hang :  -0.53 [ -1.25;  +0.29] 11/15
+  B 5 do, - PnP-H0  : -13.30 [-15.87; -10.41] 15/15
+  B 5 do, - W1 hang :  -2.44 [ -3.99;  -1.10] 15/15
+
+== Sai so ty le do sau tai moc (RMS log sau khi bo he so chung), TV / TB %
+  A day_du             cu   1.4 /   1.7   xanh   1.9 /   1.8
+  A p24_late           cu   3.1 /   2.7   xanh   3.1 /   2.8
+  A p6_early_de_xuat   cu  12.9 /  13.7   xanh  12.8 /  13.7
+  A hang_so            cu  11.6 /  13.7   xanh  11.6 /  13.7
+  B day_du             cu   2.4 /   2.2   xanh   2.0 /   2.2
+  B p24_late           cu   3.3 /   3.0   xanh   3.3 /   3.1
+  B p6_early_de_xuat   cu  13.0 /  14.7   xanh  13.3 /  14.7
+  B hang_so            cu  13.2 /  14.6   xanh  13.2 /  14.7

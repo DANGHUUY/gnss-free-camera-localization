@@ -1,0 +1,17 @@
+{
+  "ghi_chu": "Tep tham chieu camera moi cho D6 va D9 (06/12/2026). KHONG thay the JSON goc o data\\; chi dung de tinh lai sai so. Uoc luong cua cac phuong phap khong doi vi bo giai khong nhan GT.",
+  "camera": {
+    "D6": {
+      "moi": {"lat": 21.0042301, "lon": 105.8429867},
+      "nguon": "trung binh 9 lan ghim Google Maps, mep nha sat ho (sd 0,14 m Dong, 0,57 m Bac); nguoi dung xac nhan 06/12/2026. Lan ghim truoc do 21.004228,105.842984 lech 0,4 m",
+      "cu_da_dung": [[21.004222222222222, 105.843]],
+      "ghi_chu_cu": "21°00'15.2\"N 105°50'34.8\"E trong 9 tep d6 (1..9) va IMG20261023*; ghim giua mai"
+    },
+    "D9": {
+      "moi": {"lat": 21.003906, "lon": 105.843735},
+      "nguon": "trung binh 10 lan ghim mep nha (21.003906, 105.843736); nguoi dung xac nhan 06/12/2026",
+      "cu_da_dung": [[21.003884646696555, 105.84375400309402], [21.003883, 105.84375]],
+      "ghi_chu_cu": "ghim giua mai (21°00'14.0\"N 105°50'37.5\"E ~ 21.003889, 105.84375)"
+    }
+  }
+}

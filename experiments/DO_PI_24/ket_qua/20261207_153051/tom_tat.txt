@@ -1,0 +1,6 @@
+p24_late: n=30  trung vi 6.53 s  25-75% 6.43-6.87  min-max 6.27-7.10
+   RAM dinh 2895 MiB | nap mo hinh 22-23 s | nhiet do toi da 68.85 C | throttled 0x0
+   cong suat PMIC TB 6.33 W (nghi 2.24 W) | nang luong moi anh 42.0 J
+p24_none: n=30  trung vi 7.64 s  25-75% 7.58-7.89  min-max 7.49-8.08
+   RAM dinh 2895 MiB | nap mo hinh 24-25 s | nhiet do toi da 69.4 C | throttled 0x0
+   cong suat PMIC TB 6.38 W (nghi 2.14 W) | nang luong moi anh 49.3 J

@@ -1,0 +1,39 @@
+﻿loai do sau: {'loai': 'z', 'so_cua_so_phang': 160, 'ty_le_z_thang': 0.9625, 'sai_khop_tv_z_tia': [0.00044286207194994663, 0.001586519554813697]}
+day_du    cuda  dat 100  loi 0
+p24_late  cpu  dat 100  loi 0
+p6_early  cpu  dat 100  loi 0
+n = 100 anh, 10 luot quet; cu ly diem: trung vi 15.0 m, khoang 5.0 - 108.1 m; anh co ca 3 diem >= 15 m: 30
+
+== TAT CA (n=100): sai so ty le, %
+  day_du    trung vi   4.33 | TB   6.96 | tot hon hang 97/100
+  p24_late  trung vi   6.64 | TB  12.34 | tot hon hang 91/100
+  p6_early  trung vi  23.54 | TB  30.38 | tot hon hang 47/100
+  hang      trung vi  22.45 | TB  30.55 | tot hon hang 0/100
+
+== ca 3 diem >= 15 m (n=30): sai so ty le, %
+  day_du    trung vi   4.55 | TB   7.66 | tot hon hang 29/30
+  p24_late  trung vi   9.76 | TB  13.73 | tot hon hang 24/30
+  p6_early  trung vi  15.85 | TB  21.72 | tot hon hang 10/30
+  hang      trung vi  15.35 | TB  21.54 | tot hon hang 0/30
+
+== Hieu theo cap (diem phan tram), khoang 95%% lay lai mau theo luot quet
+  day_du    - hang    TB -23.59 [-26.37; -20.92] | trung vi -16.71
+  p24_late  - hang    TB -18.20 [-22.45; -14.14] | trung vi -14.95
+  p6_early  - hang    TB  -0.17 [ -0.58;  +0.24] | trung vi  +0.05
+  p24_late  - day_du  TB  +5.39 [ +3.38;  +7.68] | trung vi  +1.45
+
+A (DIODE phan biet duoc): DAT
+B (de xuat giu ty le): KHONG DAT | tot hon hang: True | trung vi de xuat / FP32 = 1.53 (nguong 1,5)
+C (6 khoi mat ty le): DAT
+
+== theo luot quet (trung vi, %): scan | n | day_du | p24_late | p6_early | hang | cu ly TV (m)
+  scene_00022/scan_00193   10    1.67  12.99  18.90  17.92   23.4
+  scene_00022/scan_00194   10    5.44   4.70  16.85  16.38   18.4
+  scene_00022/scan_00195   10    3.58   6.64  19.80  19.48    8.5
+  scene_00022/scan_00196   10    8.05  11.66  43.75  46.50   24.8
+  scene_00022/scan_00197   10    5.10   8.04  28.44  29.77   15.3
+  scene_00023/scan_00198   10    3.52   9.11  28.94  28.86   11.4
+  scene_00023/scan_00199   10    4.81   6.57  32.34  31.64   13.2
+  scene_00023/scan_00200   10    1.34   2.72  12.86  12.32    9.2
+  scene_00024/scan_00201   10    4.36   4.70  20.63  20.92   18.9
+  scene_00024/scan_00202   10    2.25   9.45  20.97  20.74   20.4

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Depth Pro / other model weights are not stored in this repository
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+# local scratch
+tmp/
+*.bak
+.DS_Store
+Thumbs.db

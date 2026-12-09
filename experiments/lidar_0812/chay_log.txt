@@ -1,0 +1,69 @@
+﻿
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+day_du 6/100  3.7 s  manh=35
+day_du 11/100  3.9 s  manh=35
+day_du 16/100  4.1 s  manh=35
+day_du 21/100  4.5 s  manh=35
+day_du 26/100  4.7 s  manh=35
+day_du 31/100  4.7 s  manh=35
+day_du 36/100  4.5 s  manh=35
+day_du 41/100  4.5 s  manh=35
+day_du 46/100  4.6 s  manh=35
+day_du 51/100  4.6 s  manh=35
+day_du 56/100  4.5 s  manh=35
+day_du 61/100  4.5 s  manh=35
+day_du 66/100  4.5 s  manh=35
+day_du 71/100  4.5 s  manh=35
+day_du 76/100  4.5 s  manh=35
+day_du 81/100  4.5 s  manh=35
+day_du 86/100  4.6 s  manh=35
+day_du 91/100  4.6 s  manh=35
+day_du 96/100  4.6 s  manh=35
+day_du XONG: dat 100 loi 0
+== ma thoat day_du 0
+p24_late 6/100  3.9 s  manh=1
+p24_late 11/100  3.5 s  manh=1
+p24_late 16/100  4.8 s  manh=1
+p24_late 21/100  3.4 s  manh=1
+p24_late 26/100  4.8 s  manh=1
+p24_late 31/100  3.4 s  manh=1
+p24_late 36/100  3.3 s  manh=1
+p24_late 41/100  3.7 s  manh=1
+p24_late 46/100  3.3 s  manh=1
+p24_late 51/100  4.8 s  manh=1
+p24_late 56/100  3.3 s  manh=1
+p24_late 61/100  3.5 s  manh=1
+p24_late 66/100  3.8 s  manh=1
+p24_late 71/100  3.4 s  manh=1
+p24_late 76/100  4.9 s  manh=1
+p24_late 81/100  3.4 s  manh=1
+p24_late 86/100  4.6 s  manh=1
+p24_late 91/100  3.4 s  manh=1
+p24_late 96/100  3.3 s  manh=1
+p24_late XONG: dat 100 loi 0
+== ma thoat p24_late 0
+p6_early 6/100  1.0 s  manh=1
+p6_early 11/100  0.9 s  manh=1
+p6_early 16/100  0.9 s  manh=1
+p6_early 21/100  1.3 s  manh=1
+p6_early 26/100  0.9 s  manh=1
+p6_early 31/100  0.8 s  manh=1
+p6_early 36/100  0.8 s  manh=1
+p6_early 41/100  0.8 s  manh=1
+p6_early 46/100  0.9 s  manh=1
+p6_early 51/100  0.8 s  manh=1
+p6_early 56/100  0.9 s  manh=1
+p6_early 61/100  1.5 s  manh=1
+p6_early 66/100  0.9 s  manh=1
+p6_early 71/100  0.9 s  manh=1
+p6_early 76/100  0.9 s  manh=1
+p6_early 81/100  0.9 s  manh=1
+p6_early 86/100  1.1 s  manh=1
+p6_early 91/100  0.8 s  manh=1
+p6_early 96/100  0.8 s  manh=1
+p6_early XONG: dat 100 loi 0
+== ma thoat p6_early 0
+DA NEN

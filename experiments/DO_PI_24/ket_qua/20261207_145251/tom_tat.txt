@@ -1,0 +1,2 @@
+p24_late: n=1  trung vi 6.69 s  25-75% 6.69-6.69  min-max 6.69-6.69
+   RAM dinh 2894 MiB | nap mo hinh 23-23 s | nhiet do toi da 59.5 C | throttled 0x0

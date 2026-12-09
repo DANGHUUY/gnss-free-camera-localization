@@ -1,0 +1,81 @@
+{
+  "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+  "source_sha256": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739",
+  "inputs": [
+    {
+      "key": "IMG_3645",
+      "image": "IMG_3645.HEIC",
+      "image_sha256": "4c8834c24502332ab1b02c48156bb1ece4e4bc9a39e3979d5314f904427d2cd7"
+    },
+    {
+      "key": "IMG_3646",
+      "image": "IMG_3646.HEIC",
+      "image_sha256": "844b6bfb04fc2e117394aa4da8482db966f60589788315d4a2edf0fecdf2c73c"
+    },
+    {
+      "key": "IMG_3924",
+      "image": "IMG_3924.HEIC",
+      "image_sha256": "33f3e632859949e7207f44fbfe35653fa0e8d2df74508dd5eb30c0b9f581c3fa"
+    },
+    {
+      "key": "IMG_3925",
+      "image": "IMG_3925.HEIC",
+      "image_sha256": "d3eecee146383e9404e69304feafa82d0cc0eb3c0c2fd44caf313af6f35ed691"
+    },
+    {
+      "key": "IMG20261021165213",
+      "image": "IMG20261021165213.jpg",
+      "image_sha256": "5329d72a8e85c581c7d276f67eddb8b12809b549af6a66dfbb389b51c69e7783"
+    },
+    {
+      "key": "IMG20261021165232",
+      "image": "IMG20261021165232.jpg",
+      "image_sha256": "b4d9bf81d8c419c7086cafd604aa4f0b5ec92baead322699707d9b29503541dc"
+    },
+    {
+      "key": "IMG20261023121059",
+      "image": "d6 (9).jpg",
+      "image_sha256": "07912b74b19b717b71b37e2aa14978286d43303b0ed6b947701e093c1bc48724"
+    },
+    {
+      "key": "IMG20261023121101",
+      "image": "d6 (8).jpg",
+      "image_sha256": "91b771b0a59764eec098cb8a0b7fb31f05e86df0c399d0f5d9e37c1cf83a99ab"
+    },
+    {
+      "key": "IMG20261023121107",
+      "image": "d6 (7).jpg",
+      "image_sha256": "a8d64df3d0bb68c49918be1776db2cbeffcfd193241cc2132f117e1901e68324"
+    },
+    {
+      "key": "IMG20261023121109",
+      "image": "d6 (6).jpg",
+      "image_sha256": "b7e787c646e35719f265c9757195869dba0f79514c0414a63cda79d562494de9"
+    },
+    {
+      "key": "IMG20261023121116",
+      "image": "d6 (5).jpg",
+      "image_sha256": "db37cd67703e5694baa31db8996ef5d6fb596201a293d7d76f23b5e66bd60527"
+    },
+    {
+      "key": "IMG20261023121119",
+      "image": "d6 (4).jpg",
+      "image_sha256": "657e5a4e996437f0aba8b08ea1f6dadea797a5250b25e2f8876b69d34f76416f"
+    },
+    {
+      "key": "IMG20261023121124",
+      "image": "d6 (3).jpg",
+      "image_sha256": "c7c847152096686b73d9d26320e3adc0eab5cdddcff00c182d5be6b591017f70"
+    },
+    {
+      "key": "IMG20261023121127",
+      "image": "d6 (2).jpg",
+      "image_sha256": "88d27232c869d2e0cd5c56c19275f7020996be86379239dcc7d2f3e36e5ca6cb"
+    },
+    {
+      "key": "IMG20261023121201",
+      "image": "d6 (1).jpg",
+      "image_sha256": "1d44acf77a92cf182488709aa6d262d1e4a40f560177ffdb81ddbf4a677b464a"
+    }
+  ]
+}

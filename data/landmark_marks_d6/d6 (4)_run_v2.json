@@ -1,0 +1,73 @@
+{
+  "camera_focal_px": 6215.0,
+  "camera_focal_source": {
+    "method": "fixed_mean_depth_pro_fov_estimates_scaled_by_resolution",
+    "image_size_wh": [
+      8192,
+      6144
+    ],
+    "reference_focal_px": 6215.0,
+    "reference_size_wh": [
+      8192,
+      6144
+    ],
+    "calibration_verified": false,
+    "reference_focal_note": "User set calibrated focal length 6215"
+  },
+  "image": "d6 (4).jpg",
+  "camera_height_m": 12.97,
+  "height_uncertainty": {
+    "nominal_height_m": 12.97,
+    "delta_step_cm": 5,
+    "k_min": -6,
+    "k_max": 6,
+    "description": "Độ cao camera h_fixed = 12.97m (sai số delta_x = k * 5cm, k thuộc [-6, 6])"
+  },
+  "landmarks": [
+    {
+      "id": "tree_1",
+      "description": "Cây 1 (Bồn bán nguyệt góc trái gần)",
+      "pixel": [
+        640.0,
+        4465.0
+      ],
+      "gps": [
+        21.004414,
+        105.843432,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_2",
+      "description": "Cây 2 (Bồn bán nguyệt bờ bắc)",
+      "pixel": [
+        1896.0,
+        4017.0
+      ],
+      "gps": [
+        21.004382,
+        105.843622,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_4",
+      "description": "Cây 4 (Cạnh lối xe máy)",
+      "pixel": [
+        5516.0,
+        3938.0
+      ],
+      "gps": [
+        21.004037,
+        105.843678,
+        0.0
+      ]
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.00422222222222,
+    "longitude": 105.843,
+    "height": 12.97,
+    "description": "Camera D6 (21°00'15.2\"N 105°50'34.8\"E, h = 12.97m)"
+  }
+}

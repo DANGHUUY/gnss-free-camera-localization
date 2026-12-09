@@ -1,0 +1,27 @@
+{
+ "ngay_do": "2026-12-07",
+ "ghi_chu": "Chép nguyên số người dùng gửi. 'vong_quanh_goc_m' là phần thước quấn quanh gốc, chưa trừ trong số đọc.",
+ "doan_thuoc": [
+  {"doan": "1-2", "lan": [19.19, 19.14], "vong_quanh_goc_m": null, "sua": "người dùng đính chính 07/12: 19m19, 19m14 (lần đầu đọc nhầm 15)"},
+  {"doan": "2-3", "lan": [16.10, 16.14], "vong_quanh_goc_m": null},
+  {"doan": "3-4", "lan": [24.85, 24.87], "vong_quanh_goc_m": 1.5},
+  {"doan": "4-5", "lan": [23.90, 23.95], "vong_quanh_goc_m": 1.3},
+  {"doan": "5-6", "lan": [15.53, 15.56], "vong_quanh_goc_m": 1.19},
+  {"doan": "khong ghi ten (co le 6-7)", "lan": [24.48, 25.00], "vong_quanh_goc_m": 1.98}
+ ],
+ "chu_vi_than_m": {"1": 2.16, "2": 2.9, "3": 1.13, "4": 1.0, "5": 1.0, "6": 1.75},
+ "chu_vi_ghi_chu": "người dùng xác nhận là chu vi cây 1-6; '2m9' chưa rõ 2,90 hay 2,09 (đang dùng 2,90); chưa đo cây 7",
+ "doan_6_7_ghi_chu": "người dùng xác nhận là 6-7; chỗ đó có kính vỡ nên không vào sát đo được",
+ "do_cao_chup_m": [13.6, 13.7],
+ "ghim_camera_2023": {
+  "vi_tri_1": {
+   "anh": ["170825", "170829", "170831", "170833", "170835"],
+   "lat_lon_giay": [[14.23, 37.73], [14.23, 37.74], [14.22, 37.72], [14.21, 37.71], [14.23, 37.75]]
+  },
+  "vi_tri_2": {
+   "anh": ["171031", "171033", "171035"],
+   "lat_lon_giay": [[14.01, 38.52], [14.00, 38.54], [14.00, 38.55], [14.00, 38.55], [14.01, 38.52]]
+  }
+ },
+ "ghim_goc": "21°00'ss N, 105°50'ss E; chữ O trong 21°O0' hiểu là số 0"
+}

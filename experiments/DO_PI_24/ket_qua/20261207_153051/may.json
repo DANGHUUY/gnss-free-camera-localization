@@ -1,0 +1,12 @@
+{
+ "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+ "cpu": 4,
+ "mem_gib": 7.8624267578125,
+ "model": "Raspberry Pi 5 Model B Rev 1.1",
+ "bat_dau": {
+  "temp_c": 47.95,
+  "freq_mhz": 2400.0,
+  "throttled": "0x0"
+ },
+ "goi": "/home/pi/Desktop/V7_Plus2_RaspberryPi5"
+}

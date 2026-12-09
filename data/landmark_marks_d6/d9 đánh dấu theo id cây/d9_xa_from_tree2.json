@@ -1,0 +1,124 @@
+{
+  "camera_focal_px": 2116.42,
+  "camera_focal_source": {
+    "method": "depth_pro_fov_head",
+    "image_size_wh": [
+      2560,
+      1920
+    ],
+    "horizontal_fov_deg": 62.3307,
+    "inference_s": 143.07
+  },
+  "image": "../../d9/d9_xa.jpg",
+  "camera_height_m": 9.2,
+  "camera_height_note": "Do cao camera do thuc te (ghi trong ground_truth_gps.height), dung lam H_fixed theo bai bao",
+  "landmarks": [
+    {
+      "id": "tree_2",
+      "description": "Cây 2: Cây chính mép bờ kè hồ, dấu X cam duyệt (gốc: tree_B)",
+      "pixel": [
+        1255.0,
+        1027.0
+      ],
+      "gps": [
+        21.003925,
+        105.843068,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_3",
+      "description": "Cây 3: Bồn 1 bán nguyệt Hồ Tiền (gốc: tree_C)",
+      "pixel": [
+        1742.0,
+        1035.0
+      ],
+      "gps": [
+        21.004095,
+        105.843089,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_4",
+      "description": "Cây 4: Bồn 2 bán nguyệt Hồ Tiền (gốc: tree_D)",
+      "pixel": [
+        2260.0,
+        1045.0
+      ],
+      "gps": [
+        21.004279,
+        105.843095,
+        0.0
+      ]
+    }
+  ],
+  "auxiliary_landmarks": [
+    {
+      "id": "tree_B_left",
+      "description": "Cây phụ bên trái bờ kè hồ (mốc phụ bờ kè giữa cây 1 và cây 2)",
+      "pixel": [
+        1005.0,
+        1000.0
+      ],
+      "gps": [
+        21.00388,
+        105.843045,
+        0.0
+      ]
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.003883,
+    "longitude": 105.84375,
+    "height": 9.2
+  },
+  "physical_tree_id_schema": "D9_physical_trees_1_to_7",
+  "visible_landmark_ids": [
+    "tree_1",
+    "tree_2",
+    "tree_3",
+    "tree_4"
+  ],
+  "selected_landmark_ids": [
+    "tree_1",
+    "tree_2",
+    "tree_3",
+    "tree_4"
+  ],
+  "id_mapping_provenance": {
+    "source_config": "data/d9/d9_xa.json",
+    "source_image_value": "d9_xa.jpg",
+    "local_to_physical_ids": [
+      {
+        "source_local_id": "tree_A",
+        "physical_id": "tree_1"
+      },
+      {
+        "source_local_id": "tree_B",
+        "physical_id": "tree_2"
+      },
+      {
+        "source_local_id": "tree_C",
+        "physical_id": "tree_3"
+      },
+      {
+        "source_local_id": "tree_D",
+        "physical_id": "tree_4"
+      }
+    ],
+    "auxiliary_local_to_physical_ids": [
+      {
+        "source_local_id": "tree_B_left",
+        "physical_id": "tree_B_left"
+      }
+    ],
+    "visibility_confirmed_by_user": true
+  },
+  "selected_triplet": [
+    "tree_2",
+    "tree_3",
+    "tree_4"
+  ],
+  "catalog_reference": "danh_muc_7_cay_d9.json"
+}

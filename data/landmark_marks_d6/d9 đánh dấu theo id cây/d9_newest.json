@@ -1,0 +1,75 @@
+{
+  "image": "../../d9/d9_newest.jpg",
+  "marked_image": "d9_newest_marked.jpg",
+  "camera_height_m": 13.0,
+  "height_uncertainty": {
+    "nominal_height_m": 13.0,
+    "delta_step_cm": 5,
+    "k_min": -6,
+    "k_max": 6,
+    "description": "độ cao 13m sai số vài chục cm (delta_x = k * 5cm, k thuộc [-6, 6])"
+  },
+  "landmarks": [
+    {
+      "id": "tree_3",
+      "description": "Bồn 1 (Gốc cây bồn bán nguyệt góc trái ven hồ)",
+      "pixel": [
+        508.272727,
+        1508.348485
+      ],
+      "gps": [
+        21.00409520688581,
+        105.8430891237966,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_5",
+      "description": "Bồn 3 (Gốc cây bồn bán nguyệt thứ 3 ven hồ - tree_2 cũ)",
+      "pixel": [
+        1398.920455,
+        1415.875
+      ],
+      "gps": [
+        21.00441884712776,
+        105.84315752011592,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_7",
+      "description": "Bồn 5 (Gốc cây bồn bán nguyệt thứ 5 trước Alumni - tree_3 cũ)",
+      "pixel": [
+        2023.25974,
+        1512.324675
+      ],
+      "gps": [
+        21.00441133517663,
+        105.84343579927338,
+        0.0
+      ]
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.003884646696555,
+    "longitude": 105.84375400309402,
+    "height": 13.0,
+    "description": "Camera tham chiếu mới (chỉ dùng đánh giá sau khi tối ưu xong)"
+  },
+  "camera_focal_px": 1977.281,
+  "camera_focal_source": {
+    "method": "depth_pro_fov_head",
+    "image_size_wh": [
+      2568,
+      1926
+    ],
+    "horizontal_fov_deg": 65.9975,
+    "inference_s": 110.95
+  },
+  "selected_triplet": [
+    "tree_3",
+    "tree_5",
+    "tree_7"
+  ],
+  "catalog_reference": "danh_muc_7_cay_d9.json"
+}

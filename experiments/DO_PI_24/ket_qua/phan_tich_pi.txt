@@ -1,0 +1,41 @@
+== p24_late
+thời gian một ảnh: TV 6.53 s, 25-75% 6.45-6.83, min-max 6.22-7.15
+trung vị từng vòng: [6.49, 6.49, 6.51, 6.55, 6.59]
+đồng hồ quanh run_pipeline: TV 6.55 s; giải hình học TV 9 ms
+RAM đỉnh 2895 MiB; nạp mô hình TV 23 s
+độ sâu giữa 5 vòng lệch tương đối tối đa: 0.0e+00
+== p6_early
+thời gian một ảnh: TV 1.69 s, 25-75% 1.65-1.96, min-max 1.51-2.24
+trung vị từng vòng: [1.69, 1.67, 1.7, 1.67, 1.72]
+đồng hồ quanh run_pipeline: TV 1.71 s; giải hình học TV 14 ms
+RAM đỉnh 1203 MiB; nạp mô hình TV 13 s
+độ sâu giữa 5 vòng lệch tương đối tối đa: 0.0e+00
+
+== Sai số ngang (m), tọa độ ghim 2023, bộ giải W1
+PnP-H0                 n=15 TB  4.69 TV  3.46 max 14.18 | D6 TB  6.22 | D9 TB  3.39 | C3 TB  0.43
+W1 FP32 (Colab)        n=15 TB  5.23 TV  4.31 max 13.62 | D6 TB  5.83 | D9 TB  6.21 | C3 TB  0.62
+p24_late Colab x86     n=15 TB  5.26 TV  3.06 max 15.53 | D6 TB  5.57 | D9 TB  6.79 | C3 TB  0.81
+p24_late Pi 5          n=15 TB  4.44 TV  3.92 max 14.23 | D6 TB  5.34 | D9 TB  4.27 | C3 TB  0.71
+p6_early Colab x86     n=15 TB 10.30 TV  4.65 max 30.97 | D6 TB  9.28 | D9 TB 17.25 | C3 TB  1.00
+p6_early Pi 5          n=15 TB 10.23 TV  4.66 max 30.85 | D6 TB  9.15 | D9 TB 17.28 | C3 TB  1.00
+
+p24_late: vị trí Pi lệch Colab x86 TB 1.60 TV 0.31 max 12.75 m; lệch FP32 TB 3.11 TV 2.65 max 8.66 m
+p6_early: vị trí Pi lệch Colab x86 TB 0.11 TV 0.03 max 0.87 m; lệch FP32 TB 10.67 TV 5.47 max 37.67 m
+24 muộn Pi trừ PnP-H0: TB -0.26 TV +0.52 m
+
+ảnh                  cụm  PnP-H0  FP32  24m-x86  24m-Pi  6k-Pi
+IMG20261021165213    D9    3.46  8.50    15.53    3.92  29.19
+IMG20261021165232    D9    3.26  6.74     2.53    4.10  30.85
+IMG20261023121059    D6    3.34  7.20     1.34    1.60   4.66
+IMG20261023121101    D6   14.18  3.52     3.06    2.88  15.96
+IMG20261023121107    D6    8.92  3.48     9.05   11.40  24.14
+IMG20261023121109    D6    2.39  7.07     1.69    0.68   3.07
+IMG20261023121116    D6    2.44  8.61     7.86    5.63   4.27
+IMG20261023121119    D6    4.51  2.25     2.43    1.93   3.68
+IMG20261023121124    D6    3.78  2.66     3.06    3.13   3.34
+IMG20261023121127    D6   11.49 13.62    14.53   14.23  13.84
+IMG20261023121201    D6    4.90  4.01     7.13    6.56   9.37
+IMG_3645             D9    2.71  4.31     4.14    4.15   4.08
+IMG_3646             D9    4.14  5.30     4.95    4.92   4.99
+IMG_3924             C3    0.30  0.71     0.36    0.35   1.32
+IMG_3925             C3    0.55  0.52     1.26    1.07   0.69

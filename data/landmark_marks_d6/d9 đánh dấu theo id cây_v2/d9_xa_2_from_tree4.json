@@ -1,0 +1,115 @@
+{
+  "camera_focal_px": 1910.941,
+  "camera_focal_source": {
+    "method": "depth_pro_fov_head",
+    "image_size_wh": [
+      2560,
+      1920
+    ],
+    "horizontal_fov_deg": 67.6305,
+    "inference_s": 153.26
+  },
+  "image": "../../d9/d9_xa_2.jpg",
+  "camera_height_m": 6.2,
+  "camera_height_note": "Do cao camera do thuc te (ghi trong ground_truth_gps.height), dung lam H_fixed theo bai bao",
+  "landmarks": [
+    {
+      "id": "tree_4",
+      "description": "Cây 4: Bồn 2 bán nguyệt thứ 2 ven hồ (gốc: tree_2)",
+      "pixel": [
+        1208.0,
+        916.0
+      ],
+      "gps": [
+        21.004279,
+        105.843095,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_6",
+      "description": "Cây 6: Bồn 4 bán nguyệt thứ 4 ven hồ (gốc: tree_4)",
+      "pixel": [
+        1751.0,
+        924.0
+      ],
+      "gps": [
+        21.004435,
+        105.843235,
+        0.0
+      ]
+    },
+    {
+      "id": "tree_7",
+      "description": "Cây 7: Bồn 5 bán nguyệt thứ 5 bên phải (gốc: tree_5)",
+      "pixel": [
+        2215.0,
+        978.0
+      ],
+      "gps": [
+        21.004411,
+        105.843436,
+        0.0
+      ]
+    }
+  ],
+  "ground_truth_gps": {
+    "latitude": 21.003883,
+    "longitude": 105.84375,
+    "height": 6.2
+  },
+  "physical_tree_id_schema": "D9_physical_trees_1_to_7",
+  "visible_landmark_ids": [
+    "tree_3",
+    "tree_4",
+    "tree_5",
+    "tree_6",
+    "tree_7"
+  ],
+  "selected_landmark_ids": [
+    "tree_3",
+    "tree_4",
+    "tree_5",
+    "tree_6",
+    "tree_7"
+  ],
+  "id_mapping_provenance": {
+    "source_config": "data/d9/d9_xa_2.json",
+    "source_image_value": "d9_xa_2.jpg",
+    "local_to_physical_ids": [
+      {
+        "source_local_id": "tree_1",
+        "physical_id": "tree_3"
+      },
+      {
+        "source_local_id": "tree_2",
+        "physical_id": "tree_4"
+      },
+      {
+        "source_local_id": "tree_3",
+        "physical_id": "tree_5"
+      },
+      {
+        "source_local_id": "tree_4",
+        "physical_id": "tree_6"
+      },
+      {
+        "source_local_id": "tree_5",
+        "physical_id": "tree_7"
+      }
+    ],
+    "visibility_confirmed_by_user": true
+  },
+  "selected_triplet": [
+    "tree_4",
+    "tree_6",
+    "tree_7"
+  ],
+  "catalog_reference": "danh_muc_7_cay_d9.json",
+  "label_revision": {
+    "note": "nhan v2 29/11/2026: tac gia xac nhan 4 diem cu sai. Quy tac diem moc: truc than cay gap mat dat trong trong bon. Pixel moi doc bang mat (sai so vai pixel), chot truoc khi chay lai.",
+    "changes": [
+      "tree_7 [2198, 988] -> [2215, 978]"
+    ]
+  }
+}

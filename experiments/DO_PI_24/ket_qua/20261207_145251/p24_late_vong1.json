@@ -1,0 +1,500 @@
+{
+ "variant": "p24_late",
+ "vong": 1,
+ "torch": "2.8.0+cpu",
+ "threads": 4,
+ "backend": "qnnpack",
+ "truoc_nap": {
+  "temp_c": 51.8,
+  "freq_mhz": 2400.0,
+  "throttled": "0x0"
+ },
+ "rows": [
+  {
+   "key": "IMG20261021165213",
+   "wall_s": 6.708995267999853,
+   "inflight_s": 6.690066996000041,
+   "geometry_s": 0.007685105000064141,
+   "z": [
+    8.313695907592773,
+    9.660696029663086,
+    10.045764923095703
+   ],
+   "peak_rss_mib": 2894.15625,
+   "may": {
+    "temp_c": 59.5,
+    "freq_mhz": 2400.0,
+    "throttled": "0x0"
+   },
+   "result": {
+    "version": "7.3-argon-plus-fixed-intrinsics",
+    "backbone": "depth_pro",
+    "camera_enu_m": [
+     65.75857249215606,
+     -25.294872011249215,
+     14.87
+    ],
+    "camera_gps_wgs84": [
+     21.00386674219903,
+     105.84372161258435,
+     14.870389269664884
+    ],
+    "height_fixed_m": 14.87,
+    "height_is_measured_input_not_estimated": true,
+    "focal_px": 6215.0,
+    "scale_s_effective": 8.275008138914577,
+    "scale_s02_initial": 8.383214091256386,
+    "triangle_sin_conditioning": 0.35620401799392026,
+    "cos_alpha_02": 0.9080714510844473,
+    "alpha_02_deg": 24.759813809920754,
+    "L02_m": 36.53128108884221,
+    "pairwise_angles_deg": {
+     "0_1": 13.342717926681464,
+     "0_2": 24.759813809920754,
+     "1_2": 11.445070844204189
+    },
+    "pairwise_distances_m": {
+     "0_1": 20.314575309025688,
+     "0_2": 36.53128108884221,
+     "1_2": 16.825335681795746
+    },
+    "range_rmse_m": 0.5042856950091813,
+    "wnls_solver": {
+     "starts": 12,
+     "iterations": 7,
+     "max_iterations": 50,
+     "objective": 0.322559432854723,
+     "half_plane_satisfied": true,
+     "best_infeasible_objective": null,
+     "lambda_branch": "v7_3_gauss_markov_joint:branch1_chord",
+     "stage1_branch": "branch1_chord",
+     "range_clamped": false,
+     "prior_compensation_gate": 0.5418012178353536,
+     "sigma_dp_eff": 4.384480012815259,
+     "estimated_pitch_deg": 1.5411019940749249,
+     "estimated_roll_deg": 0.42324168130319506,
+     "chi2_chord": 0.08924958586691399,
+     "chi2_geom": 0.04599814936254548,
+     "crlb_xy_m": 28.754451735232287,
+     "crlb_singular": false,
+     "landmark_count": 3,
+     "outlier_removed_id": null,
+     "solve_order_ids": [
+      "tree_3",
+      "tree_4",
+      "tree_5"
+     ],
+     "pairwise_index_order": [
+      "tree_3",
+      "tree_4",
+      "tree_5"
+     ],
+     "input_order_left_to_right": true,
+     "active_landmark_count": 3,
+     "active_landmark_ids": [
+      "tree_3",
+      "tree_4",
+      "tree_5"
+     ]
+    },
+    "quality": {
+     "low_confidence": true,
+     "flags": [
+      "high_crlb_xy_m"
+     ],
+     "horizontal_fov_deg": 66.77381357305046
+    },
+    "geometry_solver_sec": 0.007685105000064141,
+    "horizontal_error_m": 3.9076993103633226,
+    "vertical_error_m": 1.950417267941848,
+    "error_3d_m": 4.367406715580739,
+    "evaluation_max_true_landmark_range_3d_m": 86.66561284615514,
+    "active_max_true_landmark_range_3d_m": 86.66561284615514,
+    "horizontal_error_percent_of_max_true_range": 4.508938645942645,
+    "error_3d_percent_of_max_true_range": 5.0393767171918125,
+    "pass_5_percent_3d": false,
+    "ground_truth_evaluation_only": {
+     "latitude": 21.003884646696555,
+     "longitude": 105.84375400309402,
+     "height": 12.92,
+     "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+    },
+    "inflight_drone_latency_sec": 6.690066996000041,
+    "preflight_model_load_sec": 0.0,
+    "landmarks": [
+     {
+      "id": "tree_3",
+      "pixel_uv": [
+       2388.0,
+       4276.0
+      ],
+      "gps": [
+       21.00409520688581,
+       105.8430891237966,
+       0.0
+      ],
+      "enu_m": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "depth_z_m": 8.313695907592773,
+      "range_raw_m": 8.771066583405592,
+      "range_scaled_m": 71.77198298437916,
+      "ground_range_m": 70.21467539987643,
+      "wnls_weight": 1.0899759995983533,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_4",
+      "pixel_uv": [
+       3888.0,
+       4060.0
+      ],
+      "gps": [
+       21.0042786,
+       105.8430952,
+       0.0
+      ],
+      "enu_m": [
+       0.6317272995707974,
+       20.304750444267842,
+       -3.252719534221923e-05
+      ],
+      "depth_z_m": 9.660696029663086,
+      "range_raw_m": 9.78734647213022,
+      "range_scaled_m": 81.57719348167393,
+      "ground_range_m": 80.21047705248121,
+      "wnls_weight": 1.0331584858195322,
+      "is_outlier": false
+     },
+     {
+      "id": "tree_5",
+      "pixel_uv": [
+       5152.0,
+       4000.0
+      ],
+      "gps": [
+       21.00441884712776,
+       105.84315752011592,
+       0.0
+      ],
+      "enu_m": [
+       7.110983443529573,
+       35.832504970303006,
+       -0.00010516398772944509
+      ],
+      "depth_z_m": 10.045764923095703,
+      "range_raw_m": 10.299556074331052,
+      "range_scaled_m": 85.56096416787916,
+      "ground_range_m": 84.2588782369493,
+      "wnls_weight": 0.876865514582114,
+      "is_outlier": false
+     }
+    ],
+    "total_pipeline_sec": 6.7088927499999045,
+    "run_manifest": {
+     "stage": "v7.3-real-checkpoint-pruned-roi",
+     "status": "complete",
+     "created_utc": "2026-12-07T07:53:25.044502+00:00",
+     "ground_truth_usage": "evaluation_only_after_position_solved",
+     "runtime": {
+      "platform": "Linux-6.12.115+rpt-rpi-2712-aarch64-with-glibc2.36",
+      "machine": "aarch64",
+      "python": "3.11.14",
+      "cpu_count": 4
+     },
+     "no_fake_depth_or_result_replay": true,
+     "config_path": "/home/pi/DO_PI_24/configs/IMG20261021165213.json",
+     "image_path": "/home/pi/DO_PI_24/images/IMG20261021165213.jpg",
+     "image_size_wh": [
+      8192,
+      6144
+     ],
+     "height_m": 14.87,
+     "exif_orientation_tag": 1,
+     "depth": {
+      "mode": "live_model_inference",
+      "backend": "depth_pro",
+      "checkpoint": "/home/pi/Desktop/V7_Plus2_RaspberryPi5/checkpoint/depth_pro.pt",
+      "checkpoint_sha256": "3eb35ca68168ad3d14cb150f8947a4edf85589941661fdb2686259c80685c0ce",
+      "precision": "mixed_fp32_int8_dynamic_projections",
+      "quantization": {
+       "enabled": true,
+       "backend": "qnnpack",
+       "scope": "encoder.image_encoder.blocks.[0, 23].attn.proj; encoder.image_encoder.blocks.[0, 23].attn.qkv; encoder.image_encoder.blocks.[0, 23].mlp.fc1; encoder.image_encoder.blocks.[0, 23].mlp.fc2; encoder.patch_encoder.blocks.[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23].attn.proj; encoder.patch_encoder.blocks.[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23].attn.qkv; encoder.patch_encoder.blocks.[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23].mlp.fc1; encoder.patch_encoder.blocks.[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23].mlp.fc2",
+       "linear_count": 104,
+       "extra_int8": "patch_qkv_proj_image_fc1",
+       "patch_fc2_int8_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+       ],
+       "fc2_activation_chunk_rows": 64,
+       "image_int8_projections": [
+        "qkv",
+        "proj",
+        "fc2"
+       ],
+       "patch_qkv_weights_quantized": true,
+       "image_mlp_fc1_weights_quantized": true,
+       "patch_attention_output_projection_quantized": true,
+       "patch_linear_count": 96,
+       "image_linear_count": 8,
+       "linear_names": [
+        "encoder.patch_encoder.blocks.0.mlp.fc1",
+        "encoder.patch_encoder.blocks.1.mlp.fc1",
+        "encoder.patch_encoder.blocks.2.mlp.fc1",
+        "encoder.patch_encoder.blocks.3.mlp.fc1",
+        "encoder.patch_encoder.blocks.4.mlp.fc1",
+        "encoder.patch_encoder.blocks.5.mlp.fc1",
+        "encoder.patch_encoder.blocks.6.mlp.fc1",
+        "encoder.patch_encoder.blocks.7.mlp.fc1",
+        "encoder.patch_encoder.blocks.8.mlp.fc1",
+        "encoder.patch_encoder.blocks.9.mlp.fc1",
+        "encoder.patch_encoder.blocks.10.mlp.fc1",
+        "encoder.patch_encoder.blocks.11.mlp.fc1",
+        "encoder.patch_encoder.blocks.12.mlp.fc1",
+        "encoder.patch_encoder.blocks.13.mlp.fc1",
+        "encoder.patch_encoder.blocks.14.mlp.fc1",
+        "encoder.patch_encoder.blocks.15.mlp.fc1",
+        "encoder.patch_encoder.blocks.16.mlp.fc1",
+        "encoder.patch_encoder.blocks.17.mlp.fc1",
+        "encoder.patch_encoder.blocks.18.mlp.fc1",
+        "encoder.patch_encoder.blocks.19.mlp.fc1",
+        "encoder.patch_encoder.blocks.20.mlp.fc1",
+        "encoder.patch_encoder.blocks.21.mlp.fc1",
+        "encoder.patch_encoder.blocks.22.mlp.fc1",
+        "encoder.patch_encoder.blocks.23.mlp.fc1",
+        "encoder.patch_encoder.blocks.0.mlp.fc2",
+        "encoder.patch_encoder.blocks.1.mlp.fc2",
+        "encoder.patch_encoder.blocks.2.mlp.fc2",
+        "encoder.patch_encoder.blocks.3.mlp.fc2",
+        "encoder.patch_encoder.blocks.4.mlp.fc2",
+        "encoder.patch_encoder.blocks.5.mlp.fc2",
+        "encoder.patch_encoder.blocks.6.mlp.fc2",
+        "encoder.patch_encoder.blocks.7.mlp.fc2",
+        "encoder.patch_encoder.blocks.8.mlp.fc2",
+        "encoder.patch_encoder.blocks.9.mlp.fc2",
+        "encoder.patch_encoder.blocks.10.mlp.fc2",
+        "encoder.patch_encoder.blocks.11.mlp.fc2",
+        "encoder.patch_encoder.blocks.12.mlp.fc2",
+        "encoder.patch_encoder.blocks.13.mlp.fc2",
+        "encoder.patch_encoder.blocks.14.mlp.fc2",
+        "encoder.patch_encoder.blocks.15.mlp.fc2",
+        "encoder.patch_encoder.blocks.16.mlp.fc2",
+        "encoder.patch_encoder.blocks.17.mlp.fc2",
+        "encoder.patch_encoder.blocks.18.mlp.fc2",
+        "encoder.patch_encoder.blocks.19.mlp.fc2",
+        "encoder.patch_encoder.blocks.20.mlp.fc2",
+        "encoder.patch_encoder.blocks.21.mlp.fc2",
+        "encoder.patch_encoder.blocks.22.mlp.fc2",
+        "encoder.patch_encoder.blocks.23.mlp.fc2",
+        "encoder.image_encoder.blocks.0.attn.qkv",
+        "encoder.image_encoder.blocks.23.attn.qkv",
+        "encoder.image_encoder.blocks.0.attn.proj",
+        "encoder.image_encoder.blocks.23.attn.proj",
+        "encoder.image_encoder.blocks.0.mlp.fc2",
+        "encoder.image_encoder.blocks.23.mlp.fc2",
+        "encoder.patch_encoder.blocks.0.attn.qkv",
+        "encoder.patch_encoder.blocks.1.attn.qkv",
+        "encoder.patch_encoder.blocks.2.attn.qkv",
+        "encoder.patch_encoder.blocks.3.attn.qkv",
+        "encoder.patch_encoder.blocks.4.attn.qkv",
+        "encoder.patch_encoder.blocks.5.attn.qkv",
+        "encoder.patch_encoder.blocks.6.attn.qkv",
+        "encoder.patch_encoder.blocks.7.attn.qkv",
+        "encoder.patch_encoder.blocks.8.attn.qkv",
+        "encoder.patch_encoder.blocks.9.attn.qkv",
+        "encoder.patch_encoder.blocks.10.attn.qkv",
+        "encoder.patch_encoder.blocks.11.attn.qkv",
+        "encoder.patch_encoder.blocks.12.attn.qkv",
+        "encoder.patch_encoder.blocks.13.attn.qkv",
+        "encoder.patch_encoder.blocks.14.attn.qkv",
+        "encoder.patch_encoder.blocks.15.attn.qkv",
+        "encoder.patch_encoder.blocks.16.attn.qkv",
+        "encoder.patch_encoder.blocks.17.attn.qkv",
+        "encoder.patch_encoder.blocks.18.attn.qkv",
+        "encoder.patch_encoder.blocks.19.attn.qkv",
+        "encoder.patch_encoder.blocks.20.attn.qkv",
+        "encoder.patch_encoder.blocks.21.attn.qkv",
+        "encoder.patch_encoder.blocks.22.attn.qkv",
+        "encoder.patch_encoder.blocks.23.attn.qkv",
+        "encoder.image_encoder.blocks.0.mlp.fc1",
+        "encoder.image_encoder.blocks.23.mlp.fc1",
+        "encoder.patch_encoder.blocks.0.attn.proj",
+        "encoder.patch_encoder.blocks.1.attn.proj",
+        "encoder.patch_encoder.blocks.2.attn.proj",
+        "encoder.patch_encoder.blocks.3.attn.proj",
+        "encoder.patch_encoder.blocks.4.attn.proj",
+        "encoder.patch_encoder.blocks.5.attn.proj",
+        "encoder.patch_encoder.blocks.6.attn.proj",
+        "encoder.patch_encoder.blocks.7.attn.proj",
+        "encoder.patch_encoder.blocks.8.attn.proj",
+        "encoder.patch_encoder.blocks.9.attn.proj",
+        "encoder.patch_encoder.blocks.10.attn.proj",
+        "encoder.patch_encoder.blocks.11.attn.proj",
+        "encoder.patch_encoder.blocks.12.attn.proj",
+        "encoder.patch_encoder.blocks.13.attn.proj",
+        "encoder.patch_encoder.blocks.14.attn.proj",
+        "encoder.patch_encoder.blocks.15.attn.proj",
+        "encoder.patch_encoder.blocks.16.attn.proj",
+        "encoder.patch_encoder.blocks.17.attn.proj",
+        "encoder.patch_encoder.blocks.18.attn.proj",
+        "encoder.patch_encoder.blocks.19.attn.proj",
+        "encoder.patch_encoder.blocks.20.attn.proj",
+        "encoder.patch_encoder.blocks.21.attn.proj",
+        "encoder.patch_encoder.blocks.22.attn.proj",
+        "encoder.patch_encoder.blocks.23.attn.proj"
+       ],
+       "weight_dtype": "qint8",
+       "weight_scheme": "per_channel",
+       "activation_quantization": "dynamic per invocation; float32 public input/output",
+       "int8_weight_elements": 327155712,
+       "packed_float32_bias_elements": 239616,
+       "checkpoint_total_parameter_elements": 951991330,
+       "loaded_pruned_parameter_elements": 370569793,
+       "original_model_parameter_elements": 370569793,
+       "floating_parameter_elements_after_conversion": 43174465,
+       "conversion_seconds": 3.339881306000052,
+       "decoder_weights_unchanged": false,
+       "attention_decoder_and_image_encoder_weights_unchanged": false,
+       "attention_score_and_value_aggregation_fp32": true,
+       "requires_backend_specific_accuracy_validation": true,
+       "decoder_int8_operators": 51,
+       "decoder_int8_weight_elements": 40243200
+      },
+      "execution": {
+       "mode": "selected",
+       "ready": true,
+       "warmup_seconds": 7.5958081129999755,
+       "no_weights_or_layers_removed": false,
+       "token_merge": {
+        "ratio": 0.0,
+        "start_block": 0,
+        "protect_radius_tokens": null,
+        "scope": null
+       },
+       "image_blocks_kept": 2,
+       "patch_blocks_kept": 24,
+       "patch_skip_blocks": [],
+       "patch_stage_layerscale_gamma": {
+        "0_5": 1.0,
+        "6_11": 1.0,
+        "12_21": 1.0
+       },
+       "checkpoint_loader": "selective_zip",
+       "decoder_int8_operators": 51,
+       "roi_token_prune": {
+        "enabled": true,
+        "mode": "mass_preserving_spatial_context_compression",
+        "start_block": 18,
+        "halo_tokens": 2,
+        "pruned_blocks_count": 6,
+        "image_pruned_blocks_count": 1
+       }
+      },
+      "device": "cpu",
+      "threads": 4,
+      "lossless_original_fp16_storage_between_fp32_encoder_phases": false,
+      "packed_int8_weights_excluded_from_idle_float_casts": true,
+      "attention": "sdpa",
+      "focal_source": "explicit_pixel_calibration",
+      "same_focal_for_metric_depth_and_geometry": true,
+      "fov_branch_loaded": false,
+      "omitted_fov_tensor_elements": 304259553,
+      "depth_shape_hw": [
+       576,
+       768
+      ],
+      "landmark_depths_m": [
+       8.313695907592773,
+       9.660696029663086,
+       10.045764923095703
+      ],
+      "all_model_tokens_computed": false,
+      "no_synthetic_features": false,
+      "exact_dependency_roi": {
+       "patches_computed": 1,
+       "total_pyramid_patches": 35,
+       "computed_patch_ids": [
+        34
+       ],
+       "native_output_shape_hw": [
+        576,
+        768
+       ],
+       "full_attention_inside_every_selected_patch": false,
+       "full_global_image_encoder": false,
+       "fov_executed": false,
+       "synthetic_feature_filling": true,
+       "coarse_level_upsample_filling": true,
+       "approximate_patch_policy": {
+        "mode": "cover",
+        "k0": 0,
+        "k1": 0
+       }
+      },
+      "depth_pro_patch_batch": 8,
+      "depth_pro_pyramid_patches_computed": 1,
+      "depth_pro_conv_tile": 128,
+      "F_options": {
+       "chunk_pool": 4,
+       "roi_global": true,
+       "lean_io": true,
+       "decode_max_dim": 768
+      },
+      "timings_s": {
+       "model_load_this_call": 0.0,
+       "preprocess": 0.23478695999983756,
+       "inference": 6.447578450000037,
+       "sampling": 1.64810001024307e-05,
+       "depth_total": 6.682381890999977
+      }
+     },
+     "image_sha256": "5329d72a8e85c581c7d276f67eddb8b12809b549af6a66dfbb389b51c69e7783",
+     "config_sha256": "a221f35420be531c8d8d843d2f4af32c5f94827437a2a767193a5245bc5b1f09",
+     "source_sha256": {
+      "google_colab_v3.py": "1e2f5d105401a445bc42482ccd3a7dbf1e5a77b8057e8a3c5235cac1a6e37739"
+     },
+     "timings_s": {
+      "input_validation": 0.0014050209999822982,
+      "geometry_solver": 0.007685105000064141,
+      "total_before_report_write": 6.7088927499999045
+     },
+     "peak_process_rss_mib": 2894.15625,
+     "process_memory": {
+      "peak_rss_mib": 2894.15625,
+      "current_swap_mib": 0.0
+     },
+     "timing_scope": "inflight = image preprocessing + real model inference + depth sampling + geometry; excludes boot, hashing, plots, reports and camera capture"
+    }
+   }
+  }
+ ],
+ "errors": [],
+ "nap_s": 22.972210572999984,
+ "khoi_dong_s": 6.737746899000058,
+ "peak_rss_mib": 2894.15625
+}

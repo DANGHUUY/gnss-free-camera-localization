@@ -1,0 +1,3 @@
+fp32_late: n=30  trung vi 7.31 s  25-75% 7.11-7.60  min-max 6.81-7.83
+   RAM dinh 2954 MiB | nap mo hinh 18-18 s | nhiet do toi da 72.7 C | throttled 0x0
+   cong suat PMIC TB 7.18 W (nghi 2.13 W) | nang luong moi anh 52.7 J
