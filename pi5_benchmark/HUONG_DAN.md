@@ -6,7 +6,7 @@ Thư mục gốc trên máy tính: `...\bài báo anh tài\optimization argon`
 
 | Mang | Nằm ở | Dung lượng | Cần khi |
 |---|---|---|---|
-| `DO_PI_24` | `bài báo\paper-workspace\output\processing\DO_PI_24` | 146 MB | luôn luôn |
+| `DO_PI_24` | `bài báo\paper-workspace\output\processing\DO_PI_24` | 146 MB | luôn luôn; ảnh nằm ở `data/images/development_15`, chép cùng và giữ nguyên vị trí tương đối (`pi5_benchmark` và `data` cạnh nhau) |
 | `V7_Plus2_RaspberryPi5.tar.gz` | thư mục gốc | 2,1 GB | Pi đã bị xóa mã cũ |
 
 Chưa biết Pi còn mã cũ không thì **mang cả hai**.
