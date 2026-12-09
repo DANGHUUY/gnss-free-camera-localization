@@ -1,0 +1,34 @@
+﻿
+[colab] A new version of Colab CLI is available: 0.8.1 (current: 0.8.0)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+khoi patch 24 | khoi anh 24 | manh 1
+buoc2 1/100  17.0 s
+buoc2 21/100  0.3 s
+buoc2 41/100  0.3 s
+buoc2 61/100  0.3 s
+buoc2 81/100  0.3 s
+buoc2 XONG: dat 100 loi 0
+== ma thoat ['buoc2'] 0
+khoi patch 24 | khoi anh 2 | manh 1
+buoc3 1/100  15.7 s
+buoc3 21/100  0.2 s
+buoc3 41/100  0.2 s
+buoc3 61/100  0.2 s
+buoc3 81/100  0.2 s
+buoc3 XONG: dat 100 loi 0
+== ma thoat ['buoc3'] 0
+khoi patch 24 | khoi anh 2 | manh 1
+fp32_late 1/100  15.7 s
+fp32_late 21/100  0.2 s
+fp32_late 41/100  0.2 s
+fp32_late 61/100  0.2 s
+fp32_late 81/100  0.2 s
+fp32_late XONG: dat 100 loi 0
+== ma thoat ['fp32_late'] 0
+khoi patch 24 | khoi anh 2 | manh 1
+fp32_late 1/5  23.5 s
+fp32_late XONG: dat 5 loi 0
+== ma thoat ['fp32_late', '--cpu', '--so', '5'] 0
+DA NEN

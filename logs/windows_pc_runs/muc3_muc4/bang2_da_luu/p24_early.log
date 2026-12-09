@@ -1,0 +1,65 @@
+/usr/local/lib/python3.13/dist-packages/torch/ao/nn/quantized/modules/utils.py:78: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  qweight = torch.quantize_per_channel(
+d6 (1).jpg | depth_pro | latency=2.5028s | horizontal_error=3.0355599245814364m
+d6 (1).jpg | depth_pro | latency=2.4504s | horizontal_error=3.0355599245814364m
+p24_early d6 (1) v2 4.456 3.035
+WARN low-confidence solution: high_crlb_xy_m
+d6 (2).jpg | depth_pro | latency=3.9127s | horizontal_error=13.682646655108297m
+p24_early d6 (2) xanh 8.238 13.683
+WARN low-confidence solution: high_crlb_xy_m
+d6 (2).jpg | depth_pro | latency=2.7095s | horizontal_error=13.438480583528307m
+p24_early d6 (2) v2 8.181 13.438
+WARN low-confidence solution: high_crlb_xy_m
+d6 (3).jpg | depth_pro | latency=2.3662s | horizontal_error=2.2045346216380937m
+p24_early d6 (3) v2 2.572 2.204
+WARN low-confidence solution: high_crlb_xy_m
+d6 (3).jpg | depth_pro | latency=2.3703s | horizontal_error=3.268510539659497m
+p24_early d6 (3) xanh 2.865 3.268
+d6 (4).jpg | depth_pro | latency=2.4395s | horizontal_error=3.0032618620289933m
+p24_early d6 (4) v2 2.636 3.003
+WARN low-confidence solution: high_crlb_xy_m
+d6 (5).jpg | depth_pro | latency=3.8098s | horizontal_error=4.104731379447297m
+p24_early d6 (5) v2 4.298 4.105
+WARN low-confidence solution: high_crlb_xy_m
+d6 (5).jpg | depth_pro | latency=2.1563s | horizontal_error=4.233431141993748m
+p24_early d6 (5) xanh 4.317 4.233
+d6 (6).jpg | depth_pro | latency=2.2703s | horizontal_error=1.911132713438236m
+p24_early d6 (6) xanh 2.566 1.911
+d6 (6).jpg | depth_pro | latency=2.3260s | horizontal_error=2.1054480835186524m
+p24_early d6 (6) v2 2.2 2.105
+WARN low-confidence solution: high_crlb_xy_m
+d6 (7).jpg | depth_pro | latency=2.2746s | horizontal_error=1.4389039767877776m
+p24_early d6 (7) v2 3.182 1.439
+WARN low-confidence solution: high_crlb_xy_m
+d6 (7).jpg | depth_pro | latency=4.0351s | horizontal_error=2.0889836604585277m
+p24_early d6 (7) xanh 1.42 2.089
+WARN low-confidence solution: high_crlb_xy_m
+d6 (8).jpg | depth_pro | latency=2.1178s | horizontal_error=1.1161958879842466m
+p24_early d6 (8) xanh 5.03 1.116
+WARN low-confidence solution: high_crlb_xy_m
+d6 (8).jpg | depth_pro | latency=2.0701s | horizontal_error=1.7350902127084684m
+p24_early d6 (8) v2 4.289 1.735
+WARN low-confidence solution: high_crlb_xy_m
+d6 (9).jpg | depth_pro | latency=2.0068s | horizontal_error=3.3821743132684055m
+p24_early d6 (9) v2 2.219 3.382
+WARN low-confidence solution: high_crlb_xy_m
+d6 (9).jpg | depth_pro | latency=2.0089s | horizontal_error=3.9007638692258353m
+p24_early d6 (9) xanh 2.666 3.901
+WARN low-confidence solution: high_crlb_xy_m
+d9_8k_fullhd.jpg | depth_pro | latency=3.9878s | horizontal_error=5.609679769105167m
+p24_early d9_8k_fullhd v2 7.05 5.61
+WARN low-confidence solution: high_crlb_xy_m
+d9_newest.jpg | depth_pro | latency=2.0700s | horizontal_error=2.993109388998046m
+p24_early d9_newest v2 18.281 2.993
+WARN low-confidence solution: high_crlb_xy_m
+d9_tang_3.jpg | depth_pro | latency=1.7519s | horizontal_error=5.372002487368525m
+p24_early d9_tang_3 v2 11.213 5.372
+WARN low-confidence solution: high_crlb_xy_m
+d9_xa_2.jpg | depth_pro | latency=2.1058s | horizontal_error=11.436582979875592m
+p24_early d9_xa_2 v2 13.664 11.436
+WARN low-confidence solution: high_crlb_xy_m
+IMG20261021165213.jpg | depth_pro | latency=2.2428s | horizontal_error=4.272754619867913m
+p24_early IMG20261021165213 v2 2.764 4.273
+WARN low-confidence solution: high_crlb_xy_m
+IMG20261021165232.jpg | depth_pro | latency=4.3006s | horizontal_error=4.345957662396426m
+p24_early IMG20261021165232 v2 10.171 4.346

@@ -35,6 +35,7 @@ Landmark pixel marks for positions D6 and D9 are in `data/`, and their contents 
 | `data/` | `trees/` (tree coordinate catalogs for D6 and D9), `marks_d6/`, `marks_d9/`, `marks_reno5_8/` (hand-marked landmark pixels), `campus_landmark_points.kml` |
 | `baselines/` | PnP-H0 and P3P baselines (`ma/phuong_phap.py`), inputs of the 15 images (`dau_vao/dau_vao.json`), reference values, `tai_lap.py` to reproduce the baseline table |
 | `pi5_benchmark/` | Raspberry Pi 5 benchmark: `do_pi.py`, `do.sh`, `HUONG_DAN.md` (Vietnamese guide), its own copy of the pipeline and Depth Pro sources, `configs/`, measured results in `ket_qua/` |
+| `logs/` | Run logs (Vietnamese, original wording) of the experiments reported in the paper: held-out images, DIODE depth test, uncertainty budget, Windows PC timing and block-reduction runs |
 | `docs/` | `DATA.md` (data description and caveats), `W1_PATCH.md` (the one change from the original V7 Plus 2 solver) |
 | `requirements-analysis.txt`, `requirements-pi5.txt` | Python dependencies |
 Other experiment folders (120 triples, DIODE test, uncertainty budget) are not in this repository and can be provided on request.

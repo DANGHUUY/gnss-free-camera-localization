@@ -1,0 +1,14 @@
+﻿ban do: ['d9_tree_1', 'd9_tree_2', 'D9_A', 'D9_B', 'D9_C', 'd9_tree_6', 'D6_1']
+xong IMG20261207170825 (210 gia thuyet), 316 s
+xong IMG20261207170829 (210 gia thuyet), 319 s
+xong IMG20261207170831 (210 gia thuyet), 319 s
+xong IMG20261207170833 (210 gia thuyet), 681 s
+xong IMG20261207170835 (210 gia thuyet), 683 s
+xong IMG20261207171031 (210 gia thuyet), 706 s
+xong IMG20261207171033 (210 gia thuyet), 1051 s
+xong IMG20261207171035 (210 gia thuyet), 1052 s
+G            dung 5/8 | ..DDD.DD | hang [2, 2, 1, 1, 1, 2, 1, 1] | sai TV 2.50 m
+G+24muon     dung 6/8 | DDDDD.D. | hang [1, 1, 1, 1, 1, 2, 1, 2] | sai TV 1.58 m
+G+FP32       dung 4/8 | DDD.D... | hang [1, 1, 1, 2, 1, 3, 2, 3] | sai TV 22.58 m
+G+hang       dung 5/8 | DDDDD... | hang [1, 1, 1, 1, 1, 3, 3, 8] | sai TV 2.98 m
+G+ly_tuong   dung 8/8 | DDDDDDDD | hang [1, 1, 1, 1, 1, 1, 1, 1] | sai TV 1.58 m
