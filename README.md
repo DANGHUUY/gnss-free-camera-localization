@@ -29,7 +29,7 @@ Landmark pixel marks for positions D6 and D9 are in `data/`, and their contents 
 |---|---|
 | `solver_and_baselines/` | Two-stage solver (`W1_solver/app/google_colab_v3.py`, called W1), PnP-H0 and P3P baselines (`ma/phuong_phap.py`), inputs of the 15 development images (`dau_vao/dau_vao.json`), reference values (`tham_chieu/`), `tai_lap.py` to reproduce the baseline table. Has its own README.md |
 | `pi5_benchmark/` | Raspberry Pi 5 benchmark: `do_pi.py`, `do.sh`, `HUONG_DAN.md` (Vietnamese guide), `google_colab_v3.py` (pipeline with the reduction options), `ml-depth-pro/` (upstream-derived sources, keeps upstream license), `configs/` (landmark configs of the 15 development images, pointing to `data/images/development_15/`), `ket_qua/` (measured results, `phan_tich_pi.py` and `phan_tich_pi.txt`) |
-| `data/images/` | All test photographs: `development_15/` (15 images at D6 / D9 / C3), `d9_other/` (8 further D9 images), `heldout_reno5_8/` (8 held-out images), `iphone11_c2/` (iPhone 11 images with marks) |
+| `data/images/` | All test photographs: `development_15/` (15 images at D6 / D9 / C3), `d9_other/` (7 further D9 images), `heldout_reno5_8/` (8 held-out images), `iphone11_c2/` (iPhone 11 images with marks) |
 | `data/` | `trees/` (tree coordinate catalogs for D6 and D9), `marks_d6/`, `marks_d9/`, `marks_reno5_8/` (hand-marked landmark pixels), `campus_landmark_points.kml` |
 | `docs/DATA.md` | What the data files contain and known caveats |
 | `requirements-analysis.txt`, `requirements-pi5.txt` | Python dependencies for the analysis scripts, and for the Depth Pro / Pi 5 run |
