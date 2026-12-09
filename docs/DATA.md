@@ -14,7 +14,7 @@ All photographs were taken from building floors on a university campus. No drone
 ## Landmarks and reference positions
 
 - `data/trees/`: tree coordinate catalogs for D6 (`danh_muc_7_cay.json`) and D9 (`danh_muc_7_cay_d9.json`). Coordinates and camera reference positions are map pins read from satellite imagery (2023 pins are used for the reported results).
-- `data/marks_d6/` (9 images), `data/marks_d9/` (the final marks of `d9_8k_fullhd`, `d9_newest`, `d9_tang_3`, `d9_xa_2`, and `IMG2026102116521x`), `data/marks_reno5_8/` (8 held-out images): hand-marked landmark pixels, one JSON per image. `data/marks_d9/other/` holds marks of the remaining D9 images;
+- `data/marks_d6/` (9 images), `data/marks_d9/` (the final marks of `d9_8k_fullhd`, `d9_newest`, `d9_tang_3`, `d9_xa_2`, and `IMG2026102116521x`), `data/marks_reno5_8/` (8 held-out images): hand-marked landmark pixels, one JSON per image. `data/marks_d9/other/` holds marks of the remaining D9 images.
 - `data/campus_landmark_points.kml`: landmark points for viewing in a map application.
 - Camera height is taken as known (`solver_and_baselines/dau_vao/dau_vao.json`, field `H`). Focal lengths come from device metadata.
 
