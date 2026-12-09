@@ -2,12 +2,12 @@ __pycache__/
 *.pyc
 .venv/
 venv/
-# Depth Pro / other model weights are not stored in this repository
+# Trọng số Depth Pro và các mô hình khác không lưu trong kho này
 *.pt
 *.pth
 *.safetensors
 *.ckpt
-# local scratch
+# tệp tạm trên máy
 tmp/
 *.bak
 .DS_Store

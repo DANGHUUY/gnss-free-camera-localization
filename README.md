@@ -1,48 +1,49 @@
-# GNSS-free camera localization from a single image using low-cost monocular depth estimation
+# Định vị camera không phụ thuộc GNSS từ một ảnh bằng ước lượng độ sâu đơn thị giác chi phí tính toán thấp
 
-Code and data for the manuscript with the same title (in preparation).
+Mã nguồn và dữ liệu của bản thảo cùng tên (đang hoàn thiện).
 
-## What the method does
+## Phương pháp
 
-The method estimates the horizontal position of a camera from **one photograph**, **three hand-marked landmarks** with known coordinates (trees) and a **known camera height**, without GNSS. Metric depth comes from Apple's [Depth Pro](https://github.com/apple/ml-depth-pro), reduced at inference time so that it runs on a CPU or a Raspberry Pi 5, without retraining:
+Phương pháp ước lượng vị trí ngang của camera từ **một ảnh**, **ba vật mốc (cây) đánh dấu tay** đã biết tọa độ và **độ cao camera đã biết**, không dùng GNSS. Độ sâu theo mét lấy từ [Depth Pro](https://github.com/apple/ml-depth-pro) của Apple, được rút gọn lúc suy luận để chạy trên CPU hoặc Raspberry Pi 5, không huấn luyện lại:
 
-- one panoramic patch instead of 35 patches,
-- 24 patch-encoder blocks and 2 image-encoder blocks kept,
-- late token compression,
-- INT8 dynamic quantization.
+- một mảnh toàn cảnh thay cho 35 mảnh,
+- giữ 24 khối của bộ mã hóa mảnh và 2 khối của bộ mã hóa ảnh,
+- nén token muộn,
+- lượng tử hóa động INT8.
 
-A two-stage non-linear solver (W1) combines the rescaled depths, the pairwise landmark distances and a ray-gravity-height constraint. It is compared with a depth-free PnP baseline (PnP-H0), a P3P baseline and a constant-depth ablation.
+Bộ giải phi tuyến hai giai đoạn (W1) kết hợp độ sâu đã hiệu chỉnh tỷ lệ, khoảng cách giữa các cặp mốc và ràng buộc tia ngắm–trọng lực–độ cao. Kết quả được so với đối chứng không dùng độ sâu PnP-H0, đối chứng P3P và độ sâu hằng số.
 
-The main contribution is computational efficiency: a reduced Depth Pro that runs on CPU and Raspberry Pi 5. The localization test did not show a reliable improvement over PnP-H0.
+Đóng góp chính là hiệu quả tính toán: Depth Pro rút gọn chạy được trên CPU và Raspberry Pi 5. Thử nghiệm định vị chưa cho thấy cải thiện đáng tin cậy so với PnP-H0.
 
-## Inputs and outputs
+## Đầu vào và đầu ra
 
-- **Input:** one photograph, the pixel positions of three hand-marked landmarks (trees) with their known coordinates, and the known camera height.
-- **Output:** the horizontal position of the camera, which is compared with the ground truth (map pins on satellite imagery).
-- **Baselines:** PnP-H0 and P3P use the landmarks without depth; the constant-depth ablation replaces the Depth Pro depths with a single constant.
+- **Đầu vào:** một ảnh, vị trí pixel của ba mốc (cây) đánh dấu tay cùng tọa độ đã biết, và độ cao camera đã biết.
+- **Đầu ra:** vị trí ngang của camera, so với giá trị tham chiếu (ghim trên ảnh vệ tinh).
+- **Đối chứng:** PnP-H0 và P3P dùng các mốc mà không dùng độ sâu; độ sâu hằng số thay độ sâu Depth Pro bằng một giá trị chung.
 
-Landmark pixel marks for positions D6 and D9 are in `data/`, and their contents and caveats are described in `docs/DATA.md`.
+Pixel các mốc ở vị trí D6 và D9 nằm trong `data/`; nội dung và lưu ý được mô tả ở `docs/DATA.md`.
 
-## Repository layout
+## Cấu trúc thư mục
 
-| Path | Content |
+| Đường dẫn | Nội dung |
 |---|---|
-| `app/` | `google_colab_v3.py`: Depth Pro wrapper with the reduction options and the two-stage W1 solver (this is the "V7 Pro" code, see `docs/W1_PATCH.md`); `main_v3.py`: command-line runner |
-| `third_party/ml-depth-pro/` | Depth Pro sources (upstream, with its license) |
-| `checkpoint/` | Put `depth_pro.pt` here (not included, about 1.8 GB), see `checkpoint/README.md` |
-| `configs/development_15/` | One JSON per development image: landmark pixels, coordinates, camera height, focal length |
-| `data/images/` | All test photographs: `development_15/` (15 images at D6 / D9 / C3), `d9_other/` (7 further D9 images), `heldout_reno5_8/` (8 held-out images), `iphone11_c2/` (iPhone 11 images with marks) |
-| `data/` | `trees/` (tree coordinate catalogs for D6 and D9), `marks_d6/`, `marks_d9/`, `marks_reno5_8/` (hand-marked landmark pixels), `campus_landmark_points.kml` |
-| `baselines/` | PnP-H0 and P3P baselines (`ma/phuong_phap.py`), inputs of the 15 images (`dau_vao/dau_vao.json`), reference values, `tai_lap.py` to reproduce the baseline table |
-| `pi5_benchmark/` | Raspberry Pi 5 benchmark: `do_pi.py`, `do.sh`, `HUONG_DAN.md` (Vietnamese guide), its own copy of the pipeline and Depth Pro sources, `configs/`, measured results in `ket_qua/` |
-| `logs/` | Run logs (Vietnamese, original wording) of the experiments reported in the paper: held-out images, DIODE depth test, uncertainty budget, Windows PC timing and block-reduction runs |
-| `docs/` | `DATA.md` (data description and caveats), `W1_PATCH.md` (the one change from the original V7 Plus 2 solver) |
-| `requirements-analysis.txt`, `requirements-pi5.txt` | Python dependencies |
-Other experiment folders (120 triples, DIODE test, uncertainty budget) are not in this repository and can be provided on request.
+| `app/` | `google_colab_v3.py`: Depth Pro với các tùy chọn rút gọn và bộ giải W1 hai giai đoạn (mã "V7 Pro", xem `docs/W1_PATCH.md`); `main_v3.py`: chương trình chạy dòng lệnh |
+| `third_party/ml-depth-pro/` | Mã nguồn Depth Pro (bản gốc, kèm giấy phép) |
+| `checkpoint/` | Đặt `depth_pro.pt` vào đây (không kèm theo, khoảng 1,8 GB), xem `checkpoint/README.md` |
+| `configs/development_15/` | Mỗi ảnh phát triển một JSON: pixel mốc, tọa độ, độ cao camera, tiêu cự |
+| `data/images/` | Toàn bộ ảnh kiểm thử: `development_15/` (15 ảnh ở D6 / D9 / C3), `d9_other/` (7 ảnh D9 khác), `heldout_reno5_8/` (8 ảnh kiểm), `iphone11_c2/` (ảnh iPhone 11 kèm mốc) |
+| `data/` | `trees/` (danh mục tọa độ cây D6 và D9), `marks_d6/`, `marks_d9/`, `marks_reno5_8/` (pixel mốc đánh dấu tay), `campus_landmark_points.kml` |
+| `baselines/` | Đối chứng PnP-H0 và P3P (`ma/phuong_phap.py`), đầu vào của 15 ảnh (`dau_vao/dau_vao.json`), giá trị tham chiếu, `tai_lap.py` để chạy lại bảng đối chứng |
+| `pi5_benchmark/` | Đo trên Raspberry Pi 5: `do_pi.py`, `do.sh`, `HUONG_DAN.md` (hướng dẫn), bản sao riêng của quy trình và mã Depth Pro, `configs/`, kết quả đo trong `ket_qua/` |
+| `logs/` | Nhật ký chạy của các thí nghiệm trong bài: ảnh kiểm, kiểm tra độ sâu DIODE, ngân sách bất định, đo thời gian trên PC Windows và các lần chạy rút gọn khối |
+| `docs/` | `DATA.md` (mô tả dữ liệu và lưu ý), `W1_PATCH.md` (một thay đổi so với bộ giải V7 Plus 2 gốc) |
+| `requirements-analysis.txt`, `requirements-pi5.txt` | Thư viện Python cần cài |
 
-## Quick check (CPU only, no weights)
+Các thư mục thí nghiệm khác (120 bộ ba, kiểm tra DIODE, ngân sách bất định) không có trong kho này, có thể cung cấp khi cần.
 
-Run from the repository root:
+## Chạy thử nhanh (chỉ CPU, không cần trọng số)
+
+Chạy từ thư mục gốc của kho:
 
 ```bash
 pip install -r requirements-analysis.txt
@@ -50,40 +51,42 @@ cd baselines
 python tai_lap.py S3
 ```
 
-Expected output (15 development images, one triple per image, horizontal error in metres, mean / median):
+Kết quả kỳ vọng (15 ảnh phát triển, mỗi ảnh một bộ ba mốc, sai số ngang tính bằng mét, trung bình / trung vị):
 
-- PnP-H0: 5.4393 / 4.6695
-- W1 with full Depth Pro: 4.5726 / 1.9520
-- W1 with the reduced configuration: 4.8956 / 2.3796
-- W1 with constant depth: 8.2141 / 3.3717
+- PnP-H0: 5,4393 / 4,6695
+- W1 với Depth Pro đầy đủ: 4,5726 / 1,9520
+- W1 với cấu hình rút gọn: 4,8956 / 2,3796
+- W1 với độ sâu hằng số: 8,2141 / 3,3717
 
-Running Depth Pro itself needs the weights in `checkpoint/depth_pro.pt` and the packages in `requirements-pi5.txt` (needs about 6 GB of free RAM). The measured configuration `p24_late` (24 patch blocks, 2 image-encoder blocks, late token compression, INT8) is run, together with the solver, by `pi5_benchmark/do_pi.py`:
+Chạy chính Depth Pro cần trọng số tại `checkpoint/depth_pro.pt` và các thư viện trong `requirements-pi5.txt` (cần khoảng 6 GB RAM trống). Cấu hình đã đo `p24_late` (24 khối mảnh, 2 khối bộ mã hóa ảnh, nén token muộn, INT8) được chạy cùng bộ giải bằng `pi5_benchmark/do_pi.py`:
 
 ```bash
-python pi5_benchmark/do_pi.py --thu --ban p24_late --backend fbgemm   # one image, x86 CPU
-sh pi5_benchmark/do.sh --thu                                          # Raspberry Pi 5 (needs the Pi runtime package)
+python pi5_benchmark/do_pi.py --thu --ban p24_late --backend fbgemm   # một ảnh, CPU x86
+sh pi5_benchmark/do.sh --thu                                          # Raspberry Pi 5 (cần gói runtime của Pi)
 ```
 
-Note: `app/main_v3.py --ultra-fast` is the 6-block configuration (`p6_early`), not `p24_late`. The `do_pi.py` run on a PC was not confirmed end to end by the authors of this repository (the test machine had too little free RAM); the Raspberry Pi 5 measurements in `pi5_benchmark/ket_qua/` were made with this script.
+Lưu ý: `app/main_v3.py --ultra-fast` là cấu hình 6 khối (`p6_early`), không phải `p24_late`. Lần chạy `do_pi.py` trên PC chưa được xác nhận trọn vẹn (máy thử còn quá ít RAM trống); các số đo Raspberry Pi 5 trong `pi5_benchmark/ket_qua/` được đo bằng chính script này.
 
-Pi 5 benchmark steps are in `pi5_benchmark/HUONG_DAN.md` (Vietnamese).
-## Two copies of `google_colab_v3.py`
+Các bước đo trên Pi 5 nằm trong `pi5_benchmark/HUONG_DAN.md`.
 
-- `app/google_colab_v3.py` (SHA-256 starts `4BE4E6E0FDA4`): the solver used for the localization results in the paper. It is the original V7 Plus 2 file plus a 7-line change to the solver's stage-2 initialisation (see `docs/W1_PATCH.md`).
-- `pi5_benchmark/google_colab_v3.py` (SHA-256 starts `1E2F5D105401`): the original V7 Plus 2 file, exactly as used for the Raspberry Pi 5 timing runs and the Colab depth runs. The change above affects only the geometric solver, not the depth network, so depth values and Depth Pro timing are unaffected.
-## Main results and limits
+## Hai bản `google_colab_v3.py`
 
-**Efficiency.** The reduced configuration runs on a Raspberry Pi 5 in a median of 6.53 s per image (2.83 GiB peak RAM, about 42 J per image). The full 35-patch model took 190.4 s per image (measured on two images).
+- `app/google_colab_v3.py` (SHA-256 bắt đầu `4BE4E6E0FDA4`): bộ giải dùng cho kết quả định vị trong bài. Là tệp V7 Plus 2 gốc cộng thay đổi 7 dòng ở khởi tạo giai đoạn 2 của bộ giải (xem `docs/W1_PATCH.md`).
+- `pi5_benchmark/google_colab_v3.py` (SHA-256 bắt đầu `1E2F5D105401`): tệp V7 Plus 2 gốc, đúng như dùng cho các lần đo thời gian trên Raspberry Pi 5 và các lần chạy lấy độ sâu trên Colab. Thay đổi nói trên chỉ ảnh hưởng bộ giải hình học, không ảnh hưởng mạng độ sâu, nên giá trị độ sâu và thời gian Depth Pro không đổi.
 
-**Localization.** The reduced depth did not show a reliable improvement over the depth-free PnP-H0. On the 8 held-out images, constant depth was better.
+## Kết quả chính và giới hạn
 
-Limits:
+**Hiệu quả.** Cấu hình rút gọn chạy trên Raspberry Pi 5 với trung vị 6,53 s mỗi ảnh (RAM đỉnh 2,83 GiB, khoảng 42 J mỗi ảnh). Mô hình đầy đủ 35 mảnh mất 190,4 s mỗi ảnh (đo trên hai ảnh).
 
-- The 120 triples are combinations from 15 images, not independent trials, and some landmark choices were adjusted during development.
-- Ground truth positions are map pins on satellite imagery.
-- All photographs were taken from building floors on a university campus. There is no drone imagery.
-- Depth Pro weights are not included in this repository.
+**Định vị.** Độ sâu rút gọn chưa cho thấy cải thiện đáng tin cậy so với PnP-H0 không dùng độ sâu. Trên 8 ảnh kiểm, độ sâu hằng số cho kết quả tốt hơn.
 
-## License
+Giới hạn:
 
-Not yet chosen. The Depth Pro sources in `pi5_benchmark/ml-depth-pro/` are derived from the upstream repository and keep its license.
+- 120 bộ ba là tổ hợp từ 15 ảnh, không phải các phép thử độc lập, và một số lựa chọn mốc được điều chỉnh trong quá trình phát triển.
+- Vị trí tham chiếu là ghim trên ảnh vệ tinh.
+- Mọi ảnh được chụp từ các tầng nhà trong một khuôn viên đại học, không có ảnh drone.
+- Trọng số Depth Pro không có trong kho này.
+
+## Giấy phép
+
+Chưa chọn. Mã Depth Pro trong `pi5_benchmark/ml-depth-pro/` và `third_party/ml-depth-pro/` lấy từ kho gốc và giữ giấy phép của kho đó.

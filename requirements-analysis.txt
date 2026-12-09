@@ -1,12 +1,12 @@
-# Analysis scripts (localization baselines, Monte Carlo, calibration). Python 3.9 on x86 was used.
-# Versions below are those installed where the scripts were last run.
+# Tập lệnh phân tích (đối chứng định vị, Monte Carlo, hiệu chuẩn). Đã dùng Python 3.9 trên x86.
+# Các phiên bản dưới đây là bản đã cài ở nơi chạy các tập lệnh lần gần nhất.
 numpy==2.0.2
 scipy==1.13.1
 opencv-python==4.13.0.92
 Pillow==11.3.0
 pillow-heif
 matplotlib==3.9.4
-# Only needed to re-run Depth Pro on CPU:
+# Chỉ cần khi chạy lại Depth Pro trên CPU:
 torch==2.8.0
 torchvision==0.23.0
 timm==1.0.30

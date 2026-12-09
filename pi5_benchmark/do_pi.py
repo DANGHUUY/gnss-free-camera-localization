@@ -72,7 +72,7 @@ class PowerSampler(threading.Thread):
 
 
 def find_package(arg):
-    cands = [arg] if arg else [HERE.parent,  # this repository (checkpoint/depth_pro.pt at the root)
+    cands = [arg] if arg else [HERE.parent,  # thu muc goc cua kho nay (co checkpoint/depth_pro.pt)
                                HERE.parent / "V7_Plus2_RaspberryPi5",
                                Path.home() / "V7_Plus2_RaspberryPi5",
                                Path("/home/pi/V7_Plus2_RaspberryPi5")]

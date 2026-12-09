@@ -1,7 +1,7 @@
-# Raspberry Pi 5 / Linux aarch64 / Python 3.11 (the environment used for the Pi measurements)
-# Install ALL entries with:  python -m pip install --no-deps -r requirements-pi5.txt
-# --no-deps is intentional: upstream Depth Pro metadata requires numpy<2, while this environment
-# was tested with numpy==2.0.2. The full runtime dependency closure is pinned below.
+# Raspberry Pi 5 / Linux aarch64 / Python 3.11 (môi trường đã dùng cho các số đo trên Pi)
+# Cài TOÀN BỘ các dòng bằng:  python -m pip install --no-deps -r requirements-pi5.txt
+# Dùng --no-deps có chủ ý: siêu dữ liệu Depth Pro gốc yêu cầu numpy<2, trong khi môi trường này
+# đã được thử với numpy==2.0.2. Toàn bộ thư viện cần khi chạy được ghim phiên bản bên dưới.
 
 torch==2.8.0
 torchvision==0.23.0
@@ -30,5 +30,5 @@ certifi==2026.10.23
 charset-normalizer==3.5.2
 idna==3.20
 
-# Official Apple Depth Pro 0.1, pinned to the source revision used in the experiments.
+# Depth Pro 0.1 chính thức của Apple, ghim đúng bản mã nguồn đã dùng trong thí nghiệm.
 depth_pro @ https://github.com/apple-aiml-research/ml-depth-pro/archive/9e65e4dbe9568d23c546fcec53302b10445e109e.tar.gz

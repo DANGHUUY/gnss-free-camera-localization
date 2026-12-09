@@ -1,3 +1,3 @@
-# Depth Pro weights
+# Trọng số Depth Pro
 
-Put the official Depth Pro checkpoint here as `depth_pro.pt` (about 1.8 GB). It is not stored in this repository. Download it from the upstream Depth Pro repository (https://github.com/apple/ml-depth-pro).
+Đặt trọng số Depth Pro chính thức vào đây với tên `depth_pro.pt` (khoảng 1,8 GB). Tệp này không nằm trong kho. Tải từ kho Depth Pro gốc: https://github.com/apple/ml-depth-pro
