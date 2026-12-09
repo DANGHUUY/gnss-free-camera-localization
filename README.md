@@ -56,12 +56,14 @@ Expected output (15 development images, one triple per image, horizontal error i
 - W1 with the reduced configuration: 4.8956 / 2.3796
 - W1 with constant depth: 8.2141 / 3.3717
 
-Running Depth Pro itself needs the weights in `checkpoint/depth_pro.pt` and the packages in `requirements-pi5.txt`. Run the reduced Depth Pro plus the solver on one image (not verified end to end on every platform; the Raspberry Pi 5 measurements were taken with `pi5_benchmark/do_pi.py`):
+Running Depth Pro itself needs the weights in `checkpoint/depth_pro.pt` and the packages in `requirements-pi5.txt` (needs about 6 GB of free RAM). The measured configuration `p24_late` (24 patch blocks, 2 image-encoder blocks, late token compression, INT8) is run, together with the solver, by `pi5_benchmark/do_pi.py`:
 
 ```bash
-python app/main_v3.py configs/development_15/IMG_3645.json --ultra-fast --threads 4 \
-  --checkpoint checkpoint/depth_pro.pt --depth-pro-repo third_party/ml-depth-pro --worker
+python pi5_benchmark/do_pi.py --thu --ban p24_late --backend fbgemm   # one image, x86 CPU
+sh pi5_benchmark/do.sh --thu                                          # Raspberry Pi 5 (needs the Pi runtime package)
 ```
+
+Note: `app/main_v3.py --ultra-fast` is the 6-block configuration (`p6_early`), not `p24_late`. The `do_pi.py` run on a PC was not confirmed end to end by the authors of this repository (the test machine had too little free RAM); the Raspberry Pi 5 measurements in `pi5_benchmark/ket_qua/` were made with this script.
 
 Pi 5 benchmark steps are in `pi5_benchmark/HUONG_DAN.md` (Vietnamese).
 ## Main results and limits
