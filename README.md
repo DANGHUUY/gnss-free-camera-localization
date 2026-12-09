@@ -51,13 +51,14 @@ cd baselines
 python tai_lap.py S3
 ```
 
-Kết quả kỳ vọng (15 ảnh phát triển, mỗi ảnh một bộ ba mốc, sai số ngang tính bằng mét, trung bình / trung vị):
+Kết quả của `tai_lap.py S3` (bộ mốc theo ảnh, mỗi ảnh một bộ ba, sai số ngang, trung bình / trung vị). **Đây là bộ mốc và độ sâu của bản trước, không phải các số của Bảng 5 trong bài:**
 
 - PnP-H0: 5,4393 / 4,6695
 - W1 với Depth Pro đầy đủ: 4,5726 / 1,9520
 - W1 với cấu hình rút gọn: 4,8956 / 2,3796
 - W1 với độ sâu hằng số: 8,2141 / 3,3717
 
+Các số của Bảng 5 (ví dụ cấu hình đề xuất 5,25 m và PnP-H0 5,41 m trên 120 bộ ba; 3,64 m và 2,05 m trên 8 ảnh kiểm) được tính từ thư mục 120 bộ ba và 8 ảnh kiểm, hiện chưa có trong kho này. Riêng các số đo bằng độ sâu Pi 5 trên 15 ảnh (cấu hình đề xuất 4,44 / 3,92 m; 6 khối 10,23 / 4,66 m; PnP-H0 4,69 / 3,46 m) có trong `pi5_benchmark/ket_qua/phan_tich_pi.txt`.
 Chạy chính Depth Pro cần trọng số tại `checkpoint/depth_pro.pt` và các thư viện trong `requirements-pi5.txt` (cần khoảng 6 GB RAM trống). Cấu hình đã đo `p24_late` (24 khối mảnh, 2 khối bộ mã hóa ảnh, nén token muộn, INT8) được chạy cùng bộ giải bằng `pi5_benchmark/do_pi.py`:
 
 ```bash
