@@ -25,7 +25,7 @@ Không lưu bản đồ độ sâu. `baselines/dau_vao/dau_vao.json` giữ độ
 ## Không kèm theo
 
 - Trọng số Depth Pro (`depth_pro.pt`, khoảng 1,8 GB): tải từ kho Depth Pro gốc.
-- Các thư mục thí nghiệm khác (120 bộ ba mốc, kiểm tra độ sâu DIODE, ngân sách bất định): cung cấp khi cần.
+- Các thư mục thí nghiệm khác (kiểm tra độ sâu DIODE, ngân sách bất định, mã chấm 8 ảnh kiểm): cung cấp khi cần.
 
 ## Lưu ý
 

@@ -35,11 +35,11 @@ Pixel các mốc ở vị trí D6 và D9 nằm trong `data/`; nội dung và lư
 | `data/` | `trees/` (danh mục tọa độ cây D6 và D9), `marks_d6/`, `marks_d9/`, `marks_reno5_8/` (pixel mốc đánh dấu tay), `campus_landmark_points.kml` |
 | `baselines/` | Đối chứng PnP-H0 và P3P (`ma/phuong_phap.py`), đầu vào của 15 ảnh (`dau_vao/dau_vao.json`), giá trị tham chiếu, `tai_lap.py` để chạy lại bảng đối chứng |
 | `pi5_benchmark/` | Đo trên Raspberry Pi 5: `do_pi.py`, `do.sh`, `HUONG_DAN.md` (hướng dẫn), bản sao riêng của quy trình và mã Depth Pro, `configs/`, kết quả đo trong `ket_qua/` |
-| `logs/` | Nhật ký chạy của các thí nghiệm trong bài: ảnh kiểm, kiểm tra độ sâu DIODE, ngân sách bất định, đo thời gian trên PC Windows và các lần chạy rút gọn khối |
+| `bo_120_bo_ba/` | 120 bộ ba mốc của 15 ảnh phát triển (kết quả chính, Bảng 5): kết quả đã lưu `ket_qua_120_2023.txt/.json`, `ket_qua_p3p_120.txt/.json`, đầu vào `dau_vao_P3P_R_120_bo_20261203.json`, độ sâu 6 khối `p6_early_120_colab.json`, ghim bổ sung, và các tập lệnh tính (`tinh_*.py`) | Nhật ký chạy của các thí nghiệm trong bài: ảnh kiểm, kiểm tra độ sâu DIODE, ngân sách bất định, đo thời gian trên PC Windows và các lần chạy rút gọn khối |
 | `docs/` | `DATA.md` (mô tả dữ liệu và lưu ý), `W1_PATCH.md` (một thay đổi so với bộ giải V7 Plus 2 gốc) |
 | `requirements-analysis.txt`, `requirements-pi5.txt` | Thư viện Python cần cài |
 
-Các thư mục thí nghiệm khác (120 bộ ba, kiểm tra DIODE, ngân sách bất định) không có trong kho này, có thể cung cấp khi cần.
+Các thư mục thí nghiệm khác (kiểm tra DIODE, ngân sách bất định, mã chấm 8 ảnh kiểm) không có trong kho này, có thể cung cấp khi cần.
 
 ## Chạy thử nhanh (chỉ CPU, không cần trọng số)
 
@@ -58,7 +58,7 @@ Kết quả của `tai_lap.py S3` (bộ mốc theo ảnh, mỗi ảnh một bộ
 - W1 với cấu hình rút gọn: 4,8956 / 2,3796
 - W1 với độ sâu hằng số: 8,2141 / 3,3717
 
-Các số của Bảng 5 (ví dụ cấu hình đề xuất 5,25 m và PnP-H0 5,41 m trên 120 bộ ba; 3,64 m và 2,05 m trên 8 ảnh kiểm) được tính từ thư mục 120 bộ ba và 8 ảnh kiểm, hiện chưa có trong kho này. Riêng các số đo bằng độ sâu Pi 5 trên 15 ảnh (cấu hình đề xuất 4,44 / 3,92 m; 6 khối 10,23 / 4,66 m; PnP-H0 4,69 / 3,46 m) có trong `pi5_benchmark/ket_qua/phan_tich_pi.txt`.
+Các số của Bảng 5 (ví dụ cấu hình đề xuất 5,25 m và PnP-H0 5,41 m trên 120 bộ ba; 3,64 m và 2,05 m trên 8 ảnh kiểm) được tính từ thư mục 120 bộ ba (`bo_120_bo_ba/`, kết quả đã lưu khớp Bảng 5) và 8 ảnh kiểm (ảnh và mốc có trong `data/`, mã chấm chưa kèm theo). Các tập lệnh `tinh_*.py` dùng cho Windows và cần các mô-đun của thư mục làm việc gốc nên chưa chạy lại được độc lập từ kho này; hãy đọc kết quả đã lưu. Riêng các số đo bằng độ sâu Pi 5 trên 15 ảnh (cấu hình đề xuất 4,44 / 3,92 m; 6 khối 10,23 / 4,66 m; PnP-H0 4,69 / 3,46 m) có trong `pi5_benchmark/ket_qua/phan_tich_pi.txt`.
 Chạy chính Depth Pro cần trọng số tại `checkpoint/depth_pro.pt` và các thư viện trong `requirements-pi5.txt` (cần khoảng 6 GB RAM trống). Cấu hình đã đo `p24_late` (24 khối mảnh, 2 khối bộ mã hóa ảnh, nén token muộn, INT8) được chạy cùng bộ giải bằng `pi5_benchmark/do_pi.py`:
 
 ```bash
