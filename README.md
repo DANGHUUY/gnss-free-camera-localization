@@ -66,6 +66,10 @@ sh pi5_benchmark/do.sh --thu                                          # Raspberr
 Note: `app/main_v3.py --ultra-fast` is the 6-block configuration (`p6_early`), not `p24_late`. The `do_pi.py` run on a PC was not confirmed end to end by the authors of this repository (the test machine had too little free RAM); the Raspberry Pi 5 measurements in `pi5_benchmark/ket_qua/` were made with this script.
 
 Pi 5 benchmark steps are in `pi5_benchmark/HUONG_DAN.md` (Vietnamese).
+## Two copies of `google_colab_v3.py`
+
+- `app/google_colab_v3.py` (SHA-256 starts `4BE4E6E0FDA4`): the solver used for the localization results in the paper. It is the original V7 Plus 2 file plus a 7-line change to the solver's stage-2 initialisation (see `docs/W1_PATCH.md`).
+- `pi5_benchmark/google_colab_v3.py` (SHA-256 starts `1E2F5D105401`): the original V7 Plus 2 file, exactly as used for the Raspberry Pi 5 timing runs and the Colab depth runs. The change above affects only the geometric solver, not the depth network, so depth values and Depth Pro timing are unaffected.
 ## Main results and limits
 
 **Efficiency.** The reduced configuration runs on a Raspberry Pi 5 in a median of 6.53 s per image (2.83 GiB peak RAM, about 42 J per image). The full 35-patch model took 190.4 s per image (measured on two images).
