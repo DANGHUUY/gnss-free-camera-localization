@@ -33,7 +33,7 @@ def _arr(d):
     return X, uv, f, K
 
 
-# ------------------------------------------------------------------ W1: bo giai cua bai (W1_solver, ban va A)
+# ------------------------------------------------------------------ W1: bo giai cua bai (W1 solver, ban va A)
 _MOD = None
 
 

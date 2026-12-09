@@ -27,13 +27,16 @@ Landmark pixel marks for positions D6 and D9 are in `data/`, and their contents 
 
 | Path | Content |
 |---|---|
-| `solver_and_baselines/` | Two-stage solver (`W1_solver/app/google_colab_v3.py`, called W1), PnP-H0 and P3P baselines (`ma/phuong_phap.py`), inputs of the 15 development images (`dau_vao/dau_vao.json`), reference values (`tham_chieu/`), `tai_lap.py` to reproduce the baseline table. Has its own README.md |
-| `pi5_benchmark/` | Raspberry Pi 5 benchmark: `do_pi.py`, `do.sh`, `HUONG_DAN.md` (Vietnamese guide), `google_colab_v3.py` (pipeline with the reduction options), `ml-depth-pro/` (upstream-derived sources, keeps upstream license), `configs/` (landmark configs of the 15 development images, pointing to `data/images/development_15/`), `ket_qua/` (measured results, `phan_tich_pi.py` and `phan_tich_pi.txt`) |
+| `app/` | `google_colab_v3.py`: Depth Pro wrapper with the reduction options and the two-stage W1 solver (this is the "V7 Pro" code, see `docs/W1_PATCH.md`); `main_v3.py`: command-line runner |
+| `third_party/ml-depth-pro/` | Depth Pro sources (upstream, with its license) |
+| `checkpoint/` | Put `depth_pro.pt` here (not included, about 1.8 GB), see `checkpoint/README.md` |
+| `configs/development_15/` | One JSON per development image: landmark pixels, coordinates, camera height, focal length |
 | `data/images/` | All test photographs: `development_15/` (15 images at D6 / D9 / C3), `d9_other/` (7 further D9 images), `heldout_reno5_8/` (8 held-out images), `iphone11_c2/` (iPhone 11 images with marks) |
 | `data/` | `trees/` (tree coordinate catalogs for D6 and D9), `marks_d6/`, `marks_d9/`, `marks_reno5_8/` (hand-marked landmark pixels), `campus_landmark_points.kml` |
-| `docs/DATA.md` | What the data files contain and known caveats |
-| `requirements-analysis.txt`, `requirements-pi5.txt` | Python dependencies for the analysis scripts, and for the Depth Pro / Pi 5 run |
-
+| `baselines/` | PnP-H0 and P3P baselines (`ma/phuong_phap.py`), inputs of the 15 images (`dau_vao/dau_vao.json`), reference values, `tai_lap.py` to reproduce the baseline table |
+| `pi5_benchmark/` | Raspberry Pi 5 benchmark: `do_pi.py`, `do.sh`, `HUONG_DAN.md` (Vietnamese guide), its own copy of the pipeline and Depth Pro sources, `configs/`, measured results in `ket_qua/` |
+| `docs/` | `DATA.md` (data description and caveats), `W1_PATCH.md` (the one change from the original V7 Plus 2 solver) |
+| `requirements-analysis.txt`, `requirements-pi5.txt` | Python dependencies |
 Other experiment folders (120 triples, DIODE test, uncertainty budget) are not in this repository and can be provided on request.
 
 ## Quick check (CPU only, no weights)
@@ -42,7 +45,7 @@ Run from the repository root:
 
 ```bash
 pip install -r requirements-analysis.txt
-cd solver_and_baselines
+cd baselines
 python tai_lap.py S3
 ```
 
@@ -53,8 +56,14 @@ Expected output (15 development images, one triple per image, horizontal error i
 - W1 with the reduced configuration: 4.8956 / 2.3796
 - W1 with constant depth: 8.2141 / 3.3717
 
-Running Depth Pro itself needs the upstream package and weights (not included, about 1.8 GB); see `requirements-pi5.txt`. Pi 5 benchmark steps are in `pi5_benchmark/HUONG_DAN.md` (Vietnamese).
+Running Depth Pro itself needs the weights in `checkpoint/depth_pro.pt` and the packages in `requirements-pi5.txt`. Run the reduced Depth Pro plus the solver on one image (not verified end to end on every platform; the Raspberry Pi 5 measurements were taken with `pi5_benchmark/do_pi.py`):
 
+```bash
+python app/main_v3.py configs/development_15/IMG_3645.json --ultra-fast --threads 4 \
+  --checkpoint checkpoint/depth_pro.pt --depth-pro-repo third_party/ml-depth-pro --worker
+```
+
+Pi 5 benchmark steps are in `pi5_benchmark/HUONG_DAN.md` (Vietnamese).
 ## Main results and limits
 
 **Efficiency.** The reduced configuration runs on a Raspberry Pi 5 in a median of 6.53 s per image (2.83 GiB peak RAM, about 42 J per image). The full 35-patch model took 190.4 s per image (measured on two images).

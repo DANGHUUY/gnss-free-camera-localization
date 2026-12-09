@@ -5,7 +5,7 @@ Mục đích: **không phải chứng minh bộ giải của bài hơn P3P**. M�
 Quy tắc chung:
 - Không chỉnh tham số, quy tắc chọn nghiệm, lưới khởi tạo hay mức nhiễu sau khi xem kết quả. Nếu phát hiện lỗi mã: ghi vào `NHAT_KY_LOI.md` (lỗi gì, sửa thế nào, vì sao tin là lỗi), chạy lại TOÀN BỘ, giữ cả hai kết quả.
 - Không dùng đáp án vị trí (GT) trong bất kỳ phương pháp nào. GT chỉ để tính sai số, gom cụm vị trí chụp và các cột đánh dấu "CHẨN ĐOÁN".
-- Không sửa `W1_solver`, mã gốc, Word hay bất kỳ file ngoài thư mục `tmp\doi_chung_cung_tien_nghiem`.
+- Không sửa `W1 solver`, mã gốc, Word hay bất kỳ file ngoài thư mục `tmp\doi_chung_cung_tien_nghiem`.
 
 ## 1. Dữ liệu
 Dùng lại đúng cách nạp dữ liệu của `bài báo\paper-workspace\output\phan_bien\bo_giai_test\04_chay_tat_ca\chay_tat_ca.py` (đọc kỹ phần `SETS`, `height`, `gtxy`, `ideal_z`). Bốn bộ:
@@ -13,12 +13,12 @@ Dùng lại đúng cách nạp dữ liệu của `bài báo\paper-workspace\outp
 - **S2**: Bảng 2 (4-5 mốc, nhãn v2, 15 ảnh). Nguồn: p24_late, p6_early, hằng số, lý tưởng.
 - **S4A**: Pi 26/11 "theo ảnh" (3 mốc, 15 ảnh). **S4B**: Pi 26/11 "tối ưu" (3 mốc, 15 ảnh). Nguồn: đề xuất (Pi), hằng số.
 Độ cao: bản H2 (14,87 m cho IMG20261021165213, IMG20261021165232, IMG_3645, IMG_3646; các ảnh khác như trong dữ liệu). Độ cao d6 giữ như dữ liệu (chưa chốt, KHÔNG đổi).
-Bộ giải của bài: `W1_solver\app\google_colab_v3.py` (đã vá A), gọi như `solve_camera_position_gauss_newton` trong `chay_tat_ca.py`.
+Bộ giải của bài: `app\google_colab_v3.py` (đã vá A), gọi như `solve_camera_position_gauss_newton` trong `chay_tat_ca.py`.
 
 ## 2. Phương pháp (đóng băng)
 Mọi phương pháp nhận cùng đầu vào: pixel mốc, ENU mốc (gồm độ cao mốc), tiêu cự, kích thước ảnh, độ cao camera H. Sai số = khoảng cách ngang (m) tới vị trí tham chiếu.
 
-- **W1 (bộ giải của bài, W1_solver)** với mỗi nguồn độ sâu ở mục 1.
+- **W1 (bộ giải của bài, W1 solver)** với mỗi nguồn độ sâu ở mục 1.
 - **P3P-R**: OpenCV `solveP3P` (cờ `SOLVEP3P`; ghi thêm kết quả `AP3P` làm phụ). Dùng 3 mốc; nếu ảnh có 4-5 mốc thì chọn bộ 3 mốc có diện tích tam giác pixel lớn nhất. Quy tắc chọn nghiệm (cố định): (a) giữ nghiệm có cả 3 mốc ở phía trước camera (Cz>0); (b) giữ nghiệm camera "thẳng": trục "lên" của ảnh có thành phần Z thế giới > 0; (c) trong số còn lại chọn nghiệm có độ cao camera gần H nhất. Nếu không còn nghiệm nào: ghi "THẤT BẠI" (tính vào bảng, không bỏ ảnh). Ghi thêm số nghiệm sau từng bước lọc, và cột CHẨN ĐOÁN "nghiệm tốt nhất theo GT" (không dùng để xếp hạng).
 - **PnP-H0**: cực tiểu sai số chiếu lại (pixel, bình phương nhỏ nhất, không robust), Z = H cố định, roll = 0, ẩn (x, y, yaw, pitch). Chạy cho mọi số mốc (3 trở lên).
 - **PnP-Hr**: như PnP-H0 nhưng roll tự do với |roll| ≤ 0,35 rad (cùng giới hạn của bộ giải bài).

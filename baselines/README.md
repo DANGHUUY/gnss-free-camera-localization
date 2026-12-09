@@ -26,7 +26,7 @@ Lệch nhỏ cần biết: 6 khối ở đây 9,523 (Bảng 3 trong process.md g
 
 ## Tệp
 - ma/phuong_phap.py: w1, p3p_r, pnp_h (pnp_h(d, False) = PnP-H0)
-- W1_solver/app/google_colab_v3.py + THAY_DOI.md: bộ giải W1 đã vá A
+- app/google_colab_v3.py (xem docs/W1_PATCH.md): bộ giải W1 đã vá A
 - dau_vao/dau_vao.json: các bộ S2, S3, S4A, S4B (mốc pixel + GPS, tiêu cự, H, GT, độ sâu từng biến thể). Chứa tọa độ GPS thật.
 - tai_lap.py: viết mới cho gói này
 - tham_chieu/: quy tắc đóng băng, bảng số cũ, kết quả kiểm 4,57/5,44

@@ -5,7 +5,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE / "ma"))
 import phuong_phap as pp
-pp.nap_bo_giai(HERE / "W1_solver" / "app" / "google_colab_v3.py")
+pp.nap_bo_giai(HERE.parent / "app" / "google_colab_v3.py")
 BO = sys.argv[1] if len(sys.argv) > 1 else "S3"
 items = json.loads((HERE / "dau_vao" / "dau_vao.json").read_text(encoding="utf-8"))["bo"][BO]
 kq = {}

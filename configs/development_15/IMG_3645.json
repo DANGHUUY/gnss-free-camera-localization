@@ -1,0 +1,49 @@
+{
+ "image": "../../data/images/development_15/IMG_3645.HEIC",
+ "camera_height_m": 14.87,
+ "camera_focal_px": 3000.0,
+ "landmarks": [
+  {
+   "id": "tree_1",
+   "pixel": [
+    786.0,
+    2337.0
+   ],
+   "gps": [
+    21.00409520688581,
+    105.8430891237966,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_3",
+   "pixel": [
+    2187.0,
+    2201.0
+   ],
+   "gps": [
+    21.00441884712776,
+    105.84315752011592,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_5",
+   "pixel": [
+    3154.0,
+    2358.0
+   ],
+   "gps": [
+    21.00441133517663,
+    105.84343579927338,
+    0.0
+   ]
+  }
+ ],
+ "ground_truth_gps": {
+  "latitude": 21.003884646696555,
+  "longitude": 105.84375400309402,
+  "height": 12.92,
+  "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+ }
+}

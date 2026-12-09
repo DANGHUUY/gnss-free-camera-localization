@@ -1,0 +1,49 @@
+{
+ "image": "../../data/images/development_15/d6 (4).jpg",
+ "camera_height_m": 12.92,
+ "camera_focal_px": 6215.0,
+ "landmarks": [
+  {
+   "id": "tree_1",
+   "pixel": [
+    640.0,
+    4465.0
+   ],
+   "gps": [
+    21.004414,
+    105.843432,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_2",
+   "pixel": [
+    1896.0,
+    4017.0
+   ],
+   "gps": [
+    21.004382,
+    105.843622,
+    0.0
+   ]
+  },
+  {
+   "id": "tree_3",
+   "pixel": [
+    3475.0,
+    3885.0
+   ],
+   "gps": [
+    21.004248,
+    105.84369,
+    0.0
+   ]
+  }
+ ],
+ "ground_truth_gps": {
+  "latitude": 21.00422222222222,
+  "longitude": 105.843,
+  "height": 12.92,
+  "description": "Camera tham chiếu; chiều cao theo ghi chú người dùng xác nhận 26/11/2026: 12.92 m."
+ }
+}
